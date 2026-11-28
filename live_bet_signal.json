@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 20:13:15",
-  "timestamp": 1795885995.58,
+  "updated_at_tr": "2026-11-28 20:13:55",
+  "timestamp": 1795886035.93,
   "active_domain": "https://1xbet.global",
   "active_melbet_domain": "https://melbet-2879.pro",
   "active_melbet_nba2k26_url": "https://melbet-2879.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:13:15"
+      "updated_at_tr": "2026-11-28 20:13:55"
     },
     {
       "signal_id": "CB-774957354_35m",
@@ -56,7 +56,7 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 36.0,
+      "elapsed_mins": 36.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "74-76",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:13:15"
+      "updated_at_tr": "2026-11-28 20:13:55"
     }
   ],
   "recent_history": [
