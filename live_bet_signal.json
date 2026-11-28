@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 01:48:56",
-  "timestamp": 1795906136.84,
+  "updated_at_tr": "2026-11-29 01:49:46",
+  "timestamp": 1795906186.06,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "Denver Nuggets",
       "quarter": 2,
-      "elapsed_mins": 18.3,
+      "elapsed_mins": 18.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "33-49",
-      "score_gap": 16,
+      "current_score": "33-52",
+      "score_gap": 19,
       "fav1_barem": "201-210",
       "fav1_odd": 3.23,
       "fav2_barem": "211-220",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 01:48:55"
+      "updated_at_tr": "2026-11-29 01:49:44"
     },
     {
       "signal_id": "CB-775042062_35m",
@@ -56,7 +56,7 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 4,
-      "elapsed_mins": 45.3,
+      "elapsed_mins": 46.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "101-97",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 01:48:55"
+      "updated_at_tr": "2026-11-29 01:49:44"
     }
   ],
   "recent_history": [
