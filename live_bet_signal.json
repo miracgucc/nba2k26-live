@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 21:44:57",
-  "timestamp": 1795891497.57,
+  "updated_at_tr": "2026-11-28 21:46:03",
+  "timestamp": 1795891563.01,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Houston Rockets",
       "quarter": 4,
-      "elapsed_mins": 41.7,
+      "elapsed_mins": 42.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "92-99",
-      "score_gap": 7,
+      "current_score": "96-101",
+      "score_gap": 5,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -38,15 +38,15 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 21:44:56"
+      "updated_at_tr": "2026-11-28 21:46:01"
     },
     {
       "signal_id": "CB-774993701_35m",
@@ -56,13 +56,13 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Minnesota Timberwolves",
       "quarter": 2,
-      "elapsed_mins": 15.1,
+      "elapsed_mins": 16.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "39-41",
-      "score_gap": 2,
+      "current_score": "39-45",
+      "score_gap": 6,
       "fav1_barem": "231+",
-      "fav1_odd": 2.44,
+      "fav1_odd": 2.41,
       "fav2_barem": "221-230",
       "fav2_odd": 3.44,
       "decision": "PAS",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 231+: 2.44)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 231+: 2.41)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 21:44:56"
+      "updated_at_tr": "2026-11-28 21:46:01"
     }
   ],
   "recent_history": [
