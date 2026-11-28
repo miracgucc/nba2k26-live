@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 20:48:07",
-  "timestamp": 1795888087.27,
+  "updated_at_tr": "2026-11-28 20:49:06",
+  "timestamp": 1795888146.24,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Houston Rockets",
       "quarter": 1,
-      "elapsed_mins": 6.5,
+      "elapsed_mins": 7.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "14-14",
-      "score_gap": 0,
+      "current_score": "16-14",
+      "score_gap": 2,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.38,
+      "fav1_odd": 3.42,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.81,
+      "fav2_odd": 3.67,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.38)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.42)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:48:05"
+      "updated_at_tr": "2026-11-28 20:49:04"
     },
     {
       "signal_id": "CB-774967889_35m",
@@ -56,15 +56,15 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 3,
-      "elapsed_mins": 31.8,
+      "elapsed_mins": 32.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "58-57",
-      "score_gap": 1,
+      "current_score": "59-57",
+      "score_gap": 2,
       "fav1_barem": "181-190",
-      "fav1_odd": 2.53,
+      "fav1_odd": 2.46,
       "fav2_barem": "191-200",
-      "fav2_odd": 3.38,
+      "fav2_odd": 3.53,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,17 +74,36 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:48:05"
+      "updated_at_tr": "2026-11-28 20:49:04"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-774967889_35m",
+      "game_id": "CB-774967889",
+      "raw_game_id": "774967889",
+      "date": "2026-11-28",
+      "game_name": "Detroit Pistons vs Los Angeles Clippers",
+      "current_score": "59-57",
+      "score_gap": 2,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-774957354_35m",
       "game_id": "CB-774957354",
@@ -406,25 +425,6 @@
       "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
       "actual_score": "97-98",
       "actual_range": "191-200",
-      "result": "PAS"
-    },
-    {
-      "signal_id": "CB-774782742_35m",
-      "game_id": "CB-774782742",
-      "raw_game_id": "774782742",
-      "date": "2026-11-28",
-      "game_name": "Houston Rockets vs Golden State Warriors",
-      "current_score": "73-72",
-      "score_gap": 1,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
-      "actual_score": "107-108",
-      "actual_range": "211-220",
       "result": "PAS"
     }
   ]
