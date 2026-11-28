@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 19:49:38",
-  "timestamp": 1795884578.25,
+  "updated_at_tr": "2026-11-28 19:50:36",
+  "timestamp": 1795884636.67,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -14,6 +14,41 @@
   "active_signals": [],
   "live_matches": [
     {
+      "signal_id": "CB-774967889_35m",
+      "game_id": "CB-774967889",
+      "raw_game_id": "774967889",
+      "game_name": "Detroit Pistons vs Los Angeles Clippers",
+      "home_team": "Detroit Pistons",
+      "away_team": "Los Angeles Clippers",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "stakes": {
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
+      },
+      "updated_at_tr": "2026-11-28 19:50:35"
+    },
+    {
       "signal_id": "CB-774944811_35m",
       "game_id": "CB-774944811",
       "raw_game_id": "774944811",
@@ -21,11 +56,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 46.5,
+      "elapsed_mins": 47.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "113-121",
-      "score_gap": 8,
+      "current_score": "113-123",
+      "score_gap": 10,
       "fav1_barem": "231+",
       "fav1_odd": 1.01,
       "fav2_barem": "-",
@@ -46,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 19:49:36"
+      "updated_at_tr": "2026-11-28 19:50:35"
     },
     {
       "signal_id": "CB-774957354_35m",
@@ -56,11 +91,11 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 2,
-      "elapsed_mins": 21.0,
+      "elapsed_mins": 21.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "43-44",
-      "score_gap": 1,
+      "current_score": "44-44",
+      "score_gap": 0,
       "fav1_barem": "201-210",
       "fav1_odd": 2.97,
       "fav2_barem": "191-200",
@@ -81,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 19:49:36"
+      "updated_at_tr": "2026-11-28 19:50:35"
     }
   ],
   "recent_history": [
