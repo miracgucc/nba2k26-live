@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 21:39:19",
-  "timestamp": 1795891159.64,
+  "updated_at_tr": "2026-11-28 21:40:04",
+  "timestamp": 1795891204.19,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 21:39:18"
+      "updated_at_tr": "2026-11-28 21:40:02"
     },
     {
       "signal_id": "CB-774993701_35m",
@@ -56,11 +56,11 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Minnesota Timberwolves",
       "quarter": 1,
-      "elapsed_mins": 11.7,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "32-29",
-      "score_gap": 3,
+      "current_score": "32-32",
+      "score_gap": 0,
       "fav1_barem": "231+",
       "fav1_odd": 2.79,
       "fav2_barem": "221-230",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 21:39:18"
+      "updated_at_tr": "2026-11-28 21:40:02"
     }
   ],
   "recent_history": [
