@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 00:21:53",
-  "timestamp": 1795900913.44,
+  "updated_at_tr": "2026-11-29 00:22:49",
+  "timestamp": 1795900969.56,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "Denver Nuggets",
       "quarter": 4,
-      "elapsed_mins": 43.9,
+      "elapsed_mins": 44.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "107-81",
-      "score_gap": 26,
+      "current_score": "110-83",
+      "score_gap": 27,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 00:21:52"
+      "updated_at_tr": "2026-11-29 00:22:48"
     },
     {
       "signal_id": "CB-775033773_35m",
@@ -56,15 +56,15 @@
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
       "quarter": 2,
-      "elapsed_mins": 13.7,
+      "elapsed_mins": 14.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "36-24",
-      "score_gap": 12,
+      "current_score": "38-24",
+      "score_gap": 14,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.01,
+      "fav1_odd": 3.09,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.62,
+      "fav2_odd": 3.71,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.01)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.09)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 00:21:52"
+      "updated_at_tr": "2026-11-29 00:22:48"
     }
   ],
   "recent_history": [
