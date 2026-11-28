@@ -1,13 +1,13 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 23:54:35",
-  "timestamp": 1795899275.45,
+  "updated_at_tr": "2026-11-28 23:55:38",
+  "timestamp": 1795899338.24,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
     "prev_shift": -1,
-    "prev2_shift": 0
+    "prev2_shift": -1
   },
   "has_active_play_signal": false,
   "current_play_signal": null,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 23:54:33"
+      "updated_at_tr": "2026-11-28 23:55:37"
     },
     {
       "signal_id": "CB-775014465_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 23:54:33"
+      "updated_at_tr": "2026-11-28 23:55:37"
     },
     {
       "signal_id": "CB-775033773_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 23:54:33"
+      "updated_at_tr": "2026-11-28 23:55:37"
     }
   ],
   "recent_history": [
@@ -135,9 +135,9 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 201-210: 2.11)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "92-107",
+      "actual_range": "191-200",
+      "result": "PAS"
     },
     {
       "signal_id": "CB-775003587_35m",
