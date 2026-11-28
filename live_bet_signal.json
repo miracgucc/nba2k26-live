@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 02:24:14",
-  "timestamp": 1795908254.35,
+  "updated_at_tr": "2026-11-29 02:24:52",
+  "timestamp": 1795908292.52,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "Denver Nuggets",
       "quarter": 4,
-      "elapsed_mins": 41.8,
+      "elapsed_mins": 42.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "76-106",
-      "score_gap": 30,
+      "current_score": "78-106",
+      "score_gap": 28,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 02:24:13"
+      "updated_at_tr": "2026-11-29 02:24:51"
     },
     {
       "signal_id": "CB-775056341_35m",
@@ -59,12 +59,12 @@
       "elapsed_mins": 17.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "40-33",
-      "score_gap": 7,
+      "current_score": "40-35",
+      "score_gap": 5,
       "fav1_barem": "211-220",
-      "fav1_odd": 3.43,
+      "fav1_odd": 3.27,
       "fav2_barem": "201-210",
-      "fav2_odd": 3.51,
+      "fav2_odd": 3.58,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.43)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.27)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 02:24:13"
+      "updated_at_tr": "2026-11-29 02:24:51"
     }
   ],
   "recent_history": [
