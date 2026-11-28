@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 01:31:07",
-  "timestamp": 1795905067.11,
+  "updated_at_tr": "2026-11-29 01:31:48",
+  "timestamp": 1795905108.33,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 01:31:05"
+      "updated_at_tr": "2026-11-29 01:31:46"
     },
     {
       "signal_id": "CB-775042062_35m",
@@ -56,14 +56,14 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 33.2,
+      "elapsed_mins": 33.9,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "77-63",
-      "score_gap": 14,
+      "current_score": "79-66",
+      "score_gap": 13,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.4,
-      "fav2_barem": "191-200",
+      "fav1_odd": 2.47,
+      "fav2_barem": "211-220",
       "fav2_odd": 3.26,
       "decision": "PAS",
       "pick_type": "PAS",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 201-210: 2.40)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 201-210: 2.47)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 01:31:05"
+      "updated_at_tr": "2026-11-29 01:31:46"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "775042062",
       "date": "2026-11-29",
       "game_name": "New York Knicks vs Miami Heat",
-      "current_score": "77-60",
-      "score_gap": 17,
+      "current_score": "79-66",
+      "score_gap": 13,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 201-210: 2.42)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 201-210: 2.47)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
