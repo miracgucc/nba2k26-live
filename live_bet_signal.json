@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 22:15:09",
-  "timestamp": 1795893309.02,
+  "updated_at_tr": "2026-11-28 22:15:35",
+  "timestamp": 1795893335.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -24,8 +24,8 @@
       "elapsed_mins": 34.7,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "81-87",
-      "score_gap": 6,
+      "current_score": "81-89",
+      "score_gap": 8,
       "fav1_barem": "231+",
       "fav1_odd": 2.04,
       "fav2_barem": "221-230",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 22:15:07"
+      "updated_at_tr": "2026-11-28 22:15:34"
     },
     {
       "signal_id": "CB-775003587_35m",
@@ -56,15 +56,15 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 1,
-      "elapsed_mins": 9.9,
+      "elapsed_mins": 10.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "19-17",
       "score_gap": 2,
-      "fav1_barem": "191-200",
-      "fav1_odd": 3.56,
-      "fav2_barem": "201-210",
-      "fav2_odd": 3.92,
+      "fav1_barem": "201-210",
+      "fav1_odd": 3.7,
+      "fav2_barem": "191-200",
+      "fav2_odd": 3.72,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.56)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.70)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 22:15:07"
+      "updated_at_tr": "2026-11-28 22:15:34"
     }
   ],
   "recent_history": [
@@ -91,8 +91,8 @@
       "raw_game_id": "774993701",
       "date": "2026-11-28",
       "game_name": "Cleveland Cavaliers vs Minnesota Timberwolves",
-      "current_score": "81-87",
-      "score_gap": 6,
+      "current_score": "81-89",
+      "score_gap": 8,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
