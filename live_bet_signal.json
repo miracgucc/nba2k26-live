@@ -1,10 +1,10 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-28 20:19:11",
-  "timestamp": 1795886351.21,
-  "active_domain": "https://1xbet.global",
-  "active_melbet_domain": "https://melbet-2879.pro",
-  "active_melbet_nba2k26_url": "https://melbet-2879.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
+  "updated_at_tr": "2026-11-28 20:19:56",
+  "timestamp": 1795886396.56,
+  "active_domain": "https://fswin-best.icu",
+  "active_melbet_domain": "https://melbet-56831.pro",
+  "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
     "prev_shift": 0,
     "prev2_shift": 1
@@ -21,15 +21,15 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 1,
-      "elapsed_mins": 11.6,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "12-21",
       "score_gap": 9,
       "fav1_barem": "181-190",
-      "fav1_odd": 3.52,
+      "fav1_odd": 3.46,
       "fav2_barem": "191-200",
-      "fav2_odd": 4.12,
+      "fav2_odd": 3.85,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 3.52)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 3.46)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:19:10"
+      "updated_at_tr": "2026-11-28 20:19:55"
     },
     {
       "signal_id": "CB-774957354_35m",
@@ -56,11 +56,11 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 39.8,
+      "elapsed_mins": 40.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "74-85",
-      "score_gap": 11,
+      "current_score": "74-87",
+      "score_gap": 13,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-28 20:19:10"
+      "updated_at_tr": "2026-11-28 20:19:55"
     }
   ],
   "recent_history": [
