@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 09:33:25",
-  "timestamp": 1795934005.68,
+  "updated_at_tr": "2026-11-29 09:34:27",
+  "timestamp": 1795934067.16,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 09:33:24"
+      "updated_at_tr": "2026-11-29 09:34:26"
     },
     {
       "signal_id": "CB-775124309_35m",
@@ -56,13 +56,13 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 3,
-      "elapsed_mins": 33.6,
+      "elapsed_mins": 34.4,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "85-86",
-      "score_gap": 1,
+      "current_score": "88-86",
+      "score_gap": 2,
       "fav1_barem": "231+",
-      "fav1_odd": 1.68,
+      "fav1_odd": 1.69,
       "fav2_barem": "221-230",
       "fav2_odd": 2.71,
       "decision": "PAS",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 09:33:24"
+      "updated_at_tr": "2026-11-29 09:34:26"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "775124309",
       "date": "2026-11-29",
       "game_name": "Los Angeles Lakers vs Oklahoma City Thunder",
-      "current_score": "85-86",
-      "score_gap": 1,
+      "current_score": "88-86",
+      "score_gap": 2,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
