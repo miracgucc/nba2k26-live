@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 22:40:50",
-  "timestamp": 1795981250.2,
+  "updated_at_tr": "2026-11-29 22:41:37",
+  "timestamp": 1795981297.49,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
       "quarter": 1,
-      "elapsed_mins": 0.2,
+      "elapsed_mins": 1.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "0-2",
-      "score_gap": 2,
+      "current_score": "5-2",
+      "score_gap": 3,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.93,
+      "fav1_odd": 3.78,
       "fav2_barem": "211-220",
-      "fav2_odd": 4.31,
+      "fav2_odd": 3.93,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,49 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.93)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.78)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 22:40:49"
-    },
-    {
-      "signal_id": "CB-775316937_35m",
-      "game_id": "CB-775316937",
-      "raw_game_id": "775316937",
-      "game_name": "Detroit Pistons vs New York Knicks",
-      "home_team": "Detroit Pistons",
-      "away_team": "New York Knicks",
-      "quarter": 4,
-      "elapsed_mins": 47.9,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "108-131",
-      "score_gap": 23,
-      "fav1_barem": "231+",
-      "fav1_odd": 1.01,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 1.01)",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-11-29 22:40:49"
+      "updated_at_tr": "2026-11-29 22:41:36"
     },
     {
       "signal_id": "CB-775326334_35m",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 22:40:49"
+      "updated_at_tr": "2026-11-29 22:41:36"
     }
   ],
   "recent_history": [
