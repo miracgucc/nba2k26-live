@@ -1848,5 +1848,39 @@
       "2_under_no@210.5": 2.165,
       "2_over_no@210.5": 1.275
     }
+  },
+  "775348230": {
+    "id": "775348230",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Crvena Zvezda (cyber)",
+    "startTs": 1795984500,
+    "capturedAt": "2026-11-29 23:25:52",
+    "msOdds": {
+      "1": 1.85,
+      "2": 1.952
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 3.41,
+      "1_over_yes@140.5": 3.69,
+      "1_under_yes@150.5": 2.3,
+      "1_over_yes@150.5": 8.21,
+      "1_under_yes@160.5": 2.0,
+      "1_under_no@140.5": 1.26,
+      "1_over_no@140.5": 1.19,
+      "1_under_no@150.5": 1.56,
+      "1_over_no@150.5": 1.01,
+      "1_under_no@160.5": 1.81,
+      "2_under_yes@140.5": 3.81,
+      "2_over_yes@140.5": 3.67,
+      "2_under_yes@150.5": 2.5,
+      "2_over_yes@150.5": 7.61,
+      "2_under_yes@160.5": 2.088,
+      "2_under_no@140.5": 1.18,
+      "2_over_no@140.5": 1.225,
+      "2_under_no@150.5": 1.456,
+      "2_over_no@150.5": 1.02,
+      "2_under_no@160.5": 1.675
+    }
   }
 }
