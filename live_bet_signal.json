@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 06:45:49",
-  "timestamp": 1795923949.19,
+  "updated_at_tr": "2026-11-29 06:46:26",
+  "timestamp": 1795923986.59,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,14 +21,14 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Dallas Mavericks",
       "quarter": 3,
-      "elapsed_mins": 28.6,
+      "elapsed_mins": 29.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "38-71",
       "score_gap": 33,
-      "fav1_barem": "181-190",
-      "fav1_odd": 2.64,
-      "fav2_barem": "171-180",
+      "fav1_barem": "171-180",
+      "fav1_odd": 2.58,
+      "fav2_barem": "181-190",
       "fav2_odd": 2.75,
       "decision": "PAS",
       "pick_type": "PAS",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.64)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 171-180: 2.58)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 06:45:47"
+      "updated_at_tr": "2026-11-29 06:46:25"
     },
     {
       "signal_id": "CB-775103986_35m",
@@ -56,7 +56,7 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
       "quarter": 1,
-      "elapsed_mins": 5.2,
+      "elapsed_mins": 5.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "18-13",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 06:45:47"
+      "updated_at_tr": "2026-11-29 06:46:25"
     }
   ],
   "recent_history": [
