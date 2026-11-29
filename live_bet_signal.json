@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 00:18:12",
-  "timestamp": 1795987092.2,
+  "updated_at_tr": "2026-11-30 00:18:38",
+  "timestamp": 1795987118.54,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Minnesota Timberwolves",
       "quarter": 2,
-      "elapsed_mins": 13.6,
+      "elapsed_mins": 14.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "34-28",
-      "score_gap": 6,
+      "current_score": "36-31",
+      "score_gap": 5,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.3,
+      "fav1_odd": 3.68,
       "fav2_barem": "211-220",
-      "fav2_odd": 4.2,
+      "fav2_odd": 3.76,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.30)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.68)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 00:18:10"
+      "updated_at_tr": "2026-11-30 00:18:37"
     },
     {
       "signal_id": "CB-775345313_35m",
@@ -62,9 +62,9 @@
       "current_score": "77-75",
       "score_gap": 2,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.13,
-      "fav2_barem": "191-200",
-      "fav2_odd": 3.35,
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 00:18:10"
+      "updated_at_tr": "2026-11-30 00:18:37"
     }
   ],
   "recent_history": [
