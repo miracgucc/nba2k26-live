@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 07:51:15",
-  "timestamp": 1795927875.41,
+  "updated_at_tr": "2026-11-29 07:51:53",
+  "timestamp": 1795927913.95,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
       "quarter": 4,
-      "elapsed_mins": 46.9,
+      "elapsed_mins": 47.3,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "91-108",
-      "score_gap": 17,
+      "current_score": "94-110",
+      "score_gap": 16,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 07:51:14"
+      "updated_at_tr": "2026-11-29 07:51:53"
     },
     {
       "signal_id": "CB-775110544_35m",
@@ -59,8 +59,8 @@
       "elapsed_mins": 20.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "39-40",
-      "score_gap": 1,
+      "current_score": "39-41",
+      "score_gap": 2,
       "fav1_barem": "201-210",
       "fav1_odd": 3.17,
       "fav2_barem": "191-200",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 07:51:14"
+      "updated_at_tr": "2026-11-29 07:51:53"
     },
     {
       "signal_id": "CB-775116005_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 07:51:14"
+      "updated_at_tr": "2026-11-29 07:51:53"
     }
   ],
   "recent_history": [
