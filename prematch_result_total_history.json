@@ -2194,5 +2194,33 @@
       "2_under_no@160.5": 1.69,
       "2_over_no@160.5": 1.016
     }
+  },
+  "775379420": {
+    "id": "775379420",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Panathinaikos (cyber)",
+    "startTs": 1795995300,
+    "capturedAt": "2026-11-30 02:25:29",
+    "msOdds": {
+      "1": 6.1,
+      "2": 1.056
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 7.3,
+      "1_over_no@140.5": 1.025,
+      "2_under_yes@140.5": 4.39,
+      "2_over_yes@140.5": 1.42,
+      "2_under_yes@150.5": 2.305,
+      "2_over_yes@150.5": 2.05,
+      "2_under_yes@160.5": 1.496,
+      "2_over_yes@160.5": 3.8,
+      "2_under_no@140.5": 1.13,
+      "2_over_no@140.5": 2.61,
+      "2_under_no@150.5": 1.53,
+      "2_over_no@150.5": 1.7,
+      "2_under_no@160.5": 2.392,
+      "2_over_no@160.5": 1.18
+    }
   }
 }
