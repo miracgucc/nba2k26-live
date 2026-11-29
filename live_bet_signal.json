@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 05:28:56",
-  "timestamp": 1795919336.98,
+  "updated_at_tr": "2026-11-29 05:29:37",
+  "timestamp": 1795919377.38,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 1,
-      "elapsed_mins": 6.5,
+      "elapsed_mins": 6.8,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "14-16",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 05:28:55"
+      "updated_at_tr": "2026-11-29 05:29:36"
     },
     {
       "signal_id": "CB-775085902_35m",
@@ -56,11 +56,11 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 3,
-      "elapsed_mins": 33.1,
+      "elapsed_mins": 33.2,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "78-69",
-      "score_gap": 9,
+      "current_score": "78-71",
+      "score_gap": 7,
       "fav1_barem": "211-220",
       "fav1_odd": 2.56,
       "fav2_barem": "201-210",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 05:28:55"
+      "updated_at_tr": "2026-11-29 05:29:36"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "775085902",
       "date": "2026-11-29",
       "game_name": "Los Angeles Lakers vs Oklahoma City Thunder",
-      "current_score": "78-69",
-      "score_gap": 9,
+      "current_score": "78-71",
+      "score_gap": 7,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.71)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.56)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
