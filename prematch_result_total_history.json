@@ -1088,5 +1088,69 @@
       "2_under_no@150.5": 1.27,
       "2_under_no@160.5": 1.325
     }
+  },
+  "775257981": {
+    "id": "775257981",
+    "league": "nba",
+    "team1": "Golden State Warriors (cyber)",
+    "team2": "Houston Rockets (cyber)",
+    "startTs": 1795964400,
+    "capturedAt": "2026-11-29 17:50:40",
+    "msOdds": {
+      "1": 1.936,
+      "2": 1.864
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.936,
+      "1_over_yes@190.5": 1.944,
+      "1_over_yes@200.5": 1.984,
+      "1_over_yes@210.5": 2.075,
+      "1_over_no@180.5": 1.864,
+      "1_over_no@190.5": 1.856,
+      "1_over_no@200.5": 1.82,
+      "1_over_no@210.5": 1.688,
+      "2_over_yes@180.5": 1.87,
+      "2_over_yes@190.5": 1.885,
+      "2_over_yes@200.5": 1.936,
+      "2_over_yes@210.5": 2.07,
+      "2_over_no@180.5": 1.93,
+      "2_over_no@190.5": 1.915,
+      "2_over_no@200.5": 1.864,
+      "2_over_no@210.5": 1.69
+    }
+  },
+  "775257988": {
+    "id": "775257988",
+    "league": "nba2k27",
+    "team1": "Atlanta Hawks (cyber)",
+    "team2": "Minnesota Timberwolves (cyber)",
+    "startTs": 1795964400,
+    "capturedAt": "2026-11-29 17:50:44",
+    "msOdds": {
+      "1": 5.29,
+      "2": 1.085
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 5.39,
+      "1_over_yes@190.5": 5.58,
+      "1_over_yes@200.5": 6.33,
+      "1_over_yes@210.5": 8.16,
+      "1_over_no@180.5": 1.08,
+      "1_over_no@190.5": 1.075,
+      "1_over_no@200.5": 1.05,
+      "1_over_no@210.5": 1.01,
+      "2_over_yes@180.5": 1.096,
+      "2_over_yes@190.5": 1.136,
+      "2_under_yes@200.5": 7.24,
+      "2_over_yes@200.5": 1.304,
+      "2_under_yes@210.5": 3.35,
+      "2_over_yes@210.5": 1.675,
+      "2_over_no@180.5": 5.04,
+      "2_over_no@190.5": 4.36,
+      "2_under_no@200.5": 1.03,
+      "2_over_no@200.5": 3.125,
+      "2_under_no@210.5": 1.27,
+      "2_over_no@210.5": 2.09
+    }
   }
 }
