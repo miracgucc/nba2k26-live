@@ -998,5 +998,29 @@
       "2_over_no@200.5": 1.09,
       "2_under_no@210.5": 1.175
     }
+  },
+  "775242838": {
+    "id": "775242838",
+    "league": "euro",
+    "team1": "Panathinaikos (cyber)",
+    "team2": "Baskonia (cyber)",
+    "startTs": 1795961100,
+    "capturedAt": "2026-11-29 16:55:45",
+    "msOdds": {
+      "1": 1.01,
+      "2": 8.19
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 1.07,
+      "1_under_yes@150.5": 5.37,
+      "1_over_yes@150.5": 1.275,
+      "1_under_yes@160.5": 2.315,
+      "1_over_yes@160.5": 1.944,
+      "1_over_no@140.5": 5.73,
+      "1_under_no@150.5": 1.08,
+      "1_over_no@150.5": 3.315,
+      "1_under_no@160.5": 1.552,
+      "1_over_no@160.5": 1.86
+    }
   }
 }
