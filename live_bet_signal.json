@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 06:34:23",
-  "timestamp": 1795923263.47,
+  "updated_at_tr": "2026-11-29 06:37:12",
+  "timestamp": 1795923432.26,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Dallas Mavericks",
       "quarter": 2,
-      "elapsed_mins": 21.6,
+      "elapsed_mins": 23.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "27-54",
-      "score_gap": 27,
+      "current_score": "27-59",
+      "score_gap": 32,
       "fav1_barem": "181-190",
       "fav1_odd": 2.97,
       "fav2_barem": "171-180",
-      "fav2_odd": 3.41,
+      "fav2_odd": 3.46,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 06:34:22"
+      "updated_at_tr": "2026-11-29 06:37:11"
     },
     {
       "signal_id": "CB-775103986_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 06:34:22"
+      "updated_at_tr": "2026-11-29 06:37:11"
     }
   ],
   "recent_history": [
