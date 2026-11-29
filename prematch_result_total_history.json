@@ -448,5 +448,41 @@
       "2_over_no@150.5": 1.12,
       "2_under_no@160.5": 1.296
     }
+  },
+  "775179587": {
+    "id": "775179587",
+    "league": "nba",
+    "team1": "Denver Nuggets (cyber)",
+    "team2": "Dallas Mavericks (cyber)",
+    "startTs": 1795947600,
+    "capturedAt": "2026-11-29 13:10:41",
+    "msOdds": {
+      "1": 2.48,
+      "2": 1.464
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.53,
+      "1_over_yes@190.5": 2.69,
+      "1_over_yes@200.5": 3.168,
+      "1_under_yes@210.5": 5.56,
+      "1_over_yes@210.5": 4.3,
+      "1_over_no@180.5": 1.445,
+      "1_over_no@190.5": 1.4,
+      "1_over_no@200.5": 1.296,
+      "1_under_no@210.5": 1.075,
+      "1_over_no@210.5": 1.14,
+      "2_over_yes@180.5": 1.525,
+      "2_over_yes@190.5": 1.69,
+      "2_under_yes@200.5": 4.36,
+      "2_over_yes@200.5": 2.2,
+      "2_under_yes@210.5": 2.49,
+      "2_over_yes@210.5": 3.55,
+      "2_over_no@180.5": 2.325,
+      "2_over_no@190.5": 2.07,
+      "2_under_no@200.5": 1.136,
+      "2_over_no@200.5": 1.61,
+      "2_under_no@210.5": 1.46,
+      "2_over_no@210.5": 1.24
+    }
   }
 }
