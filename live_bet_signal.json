@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 15:16:47",
-  "timestamp": 1795954607.72,
+  "updated_at_tr": "2026-11-29 15:17:31",
+  "timestamp": 1795954651.89,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -14,41 +14,6 @@
   "active_signals": [],
   "live_matches": [
     {
-      "signal_id": "CB-775188430_35m",
-      "game_id": "CB-775188430",
-      "raw_game_id": "775188430",
-      "game_name": "Golden State Warriors vs Minnesota Timberwolves",
-      "home_team": "Golden State Warriors",
-      "away_team": "Minnesota Timberwolves",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "110-106",
-      "score_gap": 4,
-      "fav1_barem": "211-220",
-      "fav1_odd": 0.0,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 4 Sayı Fark)",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-11-29 15:16:46"
-    },
-    {
       "signal_id": "CB-775200242_35m",
       "game_id": "CB-775200242",
       "raw_game_id": "775200242",
@@ -56,32 +21,32 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 2,
-      "elapsed_mins": 21.4,
+      "elapsed_mins": 22.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "50-56",
-      "score_gap": 6,
+      "current_score": "52-59",
+      "score_gap": 7,
       "fav1_barem": "231+",
-      "fav1_odd": 2.52,
+      "fav1_odd": 2.09,
       "fav2_barem": "221-230",
-      "fav2_odd": 2.87,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 2.52)",
+      "fav2_odd": 2.92,
+      "decision": "OYNA",
+      "pick_type": "1. Favori",
+      "target_barem": "231+",
+      "target_barem_tr": "231 veya daha fazla",
+      "target_barem_en": "231 or more",
+      "target_t_id": 1846,
+      "target_odd": 2.09,
+      "min_acceptable_odd": 1.94,
+      "zone_type": "GOLDEN",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 231+ (2.09)",
       "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
+        "kasa_8000": 400,
+        "kasa_10000": 500,
+        "kasa_15000": 750,
+        "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-11-29 15:16:46"
+      "updated_at_tr": "2026-11-29 15:17:30"
     },
     {
       "signal_id": "CB-775211589_35m",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 15:16:46"
+      "updated_at_tr": "2026-11-29 15:17:30"
     }
   ],
   "recent_history": [
