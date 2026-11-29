@@ -1746,5 +1746,35 @@
       "2_under_no@210.5": 1.31,
       "2_over_no@210.5": 1.065
     }
+  },
+  "775341187": {
+    "id": "775341187",
+    "league": "euro",
+    "team1": "Dubai (cyber)",
+    "team2": "Real Madrid Baloncesto (cyber)",
+    "startTs": 1795982700,
+    "capturedAt": "2026-11-29 22:55:54",
+    "msOdds": {
+      "1": 5.69,
+      "2": 1.07
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 7.38,
+      "1_under_yes@160.5": 7.67,
+      "1_over_no@140.5": 1.025,
+      "1_under_no@160.5": 1.02,
+      "2_under_yes@140.5": 2.99,
+      "2_over_yes@140.5": 1.78,
+      "2_under_yes@150.5": 1.81,
+      "2_over_yes@150.5": 2.9,
+      "2_under_yes@160.5": 1.31,
+      "2_over_yes@160.5": 6.46,
+      "2_under_no@140.5": 1.33,
+      "2_over_no@140.5": 2.04,
+      "2_under_no@150.5": 2.0,
+      "2_over_no@150.5": 1.345,
+      "2_under_no@160.5": 3.09,
+      "2_over_no@160.5": 1.048
+    }
   }
 }
