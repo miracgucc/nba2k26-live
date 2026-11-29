@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 21:42:36",
-  "timestamp": 1795977756.26,
+  "updated_at_tr": "2026-11-29 21:43:19",
+  "timestamp": 1795977799.32,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:42:34"
+      "updated_at_tr": "2026-11-29 21:43:17"
     },
     {
       "signal_id": "CB-775307756_35m",
@@ -56,11 +56,11 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Minnesota Timberwolves",
       "quarter": 4,
-      "elapsed_mins": 40.9,
+      "elapsed_mins": 41.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "79-85",
-      "score_gap": 6,
+      "current_score": "79-87",
+      "score_gap": 8,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:42:34"
+      "updated_at_tr": "2026-11-29 21:43:17"
     }
   ],
   "recent_history": [
