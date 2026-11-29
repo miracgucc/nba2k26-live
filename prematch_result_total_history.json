@@ -484,5 +484,35 @@
       "2_under_no@210.5": 1.46,
       "2_over_no@210.5": 1.24
     }
+  },
+  "775182594": {
+    "id": "775182594",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Barcelona (cyber)",
+    "startTs": 1795948500,
+    "capturedAt": "2026-11-29 13:26:13",
+    "msOdds": {
+      "1": 4.17,
+      "2": 1.15
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 6.47,
+      "1_under_yes@150.5": 6.65,
+      "1_under_yes@160.5": 4.79,
+      "1_over_no@140.5": 1.045,
+      "1_under_no@150.5": 1.04,
+      "1_under_no@160.5": 1.11,
+      "2_under_yes@140.5": 2.91,
+      "2_over_yes@140.5": 2.03,
+      "2_under_yes@150.5": 1.715,
+      "2_over_yes@150.5": 3.72,
+      "2_under_yes@160.5": 1.33,
+      "2_under_no@140.5": 1.344,
+      "2_over_no@140.5": 1.784,
+      "2_under_no@150.5": 2.03,
+      "2_over_no@150.5": 1.185,
+      "2_under_no@160.5": 2.984
+    }
   }
 }
