@@ -826,5 +826,41 @@
       "2_under_no@160.5": 2.04,
       "2_over_no@160.5": 1.055
     }
+  },
+  "775221809": {
+    "id": "775221809",
+    "league": "nba",
+    "team1": "Minnesota Timberwolves (cyber)",
+    "team2": "Detroit Pistons (cyber)",
+    "startTs": 1795957200,
+    "capturedAt": "2026-11-29 15:50:39",
+    "msOdds": {
+      "1": 1.39,
+      "2": 2.72
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.46,
+      "1_over_yes@190.5": 1.655,
+      "1_under_yes@200.5": 4.2,
+      "1_over_yes@200.5": 2.08,
+      "1_under_yes@210.5": 2.512,
+      "1_over_yes@210.5": 3.11,
+      "1_over_no@180.5": 2.485,
+      "1_over_no@190.5": 2.125,
+      "1_under_no@200.5": 1.144,
+      "1_over_no@200.5": 1.685,
+      "1_under_no@210.5": 1.45,
+      "1_over_no@210.5": 1.304,
+      "2_over_yes@180.5": 2.835,
+      "2_over_yes@190.5": 3.12,
+      "2_over_yes@200.5": 3.91,
+      "2_under_yes@210.5": 4.95,
+      "2_over_yes@210.5": 5.75,
+      "2_over_no@180.5": 1.36,
+      "2_over_no@190.5": 1.304,
+      "2_over_no@200.5": 1.17,
+      "2_under_no@210.5": 1.1,
+      "2_over_no@210.5": 1.065
+    }
   }
 }
