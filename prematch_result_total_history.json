@@ -1950,5 +1950,37 @@
       "2_over_no@150.5": 1.08,
       "2_under_no@160.5": 1.06
     }
+  },
+  "775359349": {
+    "id": "775359349",
+    "league": "euro",
+    "team1": "Dubai (cyber)",
+    "team2": "Hapoel Tel Aviv (cyber)",
+    "startTs": 1795988100,
+    "capturedAt": "2026-11-30 00:25:31",
+    "msOdds": {
+      "1": 1.336,
+      "2": 2.955
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 2.304,
+      "1_over_yes@140.5": 3.18,
+      "1_under_yes@150.5": 1.665,
+      "1_over_yes@150.5": 6.87,
+      "1_under_yes@160.5": 1.425,
+      "1_under_no@140.5": 1.53,
+      "1_over_no@140.5": 1.296,
+      "1_under_no@150.5": 2.104,
+      "1_over_no@150.5": 1.035,
+      "1_under_no@160.5": 2.592,
+      "2_under_yes@140.5": 6.78,
+      "2_over_yes@140.5": 5.04,
+      "2_under_yes@150.5": 4.35,
+      "2_under_yes@160.5": 3.485,
+      "2_under_no@140.5": 1.04,
+      "2_over_no@140.5": 1.096,
+      "2_under_no@150.5": 1.136,
+      "2_under_no@160.5": 1.25
+    }
   }
 }
