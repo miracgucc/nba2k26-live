@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 10:55:09",
-  "timestamp": 1795938909.15,
+  "updated_at_tr": "2026-11-29 10:55:33",
+  "timestamp": 1795938933.68,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -27,9 +27,9 @@
       "current_score": "28-17",
       "score_gap": 11,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.64,
+      "fav1_odd": 3.71,
       "fav2_barem": "211-220",
-      "fav2_odd": 4.1,
+      "fav2_odd": 3.93,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.64)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.71)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 10:55:08"
+      "updated_at_tr": "2026-11-29 10:55:32"
     },
     {
       "signal_id": "CB-775137897_35m",
@@ -59,12 +59,12 @@
       "elapsed_mins": 35.5,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "77-62",
-      "score_gap": 15,
+      "current_score": "77-63",
+      "score_gap": 14,
       "fav1_barem": "191-200",
-      "fav1_odd": 2.25,
-      "fav2_barem": "201-210",
-      "fav2_odd": 3.63,
+      "fav1_odd": 2.22,
+      "fav2_barem": "181-190",
+      "fav2_odd": 3.13,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.25)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.22)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 10:55:08"
+      "updated_at_tr": "2026-11-29 10:55:32"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "775137897",
       "date": "2026-11-29",
       "game_name": "Minnesota Timberwolves vs Atlanta Hawks",
-      "current_score": "77-62",
-      "score_gap": 15,
+      "current_score": "77-63",
+      "score_gap": 14,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.25)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.22)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
