@@ -644,5 +644,41 @@
       "2_under_no@160.5": 3.18,
       "2_over_no@160.5": 1.04
     }
+  },
+  "775200242": {
+    "id": "775200242",
+    "league": "nba",
+    "team1": "Houston Rockets (cyber)",
+    "team2": "Oklahoma City Thunder (cyber)",
+    "startTs": 1795952400,
+    "capturedAt": "2026-11-29 14:30:29",
+    "msOdds": {
+      "1": 3.432,
+      "2": 1.256
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 3.52,
+      "1_over_yes@190.5": 3.7,
+      "1_over_yes@200.5": 4.39,
+      "1_under_yes@210.5": 7.62,
+      "1_over_yes@210.5": 6.01,
+      "1_over_no@180.5": 1.248,
+      "1_over_no@190.5": 1.19,
+      "1_over_no@200.5": 1.13,
+      "1_under_no@210.5": 1.02,
+      "1_over_no@210.5": 1.06,
+      "2_over_yes@180.5": 1.304,
+      "2_over_yes@190.5": 1.425,
+      "2_under_yes@200.5": 4.5,
+      "2_over_yes@200.5": 1.784,
+      "2_under_yes@210.5": 2.58,
+      "2_over_yes@210.5": 2.45,
+      "2_over_no@180.5": 3.13,
+      "2_over_no@190.5": 2.6,
+      "2_under_no@200.5": 1.125,
+      "2_over_no@200.5": 2.03,
+      "2_under_no@210.5": 1.43,
+      "2_over_no@210.5": 1.47
+    }
   }
 }
