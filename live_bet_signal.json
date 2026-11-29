@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 03:36:55",
-  "timestamp": 1795912615.29,
+  "updated_at_tr": "2026-11-29 03:37:33",
+  "timestamp": 1795912653.63,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Houston Rockets",
       "quarter": 4,
-      "elapsed_mins": 36.8,
+      "elapsed_mins": 37.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "96-81",
-      "score_gap": 15,
+      "current_score": "96-83",
+      "score_gap": 13,
       "fav1_barem": "221-230",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 03:36:54"
+      "updated_at_tr": "2026-11-29 03:37:32"
     },
     {
       "signal_id": "CB-775071451_35m",
@@ -56,7 +56,7 @@
       "home_team": "Golden State Warriors",
       "away_team": "Los Angeles Clippers",
       "quarter": 1,
-      "elapsed_mins": 11.9,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "31-32",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 03:36:54"
+      "updated_at_tr": "2026-11-29 03:37:32"
     }
   ],
   "recent_history": [
