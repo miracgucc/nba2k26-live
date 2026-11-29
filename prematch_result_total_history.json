@@ -1920,5 +1920,35 @@
       "2_under_no@210.5": 1.875,
       "2_over_no@210.5": 1.14
     }
+  },
+  "775353373": {
+    "id": "775353373",
+    "league": "euro",
+    "team1": "KK Partizan (cyber)",
+    "team2": "Baskonia (cyber)",
+    "startTs": 1795986300,
+    "capturedAt": "2026-11-29 23:55:26",
+    "msOdds": {
+      "1": 1.24,
+      "2": 3.57
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 1.4,
+      "1_under_yes@150.5": 4.06,
+      "1_over_yes@150.5": 1.825,
+      "1_under_yes@160.5": 2.26,
+      "1_over_yes@160.5": 2.78,
+      "1_over_no@140.5": 2.68,
+      "1_under_no@150.5": 1.155,
+      "1_over_no@150.5": 1.984,
+      "1_under_no@160.5": 1.58,
+      "1_over_no@160.5": 1.375,
+      "2_over_yes@140.5": 4.28,
+      "2_over_yes@150.5": 5.45,
+      "2_under_yes@160.5": 6.02,
+      "2_over_no@140.5": 1.14,
+      "2_over_no@150.5": 1.08,
+      "2_under_no@160.5": 1.06
+    }
   }
 }
