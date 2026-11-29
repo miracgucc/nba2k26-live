@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 23:18:52",
-  "timestamp": 1795983532.22,
+  "updated_at_tr": "2026-11-29 23:19:23",
+  "timestamp": 1795983563.38,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -27,9 +27,9 @@
       "current_score": "54-64",
       "score_gap": 10,
       "fav1_barem": "221-230",
-      "fav1_odd": 3.26,
+      "fav1_odd": 3.25,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.35,
+      "fav2_odd": 3.34,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 221-230: 3.26)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 221-230: 3.25)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 23:18:50"
+      "updated_at_tr": "2026-11-29 23:19:21"
     },
     {
       "signal_id": "CB-775326334_35m",
@@ -56,11 +56,11 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 5,
-      "elapsed_mins": 50.1,
+      "elapsed_mins": 50.5,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "113-116",
-      "score_gap": 3,
+      "current_score": "115-119",
+      "score_gap": 4,
       "fav1_barem": "221-230",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 3 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 4 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 23:18:50"
+      "updated_at_tr": "2026-11-29 23:19:21"
     },
     {
       "signal_id": "CB-775345313_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 23:18:50"
+      "updated_at_tr": "2026-11-29 23:19:21"
     }
   ],
   "recent_history": [
