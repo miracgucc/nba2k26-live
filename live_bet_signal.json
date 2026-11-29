@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 15:37:38",
-  "timestamp": 1795955858.87,
+  "updated_at_tr": "2026-11-29 15:38:04",
+  "timestamp": 1795955884.3,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -9,79 +9,9 @@
     "prev_shift": 0,
     "prev2_shift": 1
   },
-  "has_active_play_signal": true,
-  "current_play_signal": {
-    "signal_id": "CB-775200242_35m",
-    "game_id": "CB-775200242",
-    "raw_game_id": "775200242",
-    "game_name": "Houston Rockets vs Oklahoma City Thunder",
-    "home_team": "Houston Rockets",
-    "away_team": "Oklahoma City Thunder",
-    "quarter": 3,
-    "elapsed_mins": 35.6,
-    "in_decision_window_35m": true,
-    "is_barem_open": true,
-    "current_score": "77-99",
-    "score_gap": 22,
-    "fav1_barem": "231+",
-    "fav1_odd": 1.66,
-    "fav2_barem": "221-230",
-    "fav2_odd": 2.44,
-    "decision": "OYNA",
-    "pick_type": "1. Favori",
-    "target_barem": "231+",
-    "target_barem_tr": "231 veya daha fazla",
-    "target_barem_en": "231 or more",
-    "target_t_id": 1846,
-    "target_odd": 1.66,
-    "min_acceptable_odd": 1.51,
-    "zone_type": "GOLDEN",
-    "zone_badge": "💎 NBA KONTROLLÜ TEK FAVORİ: 231+ (1.66)",
-    "stakes": {
-      "kasa_8000": 400,
-      "kasa_10000": 500,
-      "kasa_15000": 750,
-      "kasa_20000": 1000
-    },
-    "updated_at_tr": "2026-11-29 15:37:37"
-  },
-  "active_signals": [
-    {
-      "signal_id": "CB-775200242_35m",
-      "game_id": "CB-775200242",
-      "raw_game_id": "775200242",
-      "game_name": "Houston Rockets vs Oklahoma City Thunder",
-      "home_team": "Houston Rockets",
-      "away_team": "Oklahoma City Thunder",
-      "quarter": 3,
-      "elapsed_mins": 35.6,
-      "in_decision_window_35m": true,
-      "is_barem_open": true,
-      "current_score": "77-99",
-      "score_gap": 22,
-      "fav1_barem": "231+",
-      "fav1_odd": 1.66,
-      "fav2_barem": "221-230",
-      "fav2_odd": 2.44,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "231+",
-      "target_barem_tr": "231 veya daha fazla",
-      "target_barem_en": "231 or more",
-      "target_t_id": 1846,
-      "target_odd": 1.66,
-      "min_acceptable_odd": 1.51,
-      "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA KONTROLLÜ TEK FAVORİ: 231+ (1.66)",
-      "stakes": {
-        "kasa_8000": 400,
-        "kasa_10000": 500,
-        "kasa_15000": 750,
-        "kasa_20000": 1000
-      },
-      "updated_at_tr": "2026-11-29 15:37:37"
-    }
-  ],
+  "has_active_play_signal": false,
+  "current_play_signal": null,
+  "active_signals": [],
   "live_matches": [
     {
       "signal_id": "CB-775200242_35m",
@@ -91,11 +21,11 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 3,
-      "elapsed_mins": 35.6,
-      "in_decision_window_35m": true,
+      "elapsed_mins": 36.0,
+      "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "77-99",
-      "score_gap": 22,
+      "current_score": "79-99",
+      "score_gap": 20,
       "fav1_barem": "231+",
       "fav1_odd": 1.66,
       "fav2_barem": "221-230",
@@ -116,7 +46,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-11-29 15:37:37"
+      "updated_at_tr": "2026-11-29 15:38:03"
     },
     {
       "signal_id": "CB-775211589_35m",
@@ -126,7 +56,7 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Los Angeles Lakers",
       "quarter": 1,
-      "elapsed_mins": 11.8,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "28-21",
@@ -151,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 15:37:37"
+      "updated_at_tr": "2026-11-29 15:38:03"
     }
   ],
   "recent_history": [
