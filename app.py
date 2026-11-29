@@ -2619,7 +2619,7 @@ def render_v81_live_trial_bankroll():
         )
 
     if len(daily_stats) >= 1:
-        st.markdown(f"##### 📅 Gün Gün Kazanç & İsabet Özeti (`{start_k:,.0f} TL` Başlangıç Kasası — Tekli vs 🛡️ Sigortalı İkili)")
+        st.markdown(f"##### 📅 Gün Gün Kazanç & İsabet Özeti (`{start_k:,.0f} TL` Başlangıç Kasası — Tekli, 🛡️ Sigortalı İkili & 🚀 Kademeli)")
         day_rows = []
         for d in sorted(daily_stats.keys(), reverse=sort_newest):
             s = daily_stats[d]
@@ -2637,6 +2637,7 @@ def render_v81_live_trial_bankroll():
                     "💰 Tekli Kasa": f"{s['k_flat']:,.1f} TL",
                     "Günlük Net (🛡️ Sigortalı İkili)": f"{s['net_ins']:+,.1f} TL",
                     "🛡️ Sigortalı İkili Kasa (1.Fav+2.Fav)": f"{s['k_ins']:,.1f} TL",
+                    "Günlük Net (🚀 Kademeli)": f"{s['net_t']:+,.1f} TL",
                     "🚀 Kademeli Kasa": f"{s['k_tier']:,.1f} TL",
                 }
             )
