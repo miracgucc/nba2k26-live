@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 15:29:33",
-  "timestamp": 1795955373.23,
+  "updated_at_tr": "2026-11-29 15:30:16",
+  "timestamp": 1795955416.98,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 3,
-      "elapsed_mins": 29.7,
+      "elapsed_mins": 30.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "63-86",
-      "score_gap": 23,
+      "current_score": "67-89",
+      "score_gap": 22,
       "fav1_barem": "231+",
-      "fav1_odd": 1.49,
+      "fav1_odd": 1.5,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.08,
+      "fav2_odd": 3.1,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 1.49)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 1.50)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 15:29:32"
+      "updated_at_tr": "2026-11-29 15:30:15"
     },
     {
       "signal_id": "CB-775211589_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 15:29:32"
+      "updated_at_tr": "2026-11-29 15:30:15"
     }
   ],
   "recent_history": [
