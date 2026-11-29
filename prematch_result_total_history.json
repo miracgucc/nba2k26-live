@@ -1706,5 +1706,45 @@
       "2_under_no@160.5": 1.94,
       "2_over_no@160.5": 1.18
     }
+  },
+  "775335692": {
+    "id": "775335692",
+    "league": "nba",
+    "team1": "Cleveland Cavaliers (cyber)",
+    "team2": "Indiana Pacers (cyber)",
+    "startTs": 1795981200,
+    "capturedAt": "2026-11-29 22:30:43",
+    "msOdds": {
+      "1": 1.704,
+      "2": 2.05
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.84,
+      "1_over_yes@190.5": 2.01,
+      "1_under_yes@200.5": 4.89,
+      "1_over_yes@200.5": 2.54,
+      "1_under_yes@210.5": 2.89,
+      "1_over_yes@210.5": 3.96,
+      "1_over_no@180.5": 1.965,
+      "1_over_no@190.5": 1.73,
+      "1_under_no@200.5": 1.104,
+      "1_over_no@200.5": 1.44,
+      "1_under_no@210.5": 1.35,
+      "1_over_no@210.5": 1.165,
+      "2_over_yes@180.5": 2.325,
+      "2_under_yes@190.5": 7.27,
+      "2_over_yes@190.5": 2.785,
+      "2_under_yes@200.5": 4.49,
+      "2_over_yes@200.5": 3.63,
+      "2_under_yes@210.5": 3.096,
+      "2_over_yes@210.5": 5.74,
+      "2_over_no@180.5": 1.55,
+      "2_under_no@190.5": 1.025,
+      "2_over_no@190.5": 1.375,
+      "2_under_no@200.5": 1.125,
+      "2_over_no@200.5": 1.232,
+      "2_under_no@210.5": 1.31,
+      "2_over_no@210.5": 1.065
+    }
   }
 }
