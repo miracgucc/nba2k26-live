@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 22:14:37",
-  "timestamp": 1795979677.06,
+  "updated_at_tr": "2026-11-29 22:15:20",
+  "timestamp": 1795979720.82,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Detroit Pistons",
       "away_team": "New York Knicks",
       "quarter": 3,
-      "elapsed_mins": 32.7,
-      "in_decision_window_35m": false,
+      "elapsed_mins": 33.4,
+      "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "79-82",
-      "score_gap": 3,
+      "current_score": "79-84",
+      "score_gap": 5,
       "fav1_barem": "231+",
-      "fav1_odd": 1.8,
+      "fav1_odd": 1.9,
       "fav2_barem": "221-230",
-      "fav2_odd": 2.59,
+      "fav2_odd": 2.47,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 3 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 22:14:35"
+      "updated_at_tr": "2026-11-29 22:15:19"
     },
     {
       "signal_id": "CB-775326334_35m",
@@ -56,11 +56,11 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 1,
-      "elapsed_mins": 11.8,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "21-26",
-      "score_gap": 5,
+      "current_score": "21-28",
+      "score_gap": 7,
       "fav1_barem": "201-210",
       "fav1_odd": 3.79,
       "fav2_barem": "211-220",
@@ -81,10 +81,29 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 22:14:35"
+      "updated_at_tr": "2026-11-29 22:15:19"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-775316937_35m",
+      "game_id": "CB-775316937",
+      "raw_game_id": "775316937",
+      "date": "2026-11-29",
+      "game_name": "Detroit Pistons vs New York Knicks",
+      "current_score": "79-84",
+      "score_gap": 5,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-775307756_35m",
       "game_id": "CB-775307756",
@@ -407,25 +426,6 @@
       "actual_score": "116-98",
       "actual_range": "211-220",
       "result": "PAS"
-    },
-    {
-      "signal_id": "CB-775131027_35m",
-      "game_id": "CB-775131027",
-      "raw_game_id": "775131027",
-      "date": "2026-11-29",
-      "game_name": "Detroit Pistons vs Denver Nuggets",
-      "current_score": "65-81",
-      "score_gap": 16,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "191-200",
-      "target_barem_tr": "191-200",
-      "target_t_id": 1842,
-      "target_odd": 2.31,
-      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (Düşük Kalan Sayı (49.5 ≤ 50.5 — %78.6)): 191-200 (2.31)",
-      "actual_score": "82-105",
-      "actual_range": "181-190",
-      "result": "YATTI"
     }
   ]
 }
