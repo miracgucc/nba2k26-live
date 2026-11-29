@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 21:00:30",
-  "timestamp": 1795975230.51,
+  "updated_at_tr": "2026-11-29 21:01:11",
+  "timestamp": 1795975271.81,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -24,8 +24,8 @@
       "elapsed_mins": 14.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "26-27",
-      "score_gap": 1,
+      "current_score": "26-28",
+      "score_gap": 2,
       "fav1_barem": "191-200",
       "fav1_odd": 3.58,
       "fav2_barem": "201-210",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:00:29"
+      "updated_at_tr": "2026-11-29 21:01:10"
     },
     {
       "signal_id": "CB-775295730_35m",
@@ -56,10 +56,10 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 40.6,
+      "elapsed_mins": 41.3,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "90-87",
+      "current_score": "92-89",
       "score_gap": 3,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:00:29"
+      "updated_at_tr": "2026-11-29 21:01:10"
     }
   ],
   "recent_history": [
