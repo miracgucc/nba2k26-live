@@ -680,5 +680,41 @@
       "2_under_no@210.5": 1.43,
       "2_over_no@210.5": 1.47
     }
+  },
+  "775206286": {
+    "id": "775206286",
+    "league": "euro",
+    "team1": "Paris (cyber)",
+    "team2": "Hapoel Tel Aviv (cyber)",
+    "startTs": 1795953900,
+    "capturedAt": "2026-11-29 14:55:18",
+    "msOdds": {
+      "1": 2.025,
+      "2": 1.79
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 6.27,
+      "1_over_yes@140.5": 2.83,
+      "1_under_yes@150.5": 3.57,
+      "1_over_yes@150.5": 4.26,
+      "1_under_yes@160.5": 2.45,
+      "1_under_no@140.5": 1.05,
+      "1_over_no@140.5": 1.365,
+      "1_under_no@150.5": 1.24,
+      "1_over_no@150.5": 1.14,
+      "1_under_no@160.5": 1.475,
+      "2_under_yes@140.5": 7.39,
+      "2_over_yes@140.5": 2.27,
+      "2_under_yes@150.5": 3.66,
+      "2_over_yes@150.5": 3.295,
+      "2_under_yes@160.5": 2.32,
+      "2_over_yes@160.5": 6.93,
+      "2_under_no@140.5": 1.025,
+      "2_over_no@140.5": 1.575,
+      "2_under_no@150.5": 1.23,
+      "2_over_no@150.5": 1.275,
+      "2_under_no@160.5": 1.552,
+      "2_over_no@160.5": 1.032
+    }
   }
 }
