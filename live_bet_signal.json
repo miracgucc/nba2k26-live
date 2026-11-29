@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 21:14:04",
-  "timestamp": 1795976044.63,
+  "updated_at_tr": "2026-11-29 21:14:42",
+  "timestamp": 1795976082.27,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:14:03"
+      "updated_at_tr": "2026-11-29 21:14:41"
     },
     {
       "signal_id": "CB-775307756_35m",
@@ -56,15 +56,15 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Minnesota Timberwolves",
       "quarter": 2,
-      "elapsed_mins": 22.9,
+      "elapsed_mins": 23.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "45-48",
-      "score_gap": 3,
+      "current_score": "47-48",
+      "score_gap": 1,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.87,
+      "fav1_odd": 2.81,
       "fav2_barem": "191-200",
-      "fav2_odd": 3.59,
+      "fav2_odd": 3.62,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 2.87)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 2.81)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:14:03"
+      "updated_at_tr": "2026-11-29 21:14:41"
     },
     {
       "signal_id": "CB-775295730_35m",
@@ -94,8 +94,8 @@
       "elapsed_mins": 47.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "108-102",
-      "score_gap": 6,
+      "current_score": "110-102",
+      "score_gap": 8,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 21:14:03"
+      "updated_at_tr": "2026-11-29 21:14:41"
     }
   ],
   "recent_history": [
