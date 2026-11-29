@@ -1352,5 +1352,41 @@
       "2_over_no@140.5": 1.05,
       "2_under_no@160.5": 1.07
     }
+  },
+  "775295730": {
+    "id": "775295730",
+    "league": "nba",
+    "team1": "Oklahoma City Thunder (cyber)",
+    "team2": "Dallas Mavericks (cyber)",
+    "startTs": 1795971600,
+    "capturedAt": "2026-11-29 19:50:36",
+    "msOdds": {
+      "1": 1.125,
+      "2": 4.5
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.19,
+      "1_under_yes@190.5": 6.57,
+      "1_over_yes@190.5": 1.39,
+      "1_under_yes@200.5": 3.315,
+      "1_over_yes@200.5": 1.82,
+      "1_under_yes@210.5": 2.08,
+      "1_over_yes@210.5": 2.61,
+      "1_over_no@180.5": 3.69,
+      "1_under_no@190.5": 1.045,
+      "1_over_no@190.5": 2.73,
+      "1_under_no@200.5": 1.275,
+      "1_over_no@200.5": 1.99,
+      "1_under_no@210.5": 1.685,
+      "1_over_no@210.5": 1.42,
+      "2_over_yes@180.5": 4.85,
+      "2_over_yes@190.5": 5.75,
+      "2_over_yes@200.5": 7.9,
+      "2_under_yes@210.5": 7.11,
+      "2_over_no@180.5": 1.104,
+      "2_over_no@190.5": 1.065,
+      "2_over_no@200.5": 1.016,
+      "2_under_no@210.5": 1.03
+    }
   }
 }
