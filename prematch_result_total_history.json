@@ -1152,5 +1152,39 @@
       "2_under_no@210.5": 1.27,
       "2_over_no@210.5": 2.09
     }
+  },
+  "775259365": {
+    "id": "775259365",
+    "league": "euro",
+    "team1": "Hapoel Tel Aviv (cyber)",
+    "team2": "Valencia (cyber)",
+    "startTs": 1795964700,
+    "capturedAt": "2026-11-29 17:55:36",
+    "msOdds": {
+      "1": 2.15,
+      "2": 1.64
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 7.12,
+      "1_over_yes@140.5": 3.0,
+      "1_under_yes@150.5": 3.93,
+      "1_over_yes@150.5": 4.4,
+      "1_under_yes@160.5": 2.816,
+      "1_under_no@140.5": 1.03,
+      "1_over_no@140.5": 1.325,
+      "1_under_no@150.5": 1.168,
+      "1_over_no@150.5": 1.13,
+      "1_under_no@160.5": 1.368,
+      "2_under_yes@140.5": 4.61,
+      "2_over_yes@140.5": 2.475,
+      "2_under_yes@150.5": 2.664,
+      "2_over_yes@150.5": 4.05,
+      "2_under_yes@160.5": 2.025,
+      "2_under_no@140.5": 1.12,
+      "2_over_no@140.5": 1.464,
+      "2_under_no@150.5": 1.405,
+      "2_over_no@150.5": 1.155,
+      "2_under_no@160.5": 1.72
+    }
   }
 }
