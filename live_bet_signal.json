@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 09:02:25",
-  "timestamp": 1795932145.9,
+  "updated_at_tr": "2026-11-29 09:03:03",
+  "timestamp": 1795932183.42,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 09:02:24"
+      "updated_at_tr": "2026-11-29 09:03:02"
     },
     {
       "signal_id": "CB-775116005_35m",
@@ -56,10 +56,10 @@
       "home_team": "New York Knicks",
       "away_team": "Atlanta Hawks",
       "quarter": 4,
-      "elapsed_mins": 39.6,
+      "elapsed_mins": 40.3,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "64-74",
+      "current_score": "66-76",
       "score_gap": 10,
       "fav1_barem": "171-180",
       "fav1_odd": 0.0,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 09:02:24"
+      "updated_at_tr": "2026-11-29 09:03:02"
     }
   ],
   "recent_history": [
