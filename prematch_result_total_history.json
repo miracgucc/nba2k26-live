@@ -1186,5 +1186,43 @@
       "2_over_no@150.5": 1.155,
       "2_under_no@160.5": 1.72
     }
+  },
+  "775271763": {
+    "id": "775271763",
+    "league": "nba",
+    "team1": "Detroit Pistons (cyber)",
+    "team2": "Los Angeles Clippers (cyber)",
+    "startTs": 1795966800,
+    "capturedAt": "2026-11-29 18:30:25",
+    "msOdds": {
+      "1": 2.025,
+      "2": 1.72
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.115,
+      "1_over_yes@190.5": 2.38,
+      "1_under_yes@200.5": 5.46,
+      "1_over_yes@200.5": 3.13,
+      "1_under_yes@210.5": 3.352,
+      "1_over_yes@210.5": 4.88,
+      "1_over_no@180.5": 1.66,
+      "1_over_no@190.5": 1.5,
+      "1_under_no@200.5": 1.08,
+      "1_over_no@200.5": 1.304,
+      "1_under_no@210.5": 1.27,
+      "1_over_no@210.5": 1.104,
+      "2_over_yes@180.5": 1.885,
+      "2_over_yes@190.5": 2.1,
+      "2_under_yes@200.5": 4.2,
+      "2_over_yes@200.5": 2.815,
+      "2_under_yes@210.5": 2.65,
+      "2_over_yes@210.5": 4.63,
+      "2_over_no@180.5": 1.92,
+      "2_over_no@190.5": 1.67,
+      "2_under_no@200.5": 1.144,
+      "2_over_no@200.5": 1.368,
+      "2_under_no@210.5": 1.41,
+      "2_over_no@210.5": 1.115
+    }
   }
 }
