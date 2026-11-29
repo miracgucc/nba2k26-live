@@ -2126,5 +2126,37 @@
       "2_over_no@150.5": 1.155,
       "2_under_no@160.5": 1.336
     }
+  },
+  "775373606": {
+    "id": "775373606",
+    "league": "nba",
+    "team1": "Golden State Warriors (cyber)",
+    "team2": "Los Angeles Lakers (cyber)",
+    "startTs": 1795993200,
+    "capturedAt": "2026-11-30 01:51:05",
+    "msOdds": {
+      "1": 1.168,
+      "2": 3.95
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.17,
+      "1_over_yes@190.5": 1.184,
+      "1_over_yes@200.5": 1.27,
+      "1_under_yes@210.5": 7.03,
+      "1_over_yes@210.5": 1.43,
+      "1_over_no@180.5": 3.91,
+      "1_over_no@190.5": 3.74,
+      "1_over_no@200.5": 3.344,
+      "1_under_no@210.5": 1.03,
+      "1_over_no@210.5": 2.584,
+      "2_over_yes@180.5": 3.96,
+      "2_over_yes@190.5": 3.99,
+      "2_over_yes@200.5": 4.11,
+      "2_over_yes@210.5": 4.47,
+      "2_over_no@180.5": 1.165,
+      "2_over_no@190.5": 1.16,
+      "2_over_no@200.5": 1.152,
+      "2_over_no@210.5": 1.125
+    }
   }
 }
