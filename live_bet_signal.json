@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 05:53:00",
-  "timestamp": 1795920780.73,
+  "updated_at_tr": "2026-11-29 05:53:41",
+  "timestamp": 1795920821.74,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 05:52:59"
+      "updated_at_tr": "2026-11-29 05:53:40"
     },
     {
       "signal_id": "CB-775092201_35m",
@@ -56,15 +56,15 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 2,
-      "elapsed_mins": 21.4,
+      "elapsed_mins": 22.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "48-49",
-      "score_gap": 1,
+      "current_score": "50-52",
+      "score_gap": 2,
       "fav1_barem": "231+",
-      "fav1_odd": 2.29,
+      "fav1_odd": 2.48,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.39,
+      "fav2_odd": 3.42,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 231+: 2.29)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 231+: 2.48)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 05:52:59"
+      "updated_at_tr": "2026-11-29 05:53:40"
     },
     {
       "signal_id": "CB-775085902_35m",
@@ -91,7 +91,7 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 47.7,
+      "elapsed_mins": 48.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "95-109",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 05:52:59"
+      "updated_at_tr": "2026-11-29 05:53:40"
     }
   ],
   "recent_history": [
