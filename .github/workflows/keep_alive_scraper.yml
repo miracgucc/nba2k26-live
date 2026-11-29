@@ -86,7 +86,10 @@ jobs:
               if os.path.exists('euro_matches_data.csv'):
                   shutil.copyfile('euro_matches_data.csv', 'cloud_euro_matches_backup.csv')
               try:
-                  subprocess.run(['git', 'add', '-f', 'cloud_symmetry_backup.csv', 'cloud_matches_backup.csv', 'cloud_nba2k27_symmetry_backup.csv', 'cloud_nba2k27_matches_backup.csv', 'cloud_euro_symmetry_backup.csv', 'cloud_euro_matches_backup.csv', 'live_bet_signal.json'], timeout=10)
+                  add_files = ['cloud_symmetry_backup.csv', 'cloud_matches_backup.csv', 'cloud_nba2k27_symmetry_backup.csv', 'cloud_nba2k27_matches_backup.csv', 'cloud_euro_symmetry_backup.csv', 'cloud_euro_matches_backup.csv', 'live_bet_signal.json']
+                  if os.path.exists('prematch_result_total_history.json'):
+                      add_files.append('prematch_result_total_history.json')
+                  subprocess.run(['git', 'add', '-f'] + add_files, timeout=10)
                   subprocess.run(['git', 'checkout', '--', '.'], timeout=10)
                   diff_res = subprocess.run(['git', 'diff', '--staged', '--quiet'])
                   if diff_res.returncode != 0:

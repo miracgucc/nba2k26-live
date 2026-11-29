@@ -579,8 +579,21 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
             )
 
         outcomes = []
+        result_total_odds = {}
+        ms_odds = {"1": 0.0, "2": 0.0}
+        _t_to_code = {
+            (2663, 197): "1_over_yes",
+            (2663, 196): "1_under_yes",
+            (2663, 207): "1_over_no",
+            (2663, 206): "1_under_no",
+            (2665, 192): "2_over_yes",
+            (2665, 191): "2_under_yes",
+            (2665, 212): "2_over_no",
+            (2665, 211): "2_under_no",
+        }
         for ge_grp in src.get("GE") or []:
-            if ge_grp.get("G") == 3319 or ge_grp.get("GS") == 1322:
+            g_id = ge_grp.get("G")
+            if g_id == 3319 or ge_grp.get("GS") == 1322:
                 for col in ge_grp.get("E") or []:
                     if isinstance(col, list):
                         for ev in col:
@@ -593,6 +606,36 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
                                     "parameter": ev.get("P"),
                                 }
                             )
+            elif g_id in (2663, 2665):
+                for col in ge_grp.get("E") or []:
+                    ev_list = col if isinstance(col, list) else [col]
+                    for ev in ev_list:
+                        if not isinstance(ev, dict) or ev.get("B") or ev.get("L"):
+                            continue
+                        t_id = int(ev.get("T", 0) or 0)
+                        p_val = ev.get("P")
+                        c_val = ev.get("C")
+                        code_k = _t_to_code.get((g_id, t_id))
+                        if code_k and p_val is not None and c_val is not None:
+                            try:
+                                pf = round(float(p_val), 1)
+                                cf = round(float(c_val), 3)
+                                if cf > 1.001:
+                                    result_total_odds[f"{code_k}@{pf:.1f}"] = cf
+                            except Exception:
+                                pass
+            elif g_id == 101:
+                for col in ge_grp.get("E") or []:
+                    ev_list = col if isinstance(col, list) else [col]
+                    for ev in ev_list:
+                        if not isinstance(ev, dict):
+                            continue
+                        t_id = int(ev.get("T", 0) or 0)
+                        c_val = ev.get("C")
+                        if t_id == 401 and c_val:
+                            ms_odds["1"] = float(c_val)
+                        elif t_id == 402 and c_val:
+                            ms_odds["2"] = float(c_val)
 
         cp = sc.get("CP")
         cps = str(sc.get("CPS", "") or "")
@@ -607,23 +650,33 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
             or "starting" in sls_str
         )
         is_game_over = "final" in cps.lower() or "ended" in cps.lower() or bool(src.get("F"))
+        start_ts = int(src.get("S", 0) or item.get("S", 0) or 0)
 
-        parsed_games.append(
-            {
-                "id": gid,
-                "team1": str(src.get("O1", "")).strip(),
-                "team2": str(src.get("O2", "")).strip(),
-                "score1": int(fs.get("S1", 0) or 0),
-                "score2": int(fs.get("S2", 0) or 0),
-                "period": cps,
-                "quarter": int(cp) if cp is not None else 1,
-                "periodScores": period_scores,
-                "timeInSeconds": int(sc.get("TS", 0) or 0),
-                "isNotStarted": is_not_started,
-                "isGameOver": is_game_over,
-                "outcomes": outcomes,
-            }
-        )
+        g_obj = {
+            "id": gid,
+            "league": cfg["key"],
+            "team1": str(src.get("O1", "")).strip(),
+            "team2": str(src.get("O2", "")).strip(),
+            "score1": int(fs.get("S1", 0) or 0),
+            "score2": int(fs.get("S2", 0) or 0),
+            "period": cps,
+            "quarter": int(cp) if cp is not None else 1,
+            "periodScores": period_scores,
+            "timeInSeconds": int(sc.get("TS", 0) or 0),
+            "startTs": start_ts,
+            "isNotStarted": is_not_started,
+            "isGameOver": is_game_over,
+            "outcomes": outcomes,
+            "resultTotalOdds": result_total_odds,
+            "msOdds": ms_odds,
+        }
+        parsed_games.append(g_obj)
+
+        if result_total_odds:
+            try:
+                _save_prematch_result_total_snapshot(g_obj)
+            except Exception:
+                pass
 
     try:
         conn.close()
@@ -631,6 +684,72 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
         pass
 
     return parsed_games
+
+
+def _get_prematch_rt_cache_paths() -> list[str]:
+    p1 = os.path.join(BASE_DIR, "prematch_result_total_history.json")
+    t_dir = os.path.join(tempfile.gettempdir(), "nba2k26_locks")
+    os.makedirs(t_dir, exist_ok=True)
+    p2 = os.path.join(t_dir, "prematch_result_total_history.json")
+    return [p1, p2]
+
+
+def load_prematch_result_total_history() -> dict:
+    """Load persisted pre-match (-10 min) 1./2. Sonuç + Toplam odds snapshots across all matches."""
+    merged = {}
+    for p in _get_prematch_rt_cache_paths():
+        if os.path.exists(p):
+            try:
+                with open(p, "r", encoding="utf-8") as f:
+                    d = json.load(f)
+                    if isinstance(d, dict):
+                        for k, v in d.items():
+                            if k not in merged or len(v.get("resultTotalOdds", {})) >= len(merged[k].get("resultTotalOdds", {})):
+                                merged[k] = v
+            except Exception:
+                pass
+    return merged
+
+
+def _save_prematch_result_total_snapshot(g_obj: dict):
+    """Persist pre-match (-10 min) 1./2. Sonuç + Toplam odds the moment a match opens on the site."""
+    gid = str(g_obj.get("id", "")).strip()
+    rt_odds = g_obj.get("resultTotalOdds") or {}
+    if not gid or not rt_odds:
+        return
+    with _FILE_LOCK:
+        hist = load_prematch_result_total_history()
+        prev = hist.get(gid, {})
+        # Once locked before tip-off, preserve the pre-match odds
+        prev_odds = prev.get("resultTotalOdds") or {}
+        merged_odds = dict(prev_odds)
+        if not merged_odds:
+            merged_odds.update(rt_odds)
+        now_tr = datetime.now(TR_TZ).strftime("%Y-%m-%d %H:%M:%S")
+        hist[gid] = {
+            "id": gid,
+            "league": g_obj.get("league", prev.get("league", "nba")),
+            "team1": g_obj.get("team1", prev.get("team1", "")),
+            "team2": g_obj.get("team2", prev.get("team2", "")),
+            "startTs": int(g_obj.get("startTs", 0) or prev.get("startTs", 0) or 0),
+            "capturedAt": prev.get("capturedAt", now_tr),
+            "msOdds": g_obj.get("msOdds") if (g_obj.get("msOdds") or {}).get("1") else prev.get("msOdds", {"1": 0.0, "2": 0.0}),
+            "resultTotalOdds": merged_odds,
+        }
+        # Keep most recent 400 games so file stays tiny and fast
+        if len(hist) > 400:
+            sorted_keys = sorted(hist.keys(), key=lambda k: int(re.sub(r"\D", "", str(k)) or 0))
+            for old_k in sorted_keys[:-400]:
+                hist.pop(old_k, None)
+        for p in _get_prematch_rt_cache_paths():
+            try:
+                tmp_p = p + ".tmp"
+                with open(tmp_p, "w", encoding="utf-8") as f:
+                    json.dump(hist, f, ensure_ascii=False, indent=2)
+                os.replace(tmp_p, p)
+            except Exception:
+                pass
+
 
 
 def fetch_active_match_urls(domain: str, league: str = "nba") -> list:

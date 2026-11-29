@@ -21,13 +21,17 @@ from period_predictor import (
     analyze_archive_4500_symmetry,
     analyze_barem_symmetry,
     analyze_matchup_live_summary,
+    analyze_prematch_result_total_archive,
     analyze_sequential_barem_wave,
     analyze_smart_35m_decision,
     analyze_team_pair_history,
     build_q3_q4_streak_signal,
     build_team_pair_table,
+    build_top_archive_result_total_matchups,
+    evaluate_result_total_outcome_hit,
     get_cluster_from_score,
     get_csv_headers,
+    get_default_prematch_result_total_lines,
     get_league_config,
     get_range_from_score,
     predict_live_inplay,
@@ -40,7 +44,9 @@ from pull_today_results import discover_active_domain, pull_today_results
 from run_live_auto_scraper import (
     CACHE_FILE,
     _get_scraper_paths,
+    fetch_all_live_games_via_api,
     init_csv,
+    load_prematch_result_total_history,
     merge_cloud_backups,
     run_auto_scraper,
 )
@@ -108,7 +114,7 @@ EXP_REM_DEC = float(LEAGUE_CFG["exp_rem_decision"])
 SCRAPE_LOCK = threading.Lock()
 
 
-ENGINE_VERSION = "v8.6-late-q3-35m33s-29m33s-lock"
+ENGINE_VERSION = "v8.7-prematch-result-total-archive"
 
 
 @st.cache_resource
@@ -141,6 +147,7 @@ def _ensure_clean_git_tracked_files(v: str = "v8.1.3"):
                     "cloud_euro_matches_backup.csv",
                     "euro_live_matches_state.json",
                     "live_bet_signal.json",
+                    "prematch_result_total_history.json",
                     "app.py",
                     "period_predictor.py",
                     "run_live_auto_scraper.py",
@@ -2678,6 +2685,479 @@ def render_v81_live_trial_bankroll():
 
 
 render_v81_live_trial_bankroll()
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SECTION 2.8: PRE-MATCH (-10 MIN) "1. SONUÇ + TOPLAM" & "2. SONUÇ + TOPLAM"
+# LIVE ODDS SCANNER & 20,600+ ARCHIVE ANALYSIS SYSTEM
+# ─────────────────────────────────────────────────────────────────────────────
+@st.cache_data(ttl=12, show_spinner=False)
+def _fetch_all_prematch_rt_live_feeds() -> dict:
+    """Fetch live & upcoming (-10 min) games across NBA 2K26, Cyber EuroLeague, and NBA 2K27 with G=2663 & G=2665 odds."""
+    out = {}
+    for lg_k in ("nba", "euro", "nba2k27"):
+        try:
+            out[lg_k] = fetch_all_live_games_via_api(league=lg_k)
+        except Exception:
+            out[lg_k] = []
+    return out
+
+
+@st.cache_data(ttl=20, show_spinner=False)
+def _fetch_github_prematch_rt_history() -> dict:
+    try:
+        import urllib.request
+        url = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/main/prematch_result_total_history.json"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"})
+        with urllib.request.urlopen(req, timeout=4) as resp:
+            if resp.status == 200:
+                d = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                return d if isinstance(d, dict) else {}
+    except Exception:
+        pass
+    return {}
+
+
+@st.cache_data(ttl=180, show_spinner=False)
+def _cached_top_archive_rt_matchups(league_k: str, min_g: int, only_yes: bool) -> list[dict]:
+    df_m = load_completed_matches(league_k)
+    return build_top_archive_result_total_matchups(df_m, league=league_k, min_games=min_g, only_yes=only_yes)
+
+
+@st.fragment
+def render_prematch_result_total_system():
+    st.markdown(
+        '<div class="section-hdr">⏰ Maç Başlamadan 10 Dk Önce Açılan "1. Sonuç + Toplam" & "2. Sonuç + Toplam" — Canlı Oran & 20.600+ Arşiv Bahis Sistemi</div>',
+        unsafe_allow_html=True,
+    )
+    st.caption(
+        "📌 Bu bölüm **35./29. dakika barem sisteminden tamamen bağımsızdır.** Maçlar başlamadan ~10 dakika önce sitede açılan "
+        "**`1. Sonuç + Toplam` (Ev Sahibi Kazanır + Alt/Üst — Evet/Hayır)** ve **`2. Sonuç + Toplam` (Deplasman Kazanır + Alt/Üst — Evet/Hayır)** "
+        "seçeneklerini **20.605 geçmiş arşiv maçı (10.811 NBA 2K26 + 9.571 Cyber EuroLeague + 223 NBA 2K27)** üzerinden analiz ederek en yüksek yüzdeli ve en değerli bahisleri çıkarır."
+    )
+
+    rt_mode = st.radio(
+        "🎯 Maç Öncesi (-10 Dk) Sonuç + Toplam Modülü Seçin:",
+        [
+            "📡 1. Canlı & Yaklaşan Maçlar (-10 Dk Açılan Oranlar & Otomatik Bahis Önerileri)",
+            "🔍 2. Manuel İki Takım Seçici (20.600+ Arşivden 1. ve 2. Sonuç + Toplam Hesaplayıcı)",
+            "🏆 3. Tüm Arşivdeki En Banko '1./2. Sonuç + Toplam' Altın Eşleşmeler (%65–%100)",
+        ],
+        index=0,
+        horizontal=True,
+        key="prematch_rt_main_mode_radio",
+    )
+
+    archive_map = {
+        "nba": load_completed_matches("nba"),
+        "euro": load_completed_matches("euro"),
+        "nba2k27": load_completed_matches("nba2k27"),
+    }
+    lg_badge_map = {
+        "nba": "🏀 NBA 2K26",
+        "euro": "🇪🇺 Cyber EuroLeague",
+        "nba2k27": "🎮 NBA 2K27",
+    }
+
+    def _render_pick_cards(an: dict, has_live_odds: bool):
+        p_pri = an.get("best_primary")
+        p_safe = an.get("best_safe")
+        p_high = an.get("best_high_odd")
+        b_g1 = (an.get("best_by_group") or {}).get("1")
+        b_g2 = (an.get("best_by_group") or {}).get("2")
+
+        c1, c2, c3 = st.columns(3)
+        for col_obj, title_lbl, item, b_color, bg_color in [
+            (c1, "👑 1. ANA ÖNERİ (İdeal Oran & Arşiv Gücü)", p_pri, "#10b981", "rgba(16,185,129,0.11)"),
+            (c2, "🛡️ 2. GÜVENLİ KALKAN (%68+ Arşiv Tutma)", p_safe, "#3b82f6", "rgba(59,130,246,0.11)"),
+            (c3, "🔥 3. YÜKSEK ORANLI 'EVET' FIRSATI", p_high, "#f59e0b", "rgba(245,158,11,0.11)"),
+        ]:
+            with col_obj:
+                if not item:
+                    st.info(f"{title_lbl}: Veri yok")
+                    continue
+                odd_str = (
+                    f"Canlı Oran: <b>@{item['live_odd']:.2f}</b> (Adil: @{item['fair_odd']:.2f} | Değer: <b>{item['ev_1000_tl']:+.0f} TL</b>/1000)"
+                    if (has_live_odds and item.get("live_odd", 0) > 1.001)
+                    else f"Adil Oran: <b>@{item['fair_odd']:.2f}</b> (En Az <b>@{item['min_value_odd']:.2f}+</b> Orandan Oynanır)"
+                )
+                st.markdown(
+                    f"""
+                    <div style="background:{bg_color}; border:1.5px solid {b_color}; border-radius:10px; padding:0.75rem 0.9rem; margin-bottom:0.5rem;">
+                        <div style="font-size:0.76rem; font-weight:800; color:{b_color}; letter-spacing:0.3px;">{title_lbl}</div>
+                        <div style="font-size:1.02rem; font-weight:900; color:var(--text-primary); margin:0.25rem 0;">🎯 {item['option_label']}</div>
+                        <div style="font-size:0.80rem; color:var(--text-secondary); margin-bottom:0.25rem;">📌 Şart: <b>{item['condition_desc']}</b></div>
+                        <div style="font-size:0.82rem; color:var(--text-primary);">{odd_str}</div>
+                        <div style="font-size:0.78rem; color:var(--text-secondary); margin-top:0.25rem;">
+                            📊 Birleşik İhtimal: <b>%{item['blend_pct']:.1f}</b> • H2H: <b>{item['h2h_hits']}/{item['h2h_total']} (%{item['h2h_pct']:.1f})</b> • Son 15 H2H: <b>%{item['last15_pct']:.1f}</b>
+                        </div>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+
+        g_c1, g_c2 = st.columns(2)
+        for g_col, g_title, g_item in [
+            (g_c1, f"🏠 En Güçlü '1. Sonuç + Toplam' ({an['team1']})", b_g1),
+            (g_c2, f"✈️ En Güçlü '2. Sonuç + Toplam' ({an['team2']})", b_g2),
+        ]:
+            with g_col:
+                if g_item:
+                    g_odd_txt = (
+                        f"Canlı: @{g_item['live_odd']:.2f} ({g_item['ev_1000_tl']:+.0f} TL/1000)"
+                        if (has_live_odds and g_item.get("live_odd", 0) > 1.001)
+                        else f"Adil Oran: @{g_item['fair_odd']:.2f}"
+                    )
+                    st.caption(
+                        f"**{g_title}:** 🎯 **`{g_item['option_label']}`** — Arşiv: **`%{g_item['blend_pct']:.1f}`** "
+                        f"(`H2H: {g_item['h2h_hits']}/{g_item['h2h_total']} = %{g_item['h2h_pct']:.1f}`) • **{g_odd_txt}**"
+                    )
+
+    def _build_rt_dataframe(rows: list[dict], has_live_odds: bool, filter_choice: str = "Tümü") -> pd.DataFrame:
+        out_rows = []
+        for r in rows:
+            if "Sadece 1. Sonuç" in filter_choice and r["side"] != "1":
+                continue
+            if "Sadece 2. Sonuç" in filter_choice and r["side"] != "2":
+                continue
+            if "Sadece EVET" in filter_choice and not r["is_yes"]:
+                continue
+            if "Sadece HAYIR" in filter_choice and r["is_yes"]:
+                continue
+            if has_live_odds and "Sadece Sitede Açık" in filter_choice and r["live_odd"] <= 1.001:
+                continue
+            row_d = {
+                "Market Grubu": r["group_label"],
+                "Toplam Baremi": f"{r['line']:.1f}",
+                "Bahis Seçeneği": r["option_label"],
+                "Kazanma Şartı": r["condition_desc"],
+                "Tür": "✅ EVET (Tek Taraf + Toplam)" if r["is_yes"] else "🛡️ HAYIR (Çifte Kalkan)",
+                "H2H Tutma (Adet)": f"{r['h2h_hits']}/{r['h2h_total']} (%{r['h2h_pct']:.1f})",
+                "Tam Saha (Ev/Dep) H2H": f"{r['exact_hits']}/{r['exact_total']} (%{r['exact_pct']:.1f})",
+                "Son 15 H2H %": f"%{r['last15_pct']:.1f}",
+                "Genel Ev/Dep %": f"%{r['gen_pct']:.1f}",
+                "🎯 Birleşik Gerçek %": f"%{r['blend_pct']:.1f}",
+                "Adil Oran": f"@{r['fair_odd']:.2f}",
+                "En Az Oynanacak Oran": f"@{r['min_value_odd']:.2f}+",
+            }
+            if has_live_odds:
+                row_d["📡 Sitedeki Canlı Oran"] = f"@{r['live_odd']:.3f}" if r["live_odd"] > 1.001 else "Açık Değil"
+                row_d["💰 1.000 TL Başı Değer"] = (
+                    f"{r['ev_1000_tl']:+.0f} TL (%{r['roi_exp_pct']:+.1f})"
+                    if r["live_odd"] > 1.001
+                    else "-"
+                )
+            out_rows.append(row_d)
+        return pd.DataFrame(out_rows)
+
+    # ═════════════════════════════════════════════════════════════════════════
+    # SUB-VIEW 1: LIVE & UPCOMING (-10 MIN) AUTO SCANNER
+    # ═════════════════════════════════════════════════════════════════════════
+    if rt_mode.startswith("📡 1."):
+        col_r1, col_r2 = st.columns([3.5, 1.2])
+        with col_r1:
+            st.markdown(
+                "##### 📡 Şu An Başlamasına ~10 Dk Kalan (Oranları Açık) & Canlı Oynanan Maçların `1./2. Sonuç + Toplam` Analizi"
+            )
+        with col_r2:
+            if st.button("🔄 -10 Dk Canlı Oranları Şimdi Yenile", use_container_width=True, key="btn_refresh_prematch_rt"):
+                _fetch_all_prematch_rt_live_feeds.clear()
+
+        live_feeds = _fetch_all_prematch_rt_live_feeds()
+        rt_history = dict(_fetch_github_prematch_rt_history())
+        for _hk, _hv in load_prematch_result_total_history().items():
+            if _hk not in rt_history or len(_hv.get("resultTotalOdds", {})) >= len(rt_history[_hk].get("resultTotalOdds", {})):
+                rt_history[_hk] = _hv
+        now_ts = int(time.time())
+
+        upcoming_cards = []
+        inplay_cards = []
+        for lg_k in ("nba", "euro", "nba2k27"):
+            for g in live_feeds.get(lg_k, []):
+                gid = str(g.get("id", "")).strip()
+                cached_snap = rt_history.get(gid, {})
+                rt_odds = g.get("resultTotalOdds") or cached_snap.get("resultTotalOdds") or {}
+                ms_odds = g.get("msOdds") if (g.get("msOdds") or {}).get("1") else cached_snap.get("msOdds", {"1": 0.0, "2": 0.0})
+                g_enriched = dict(g)
+                g_enriched["resultTotalOdds"] = rt_odds
+                g_enriched["msOdds"] = ms_odds
+                g_enriched["hadCachedOdds"] = bool(rt_odds)
+                if g.get("isNotStarted") or bool(g.get("resultTotalOdds")):
+                    upcoming_cards.append(g_enriched)
+                elif not g.get("isGameOver"):
+                    inplay_cards.append(g_enriched)
+
+        if upcoming_cards:
+            st.success(
+                f"⏳ **Şu An Başlamasına ~10 Dakika Kalan & Sitede `1. Sonuç + Toplam` / `2. Sonuç + Toplam` Bahisleri Açık Olan {len(upcoming_cards)} Maç Yakalandı!**"
+            )
+            for ug in upcoming_cards:
+                lg_k = ug.get("league", "nba")
+                df_arch = archive_map.get(lg_k)
+                rt_odds = ug.get("resultTotalOdds") or {}
+                ms_o = ug.get("msOdds") or {}
+                s_ts = int(ug.get("startTs", 0) or 0)
+                mins_to_start = round((s_ts - now_ts) / 60.0, 1) if s_ts > now_ts else 0.0
+                start_badge = f"⏳ Başlamasına {mins_to_start:.1f} Dk Kaldı" if mins_to_start > 0 else "⏳ Başlamak Üzere (Maç Öncesi Oranları Açık)"
+                ms_badge = f"MS 1: @{ms_o.get('1', 0):.2f} | MS 2: @{ms_o.get('2', 0):.2f}" if ms_o.get("1") else "MS Oranı Bekleniyor"
+
+                an = analyze_prematch_result_total_archive(
+                    df_arch,
+                    ug.get("team1", ""),
+                    ug.get("team2", ""),
+                    league=lg_k,
+                    live_market_odds=rt_odds,
+                )
+                st.markdown(
+                    f"""
+                    <div style="background:var(--bg-card); border:2px solid #10b981; border-radius:12px; padding:0.9rem 1.1rem; margin-bottom:0.65rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                            <div style="font-size:1.08rem; font-weight:900; color:var(--text-primary);">
+                                {lg_badge_map.get(lg_k, lg_k.upper())} &nbsp;|&nbsp; 🏠 {an['team1']} &nbsp;vs&nbsp; ✈️ {an['team2']}
+                            </div>
+                            <div style="font-size:0.84rem; font-weight:800; color:#10b981;">
+                                {start_badge} &nbsp;•&nbsp; {ms_badge} &nbsp;•&nbsp; 📡 {len(rt_odds)} Açık Seçenek
+                            </div>
+                        </div>
+                        <div style="font-size:0.82rem; color:var(--text-secondary); margin-top:0.35rem;">
+                            📚 <b>Arşiv Özeti ({an['archive_total_matches']:,} Maç):</b> İki takım arasında <b>{an['h2h_any_count']} H2H Maçı</b> (Tam Saha: <b>{an['h2h_exact_count']}</b>) •
+                            H2H Kazanma: <b>{an['team1']} %{an['t1_win_pct_h2h']:.1f}</b> vs <b>{an['team2']} %{an['t2_win_pct_h2h']:.1f}</b> (Birleşik: <b>%{an['t1_win_pct_blend']:.1f} / %{an['t2_win_pct_blend']:.1f}</b>) •
+                            H2H Ortalama Toplam Sayı: <b>{an['avg_total_h2h']:.1f}</b> (Birleşik Beklenti: <b>{an['avg_total_blend']:.1f} ± {an['std_total_h2h']:.1f}</b>)
+                        </div>
+                    </div>
+                    """,
+                    unsafe_allow_html=True,
+                )
+                _render_pick_cards(an, has_live_odds=bool(rt_odds))
+                with st.expander(
+                    f"📋 {an['team1']} vs {an['team2']} — Sitede Açılan Tüm 1./2. Sonuç + Toplam Oranları ve Arşiv Tablosu ({len(rt_odds)} Açık Oran)",
+                    expanded=False,
+                ):
+                    if an["last10_h2h_scores"]:
+                        st.caption(f"🕒 **Son 10 H2H Maç Skoru ({an['team1']} - {an['team2']}):** " + " • ".join(an["last10_h2h_scores"]))
+                    f_opt = st.radio(
+                        "Tablo Filtresi:",
+                        ["📡 Sadece Sitede Açık Oranlar", "📋 Tüm Baremler", "🏠 Sadece 1. Sonuç + Toplam", "✈️ Sadece 2. Sonuç + Toplam"],
+                        index=0 if rt_odds else 1,
+                        horizontal=True,
+                        key=f"up_rt_flt_{ug.get('id')}",
+                    )
+                    df_up_tbl = _build_rt_dataframe(an["rows"], has_live_odds=bool(rt_odds), filter_choice=f_opt)
+                    st.dataframe(df_up_tbl, use_container_width=True, hide_index=True)
+        else:
+            st.info(
+                "⏳ Şu saniyede başlamasına 10 dakika kalan (henüz başlamamış) yeni maç bekleniyor. "
+                "Yeni maç bültene düştüğü anda `1. Sonuç + Toplam` ve `2. Sonuç + Toplam` canlı oranlarıyla birlikte otomatik olarak burada belirecektir. "
+                "Aşağıda şu an oynanan canlı maçların maç öncesi analizlerini inceleyebilir veya **2. Sekmeden** istediğiniz iki takımı seçebilirsiniz."
+            )
+
+        if inplay_cards:
+            with st.expander(f"🏀 Şu An Oynanan Canlı Maçların Maç Öncesi (-10 Dk) '1./2. Sonuç + Toplam' Arşiv Analizleri ({len(inplay_cards)} Maç)", expanded=not bool(upcoming_cards)):
+                for ig in inplay_cards:
+                    lg_k = ig.get("league", "nba")
+                    df_arch = archive_map.get(lg_k)
+                    rt_odds = ig.get("resultTotalOdds") or {}
+                    an = analyze_prematch_result_total_archive(
+                        df_arch,
+                        ig.get("team1", ""),
+                        ig.get("team2", ""),
+                        league=lg_k,
+                        live_market_odds=rt_odds,
+                    )
+                    lock_tag = f"🔒 Maç Öncesi (-10 Dk) {len(rt_odds)} Oranı Kilitlendi" if rt_odds else "📚 20.600+ Arşiv Olasılık Analizi"
+                    q_lbl_ig = ig.get("period") or f"Q{ig.get('quarter', 1)}"
+                    st.markdown(
+                        f"**{lg_badge_map.get(lg_k, lg_k.upper())} | {an['team1']} vs {an['team2']}** "
+                        f"*(Canlı Skor: `{ig.get('score1', 0)}-{ig.get('score2', 0)}` | {q_lbl_ig} • {lock_tag} • H2H: {an['h2h_any_count']} Maç, Ort: {an['avg_total_h2h']:.1f} Sayı)*"
+                    )
+                    _render_pick_cards(an, has_live_odds=bool(rt_odds))
+                    st.divider()
+
+        # Settled / Captured Pre-match History Table
+        if rt_history:
+            settled_rows = []
+            # Map completed match scores across all 3 leagues
+            comp_score_map = {}
+            for lg_k, df_m_lg in archive_map.items():
+                if df_m_lg is not None and not df_m_lg.empty:
+                    for g_v, h_v, a_v in zip(df_m_lg["game_id"], df_m_lg["home_total"], df_m_lg["away_total"]):
+                        try:
+                            hs_i, as_i = int(float(h_v or 0)), int(float(a_v or 0))
+                            if (hs_i + as_i) >= 80:
+                                comp_score_map[str(g_v).strip()] = (hs_i, as_i)
+                        except Exception:
+                            pass
+            for gid_h, h_item in sorted(rt_history.items(), key=lambda kv: int(re.sub(r"\D", "", str(kv[0])) or 0), reverse=True):
+                lg_k = h_item.get("league", "nba")
+                rt_odds = h_item.get("resultTotalOdds") or {}
+                if not rt_odds:
+                    continue
+                an_h = analyze_prematch_result_total_archive(
+                    archive_map.get(lg_k),
+                    h_item.get("team1", ""),
+                    h_item.get("team2", ""),
+                    league=lg_k,
+                    live_market_odds=rt_odds,
+                )
+                pri = an_h.get("best_primary")
+                safe = an_h.get("best_safe")
+                if not pri:
+                    continue
+                if gid_h in comp_score_map:
+                    hs_f, as_f = comp_score_map[gid_h]
+                    tot_f = hs_f + as_f
+                    w_name = an_h["team1"] if hs_f > as_f else an_h["team2"]
+                    fin_str = f"{hs_f}-{as_f} (Toplam: {tot_f} | Kazanan: {w_name})"
+                    pri_won = evaluate_result_total_outcome_hit(hs_f, as_f, pri["code_key"], pri["line"])
+                    pri_o = pri["live_odd"] if pri["live_odd"] > 1.001 else pri["fair_odd"]
+                    pri_res = f"✅ KAZANDI (+{(pri_o - 1.0) * 1000.0:.0f} TL)" if pri_won else "❌ KAYBETTİ (-1.000 TL)"
+                    if safe:
+                        safe_won = evaluate_result_total_outcome_hit(hs_f, as_f, safe["code_key"], safe["line"])
+                        safe_o = safe["live_odd"] if safe["live_odd"] > 1.001 else safe["fair_odd"]
+                        safe_res = f"✅ KAZANDI (+{(safe_o - 1.0) * 1000.0:.0f} TL)" if safe_won else "❌ KAYBETTİ (-1.000 TL)"
+                    else:
+                        safe_res = "-"
+                else:
+                    fin_str = "⏳ Oynanıyor / Sonuç Bekleniyor"
+                    pri_res = "⏳ Bekliyor"
+                    safe_res = "⏳ Bekliyor"
+                settled_rows.append(
+                    {
+                        "Yakalanma Zamanı": h_item.get("capturedAt", "-"),
+                        "Lig": lg_badge_map.get(lg_k, lg_k.upper()),
+                        "Maç": f"{an_h['team1']} vs {an_h['team2']}",
+                        "H2H Maç & Ort. Sayı": f"{an_h['h2h_any_count']} Maç (Ort: {an_h['avg_total_h2h']:.1f})",
+                        "👑 1. Ana Öneri (-10 Dk Kilitli)": f"{pri['option_label']} @{pri['live_odd']:.2f} (Arşiv: %{pri['blend_pct']:.1f})",
+                        "🛡️ 2. Güvenli Kalkan (-10 Dk Kilitli)": (
+                            f"{safe['option_label']} @{safe['live_odd']:.2f} (Arşiv: %{safe['blend_pct']:.1f})" if safe else "-"
+                        ),
+                        "Maç Sonucu & Toplam": fin_str,
+                        "👑 Ana Öneri Sonucu (1.000 TL)": pri_res,
+                        "🛡️ Güvenli Kalkan Sonucu (1.000 TL)": safe_res,
+                    }
+                )
+            if settled_rows:
+                with st.expander(f"🔒 Yakalanan Maç Öncesi (-10 Dk) '1./2. Sonuç + Toplam' Kayıtları & Sonuç Takibi ({len(settled_rows)} Maç)", expanded=True):
+                    st.dataframe(pd.DataFrame(settled_rows), use_container_width=True, hide_index=True)
+
+    # ═════════════════════════════════════════════════════════════════════════
+    # SUB-VIEW 2: MANUAL TWO-TEAM 20,600+ ARCHIVE CALCULATOR
+    # ═════════════════════════════════════════════════════════════════════════
+    elif rt_mode.startswith("🔍 2."):
+        m_c1, m_c2, m_c3, m_c4 = st.columns([1.3, 1.6, 1.6, 1.1])
+        with m_c1:
+            sel_lg_lbl = st.selectbox(
+                "🏆 Lig Seçin:",
+                ["🏀 NBA 2K26 (10.811 Maç)", "🇪🇺 Cyber EuroLeague (9.571 Maç)", "🎮 NBA 2K27 (223 Maç)"],
+                index=0 if ACTIVE_LEAGUE == "nba" else (1 if ACTIVE_LEAGUE == "euro" else 2),
+                key="man_rt_league_sel",
+            )
+            sel_lg = "nba" if "NBA 2K26" in sel_lg_lbl else ("euro" if "EuroLeague" in sel_lg_lbl else "nba2k27")
+        df_man = archive_map.get(sel_lg)
+        all_teams_man = sorted(
+            {
+                str(t).replace(" (cyber)", "").strip()
+                for t in pd.concat([df_man["home_team"], df_man["away_team"]]).dropna().unique()
+                if str(t).strip()
+            }
+        ) if (df_man is not None and not df_man.empty) else ["Takım 1", "Takım 2"]
+
+        with m_c2:
+            t1_sel = st.selectbox("🏠 1. Takım (Ev Sahibi):", all_teams_man, index=0, key=f"man_rt_t1_{sel_lg}")
+        with m_c3:
+            t2_opts = [t for t in all_teams_man if t != t1_sel] or all_teams_man
+            t2_sel = st.selectbox("✈️ 2. Takım (Deplasman):", t2_opts, index=0, key=f"man_rt_t2_{sel_lg}")
+        with m_c4:
+            custom_p = st.number_input(
+                "🎯 Özel Barem Ekle (Opsiyonel):",
+                min_value=0.0,
+                max_value=300.0,
+                value=0.0,
+                step=0.5,
+                help="Standart baremlerin (180.5–220.5 / 130.5–170.5) yanı sıra sitede gördüğünüz özel bir toplam sayı baremini (örn. 195.5 veya 145.5) buraya girerek tablodaki karşılığını görebilirsiniz.",
+                key=f"man_rt_custom_p_{sel_lg}",
+            )
+
+        an_man = analyze_prematch_result_total_archive(
+            df_man, t1_sel, t2_sel, league=sel_lg, custom_line=custom_p, live_market_odds=None
+        )
+        st.markdown(
+            f"""
+            <div style="background:var(--bg-card); border:1.5px solid var(--border-subtle); border-radius:11px; padding:0.85rem 1.05rem; margin:0.4rem 0 0.7rem 0;">
+                <div style="font-size:1.02rem; font-weight:900; color:var(--text-primary);">
+                    📊 {an_man['team1']} (Ev) &nbsp;vs&nbsp; {an_man['team2']} (Deplasman) — {an_man['archive_total_matches']:,} Arşiv Maçından Çıkarılan Gerçek İstatistik
+                </div>
+                <div style="font-size:0.84rem; color:var(--text-secondary); margin-top:0.3rem;">
+                    🤝 <b>İkili Rekabet (H2H):</b> Toplam <b>{an_man['h2h_any_count']} Maç</b> (Aynı Ev/Dep Düzeni: <b>{an_man['h2h_exact_count']} Maç</b>) &nbsp;|&nbsp;
+                    🏆 <b>Kazanma Oranı:</b> <b>{an_man['team1']} %{an_man['t1_win_pct_h2h']:.1f}</b> — <b>{an_man['team2']} %{an_man['t2_win_pct_h2h']:.1f}</b>
+                    (Genel Form Dahil Birleşik: <b>%{an_man['t1_win_pct_blend']:.1f} / %{an_man['t2_win_pct_blend']:.1f}</b>) &nbsp;|&nbsp;
+                    🏀 <b>Ortalama Toplam Sayı:</b> H2H <b>{an_man['avg_total_h2h']:.1f}</b> (Birleşik Beklenti: <b>{an_man['avg_total_blend']:.1f} ± {an_man['std_total_h2h']:.1f} Sayı</b>)
+                </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+        _render_pick_cards(an_man, has_live_odds=False)
+        if an_man["last10_h2h_scores"]:
+            st.caption(f"🕒 **Bu İki Takımın Son 10 H2H Maç Skoru ({an_man['team1']} - {an_man['team2']}):** " + " • ".join(an_man["last10_h2h_scores"]))
+
+        flt_man = st.radio(
+            "🔎 Tablo Filtresi:",
+            [
+                "📋 Tüm Seçenekler (1. ve 2. Sonuç + Toplam)",
+                "🏠 Sadece 1. Sonuç + Toplam",
+                "✈️ Sadece 2. Sonuç + Toplam",
+                "✅ Sadece EVET (Kazanır VE Alt/Üst)",
+                "🛡️ Sadece HAYIR (Çifte Kalkan)",
+            ],
+            index=0,
+            horizontal=True,
+            key="man_rt_table_filter",
+        )
+        df_man_tbl = _build_rt_dataframe(an_man["rows"], has_live_odds=False, filter_choice=flt_man)
+        st.dataframe(df_man_tbl, use_container_width=True, hide_index=True, height=min(560, 56 + 35 * len(df_man_tbl)))
+
+    # ═════════════════════════════════════════════════════════════════════════
+    # SUB-VIEW 3: TOP GOLDEN MATCHUPS ACROSS ALL 20,600+ ARCHIVE MATCHES
+    # ═════════════════════════════════════════════════════════════════════════
+    else:
+        g_c1, g_c2, g_c3 = st.columns([1.5, 1.3, 1.8])
+        with g_c1:
+            g_lg_lbl = st.selectbox(
+                "🏆 Lig Seçin:",
+                ["🏀 NBA 2K26 (10.811 Arşiv Maçı)", "🇪🇺 Cyber EuroLeague (9.571 Arşiv Maçı)", "🎮 NBA 2K27 (223 Arşiv Maçı)"],
+                index=0 if ACTIVE_LEAGUE == "nba" else (1 if ACTIVE_LEAGUE == "euro" else 2),
+                key="gold_rt_lg_sel",
+            )
+            g_lg = "nba" if "NBA 2K26" in g_lg_lbl else ("euro" if "EuroLeague" in g_lg_lbl else "nba2k27")
+        with g_c2:
+            min_g_val = st.selectbox(
+                "📊 En Az H2H Maç Sayısı:",
+                [15, 25, 35, 50, 5],
+                index=1 if g_lg != "nba2k27" else 4,
+                key=f"gold_rt_ming_{g_lg}",
+            )
+        with g_c3:
+            only_yes_mode = st.radio(
+                "🎯 Sıralama Türü:",
+                ["✅ Sadece Doğrudan 'EVET' (Kazanır + Alt/Üst)", "🛡️ Tüm Seçenekler (EVET + HAYIR Çifte Kalkan)"],
+                index=0,
+                horizontal=True,
+                key="gold_rt_only_yes",
+            )
+        top_pairs = _cached_top_archive_rt_matchups(g_lg, int(min_g_val), only_yes_mode.startswith("✅"))
+        if not top_pairs:
+            st.info("Seçilen filtrede eşleşme bulunamadı; minimum maç sayısını düşürebilirsiniz.")
+        else:
+            st.caption(
+                f"🏆 **{g_lg_lbl}** arşivinde en az **{min_g_val}+ kez** aynı ev/deplasman düzeninde karşılaşmış takımlar arasında "
+                "**`1. Sonuç + Toplam`** veya **`2. Sonuç + Toplam`** yüzdesi en yüksek olan **Altın Eşleşmeler**:"
+            )
+            st.dataframe(pd.DataFrame(top_pairs), use_container_width=True, hide_index=True, height=min(560, 56 + 35 * len(top_pairs)))
+
+
+render_prematch_result_total_system()
+
 
 
 # ─────────────────────────────────────────────────────────────────────────────

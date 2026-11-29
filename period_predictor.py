@@ -4004,3 +4004,470 @@ def validate_symmetry_log(df_log: pd.DataFrame, league: str = "nba") -> dict:
     sev_order = {"🔴 Hata": 0, "🟠 Uyarı": 1, "🔵 Bilgi": 2}
     out["issues"].sort(key=lambda x: (sev_order.get(x["Önem"], 9), x["Maç Kodu"]))
     return out
+
+
+# ─────────────────────────────────────────────────────────────────────────────
+# ⏰ PRE-MATCH (-10 MIN) "1. SONUÇ + TOPLAM" (G=2663) & "2. SONUÇ + TOPLAM" (G=2665)
+# ARCHIVE & VALUE ENGINE (20,600+ HISTORICAL MATCHES)
+# ─────────────────────────────────────────────────────────────────────────────
+
+PREMATCH_RESULT_TOTAL_OUTCOME_META = [
+    # (group_id, type_id, code_key, group_label, short_label_fmt, condition_desc_fmt, is_yes)
+    (2663, 197, "1_over_yes", "1. Sonuç + Toplam", "1. Sonuç + {p} Üst — EVET", "{t1} Kazanır VE Toplam > {p}", True),
+    (2663, 196, "1_under_yes", "1. Sonuç + Toplam", "1. Sonuç + {p} Alt — EVET", "{t1} Kazanır VE Toplam < {p}", True),
+    (2663, 207, "1_over_no", "1. Sonuç + Toplam", "1. Sonuç + {p} Üst — HAYIR", "{t2} Kazanır VEYA Toplam < {p} (Çifte Kalkan)", False),
+    (2663, 206, "1_under_no", "1. Sonuç + Toplam", "1. Sonuç + {p} Alt — HAYIR", "{t2} Kazanır VEYA Toplam > {p} (Çifte Kalkan)", False),
+    (2665, 192, "2_over_yes", "2. Sonuç + Toplam", "2. Sonuç + {p} Üst — EVET", "{t2} Kazanır VE Toplam > {p}", True),
+    (2665, 191, "2_under_yes", "2. Sonuç + Toplam", "2. Sonuç + {p} Alt — EVET", "{t2} Kazanır VE Toplam < {p}", True),
+    (2665, 212, "2_over_no", "2. Sonuç + Toplam", "2. Sonuç + {p} Üst — HAYIR", "{t1} Kazanır VEYA Toplam < {p} (Çifte Kalkan)", False),
+    (2665, 211, "2_under_no", "2. Sonuç + Toplam", "2. Sonuç + {p} Alt — HAYIR", "{t1} Kazanır VEYA Toplam > {p} (Çifte Kalkan)", False),
+]
+
+
+def get_default_prematch_result_total_lines(league: str = "nba") -> list[float]:
+    lk = str(league or "nba").lower()
+    if lk == "euro":
+        return [130.5, 140.5, 150.5, 160.5, 170.5]
+    return [180.5, 190.5, 200.5, 210.5, 220.5]
+
+
+def evaluate_result_total_outcome_hit(home_score: float, away_score: float, code_key: str, line_p: float) -> bool:
+    """Return True if a completed match (home_score, away_score) wins the specified 1./2. Sonuç + Toplam bet."""
+    tot = float(home_score) + float(away_score)
+    w1 = float(home_score) > float(away_score)
+    w2 = float(away_score) > float(home_score)
+    p = float(line_p)
+    if code_key == "1_over_yes":
+        return bool(w1 and (tot > p))
+    if code_key == "1_under_yes":
+        return bool(w1 and (tot < p))
+    if code_key == "1_over_no":
+        return not bool(w1 and (tot > p))
+    if code_key == "1_under_no":
+        return not bool(w1 and (tot < p))
+    if code_key == "2_over_yes":
+        return bool(w2 and (tot > p))
+    if code_key == "2_under_yes":
+        return bool(w2 and (tot < p))
+    if code_key == "2_over_no":
+        return not bool(w2 and (tot > p))
+    if code_key == "2_under_no":
+        return not bool(w2 and (tot < p))
+    return False
+
+
+def analyze_prematch_result_total_archive(
+    df_matches: pd.DataFrame,
+    team_home: str,
+    team_away: str,
+    league: str = "nba",
+    custom_line: float = 0.0,
+    live_market_odds: dict | None = None,
+) -> dict:
+    """
+    Analyze 20,600+ historical archive matches for '1. Sonuç + Toplam' (G=2663) and '2. Sonuç + Toplam' (G=2665).
+    Combines:
+      - Exact H2H (Team 1 Home vs Team 2 Away)
+      - All H2H (Both venues, normalized to Team 1 vs Team 2)
+      - Last 15 H2H (Current matchup form)
+      - General Team 1 Home & Team 2 Away performance across the entire league archive
+    And compares true archive probabilities against live pre-match (-10 min) odds when available.
+    """
+    cfg = get_league_config(league)
+    t1_clean = str(team_home or "").replace(" (cyber)", "").strip()
+    t2_clean = str(team_away or "").replace(" (cyber)", "").strip()
+    default_lines = get_default_prematch_result_total_lines(league)
+
+    # Merge any lines present in live_market_odds or custom_line
+    line_set = set(default_lines)
+    if custom_line and float(custom_line) > 50.0:
+        line_set.add(round(float(custom_line), 1))
+    if isinstance(live_market_odds, dict):
+        for k_odd in live_market_odds.keys():
+            # key format: "1_over_yes@200.5" or (code_key, line_p)
+            if isinstance(k_odd, tuple) and len(k_odd) == 2:
+                try:
+                    line_set.add(round(float(k_odd[1]), 1))
+                except Exception:
+                    pass
+            elif isinstance(k_odd, str) and "@" in k_odd:
+                try:
+                    line_set.add(round(float(k_odd.split("@", 1)[1]), 1))
+                except Exception:
+                    pass
+    lines = sorted(line_set)
+
+    empty_out = {
+        "team1": t1_clean,
+        "team2": t2_clean,
+        "league": cfg["key"],
+        "archive_total_matches": 0,
+        "h2h_any_count": 0,
+        "h2h_exact_count": 0,
+        "t1_home_count": 0,
+        "t2_away_count": 0,
+        "t1_win_pct_h2h": 50.0,
+        "t2_win_pct_h2h": 50.0,
+        "t1_win_pct_blend": 50.0,
+        "t2_win_pct_blend": 50.0,
+        "avg_total_h2h": float(cfg["avg_total"]),
+        "avg_total_blend": float(cfg["avg_total"]),
+        "std_total_h2h": 14.0,
+        "last10_h2h_scores": [],
+        "rows": [],
+        "best_primary": None,
+        "best_safe": None,
+        "best_high_odd": None,
+        "best_by_group": {"1": None, "2": None},
+    }
+    if df_matches is None or df_matches.empty or not t1_clean or not t2_clean:
+        return empty_out
+
+    df = df_matches.copy()
+    for c in ("home_total", "away_total", "total_score"):
+        if c in df.columns:
+            df[c] = pd.to_numeric(df[c], errors="coerce")
+    df = df.dropna(subset=["home_total", "away_total", "total_score"])
+    df = df[df["total_score"] >= int(cfg["min_total_valid"])].copy()
+    if df.empty:
+        return empty_out
+
+    df["_h_clean"] = df["home_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+    df["_a_clean"] = df["away_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+
+    h2h_exact = df[(df["_h_clean"] == t1_clean) & (df["_a_clean"] == t2_clean)].copy()
+    h2h_rev = df[(df["_h_clean"] == t2_clean) & (df["_a_clean"] == t1_clean)].copy()
+
+    # Build normalized H2H table where t1_pts is always t1_clean's score and t2_pts is always t2_clean's score
+    h2h_any_raw = df[
+        ((df["_h_clean"] == t1_clean) & (df["_a_clean"] == t2_clean))
+        | ((df["_h_clean"] == t2_clean) & (df["_a_clean"] == t1_clean))
+    ].copy()
+    if not h2h_any_raw.empty:
+        is_t1_home = h2h_any_raw["_h_clean"] == t1_clean
+        h2h_any_raw["_t1_pts"] = np.where(is_t1_home, h2h_any_raw["home_total"], h2h_any_raw["away_total"])
+        h2h_any_raw["_t2_pts"] = np.where(is_t1_home, h2h_any_raw["away_total"], h2h_any_raw["home_total"])
+    else:
+        h2h_any_raw["_t1_pts"] = pd.Series(dtype=float)
+        h2h_any_raw["_t2_pts"] = pd.Series(dtype=float)
+
+    h2h_last15 = h2h_any_raw.tail(15).copy()
+    t1_home_df = df[df["_h_clean"] == t1_clean].copy()
+    t2_away_df = df[df["_a_clean"] == t2_clean].copy()
+
+    n_any = len(h2h_any_raw)
+    n_ex = len(h2h_exact)
+    n_l15 = len(h2h_last15)
+    n_t1h = len(t1_home_df)
+    n_t2a = len(t2_away_df)
+
+    # Team 1 / Team 2 win rates & average totals
+    t1_w_any = float((h2h_any_raw["_t1_pts"] > h2h_any_raw["_t2_pts"]).mean() * 100.0) if n_any > 0 else 50.0
+    t1_w_ex = float((h2h_exact["home_total"] > h2h_exact["away_total"]).mean() * 100.0) if n_ex > 0 else t1_w_any
+    t1_w_l15 = float((h2h_last15["_t1_pts"] > h2h_last15["_t2_pts"]).mean() * 100.0) if n_l15 > 0 else t1_w_any
+    t1_w_gen_h = float((t1_home_df["home_total"] > t1_home_df["away_total"]).mean() * 100.0) if n_t1h > 0 else 50.0
+    t2_l_gen_a = float((t2_away_df["home_total"] > t2_away_df["away_total"]).mean() * 100.0) if n_t2a > 0 else 50.0
+    t1_w_gen = (t1_w_gen_h + t2_l_gen_a) / 2.0
+
+    # Empirical-Bayes blending weights based on sample size
+    w_any = min(0.45, n_any / 35.0)
+    w_ex = min(0.25, n_ex / 25.0)
+    w_l15 = min(0.15, n_l15 / 15.0)
+    w_gen = max(0.15, 1.0 - (w_any + w_ex + w_l15))
+
+    t1_win_blend = round(w_any * t1_w_any + w_ex * t1_w_ex + w_l15 * t1_w_l15 + w_gen * t1_w_gen, 1)
+    t2_win_blend = round(100.0 - t1_win_blend, 1)
+
+    avg_tot_any = float(h2h_any_raw["total_score"].mean()) if n_any > 0 else float(cfg["avg_total"])
+    avg_tot_ex = float(h2h_exact["total_score"].mean()) if n_ex > 0 else avg_tot_any
+    avg_tot_l15 = float(h2h_last15["total_score"].mean()) if n_l15 > 0 else avg_tot_any
+    avg_tot_gen_h = float(t1_home_df["total_score"].mean()) if n_t1h > 0 else float(cfg["avg_total"])
+    avg_tot_gen_a = float(t2_away_df["total_score"].mean()) if n_t2a > 0 else float(cfg["avg_total"])
+    avg_tot_gen = (avg_tot_gen_h + avg_tot_gen_a) / 2.0
+    avg_tot_blend = round(w_any * avg_tot_any + w_ex * avg_tot_ex + w_l15 * avg_tot_l15 + w_gen * avg_tot_gen, 1)
+    std_tot_h2h = round(float(h2h_any_raw["total_score"].std()), 1) if n_any >= 3 else 14.0
+
+    last10_scores = []
+    if n_any > 0:
+        for _, lr in h2h_any_raw.tail(10).iloc[::-1].iterrows():
+            p1_i, p2_i = int(lr["_t1_pts"]), int(lr["_t2_pts"])
+            tot_i = int(lr["total_score"])
+            w_tag = t1_clean[:3].upper() if p1_i > p2_i else t2_clean[:3].upper()
+            last10_scores.append(f"{p1_i}-{p2_i} ({tot_i} | {w_tag})")
+
+    def _calc_df_rate(sub_df: pd.DataFrame, col1: str, col2: str, code_k: str, p_val: float) -> tuple[int, int, float]:
+        tot_n = len(sub_df)
+        if tot_n == 0:
+            return 0, 0, 0.0
+        s1_arr = sub_df[col1]
+        s2_arr = sub_df[col2]
+        tot_arr = sub_df["total_score"]
+        w1_m = s1_arr > s2_arr
+        w2_m = s2_arr > s1_arr
+        if code_k == "1_over_yes":
+            m = w1_m & (tot_arr > p_val)
+        elif code_k == "1_under_yes":
+            m = w1_m & (tot_arr < p_val)
+        elif code_k == "1_over_no":
+            m = ~(w1_m & (tot_arr > p_val))
+        elif code_k == "1_under_no":
+            m = ~(w1_m & (tot_arr < p_val))
+        elif code_k == "2_over_yes":
+            m = w2_m & (tot_arr > p_val)
+        elif code_k == "2_under_yes":
+            m = w2_m & (tot_arr < p_val)
+        elif code_k == "2_over_no":
+            m = ~(w2_m & (tot_arr > p_val))
+        else:
+            m = ~(w2_m & (tot_arr < p_val))
+        hits = int(m.sum())
+        return hits, tot_n, float(hits / tot_n * 100.0)
+
+    def _lookup_live_odd(code_k: str, p_val: float) -> float:
+        if not isinstance(live_market_odds, dict):
+            return 0.0
+        v = live_market_odds.get(f"{code_k}@{p_val:.1f}")
+        if v is None:
+            v = live_market_odds.get((code_k, round(p_val, 1)))
+        try:
+            fv = float(v or 0.0)
+            return fv if fv > 1.001 else 0.0
+        except Exception:
+            return 0.0
+
+    rows = []
+    for p_val in lines:
+        for grp_id, t_id, code_k, grp_lbl, short_fmt, cond_fmt, is_yes in PREMATCH_RESULT_TOTAL_OUTCOME_META:
+            h_any, t_any, pct_any = _calc_df_rate(h2h_any_raw, "_t1_pts", "_t2_pts", code_k, p_val)
+            h_ex, t_ex, pct_ex = _calc_df_rate(h2h_exact, "home_total", "away_total", code_k, p_val)
+            h_l15, t_l15, pct_l15 = _calc_df_rate(h2h_last15, "_t1_pts", "_t2_pts", code_k, p_val)
+            _, t_g1, pct_g1 = _calc_df_rate(t1_home_df, "home_total", "away_total", code_k, p_val)
+            _, t_g2, pct_g2 = _calc_df_rate(t2_away_df, "home_total", "away_total", code_k, p_val)
+            pct_gen = (pct_g1 + pct_g2) / 2.0 if (t_g1 > 0 and t_g2 > 0) else (pct_g1 or pct_g2 or 50.0)
+
+            eff_any = pct_any if t_any > 0 else pct_gen
+            eff_ex = pct_ex if t_ex > 0 else eff_any
+            eff_l15 = pct_l15 if t_l15 > 0 else eff_any
+
+            blend_pct = round(w_any * eff_any + w_ex * eff_ex + w_l15 * eff_l15 + w_gen * pct_gen, 1)
+            blend_pct = max(1.0, min(99.0, blend_pct))
+            fair_odd = round(100.0 / blend_pct, 2)
+            min_value_odd = round(fair_odd * 1.04, 2)
+
+            live_odd = _lookup_live_odd(code_k, p_val)
+            if live_odd > 1.001:
+                roi_exp_pct = round(((blend_pct / 100.0) * live_odd - 1.0) * 100.0, 1)
+                ev_1000_tl = round(((blend_pct / 100.0) * live_odd - 1.0) * 1000.0, 0)
+            else:
+                roi_exp_pct = 0.0
+                ev_1000_tl = 0.0
+
+            short_lbl = short_fmt.format(p=f"{p_val:.1f}")
+            cond_lbl = cond_fmt.format(t1=t1_clean, t2=t2_clean, p=f"{p_val:.1f}")
+
+            rows.append(
+                {
+                    "group_id": grp_id,
+                    "type_id": t_id,
+                    "side": "1" if grp_id == 2663 else "2",
+                    "code_key": code_k,
+                    "line": round(p_val, 1),
+                    "group_label": grp_lbl,
+                    "option_label": short_lbl,
+                    "condition_desc": cond_lbl,
+                    "is_yes": is_yes,
+                    "h2h_hits": h_any,
+                    "h2h_total": t_any,
+                    "h2h_pct": round(eff_any, 1),
+                    "exact_hits": h_ex,
+                    "exact_total": t_ex,
+                    "exact_pct": round(eff_ex, 1),
+                    "last15_hits": h_l15,
+                    "last15_total": t_l15,
+                    "last15_pct": round(eff_l15, 1),
+                    "gen_pct": round(pct_gen, 1),
+                    "blend_pct": blend_pct,
+                    "fair_odd": fair_odd,
+                    "min_value_odd": min_value_odd,
+                    "live_odd": round(live_odd, 3) if live_odd > 1.001 else 0.0,
+                    "roi_exp_pct": roi_exp_pct,
+                    "ev_1000_tl": ev_1000_tl,
+                }
+            )
+
+    # Select best recommendations:
+    # If live odds exist, rank by verified archive strength + positive expected value (or practical playable odds 1.28 - 3.60)
+    has_live = any(r["live_odd"] > 1.001 for r in rows)
+
+    def _score_primary(r: dict) -> float:
+        if has_live:
+            lo = r["live_odd"]
+            if not (1.35 <= lo <= 2.85):
+                return -999.0
+            if r["blend_pct"] < 46.0 or r["h2h_pct"] < 44.0:
+                return -999.0
+            # Reward both high archive hit rate and positive value edge
+            return r["blend_pct"] * 1.15 + r["roi_exp_pct"] * 1.8 + (6.0 if r["is_yes"] else 0.0)
+        else:
+            # Archive-only mode: target sweet spot where true probability is 54% - 76% (fair odd 1.32 - 1.85), preferring direct EVET or balanced shield
+            bp = r["blend_pct"]
+            if not (52.0 <= bp <= 80.0):
+                return -999.0
+            yes_bonus = 12.0 if r["is_yes"] else 0.0
+            return bp + yes_bonus - abs(bp - 66.0) * 0.5
+
+    def _score_safe(r: dict) -> float:
+        if has_live:
+            lo = r["live_odd"]
+            if not (1.20 <= lo <= 1.68) or r["blend_pct"] < 66.0:
+                return -999.0
+            return r["blend_pct"] * 1.4 + r["roi_exp_pct"] * 1.5
+        else:
+            bp = r["blend_pct"]
+            if not (72.0 <= bp <= 91.0):
+                return -999.0
+            return bp - abs(bp - 82.0) * 0.6
+
+    def _score_high_odd(r: dict) -> float:
+        if not r["is_yes"]:
+            return -999.0
+        if has_live:
+            lo = r["live_odd"]
+            if not (1.85 <= lo <= 4.20) or r["blend_pct"] < 34.0:
+                return -999.0
+            return r["roi_exp_pct"] * 2.0 + r["blend_pct"] * 1.1
+        else:
+            bp = r["blend_pct"]
+            if not (38.0 <= bp <= 64.0):
+                return -999.0
+            return bp - abs(bp - 50.0) * 0.4
+
+    best_primary = max(rows, key=_score_primary, default=None)
+    if best_primary and _score_primary(best_primary) < -100:
+        best_primary = max(rows, key=lambda x: x["blend_pct"] if 48.0 <= x["blend_pct"] <= 85.0 else -1.0, default=rows[0] if rows else None)
+
+    best_safe = max(rows, key=_score_safe, default=None)
+    if best_safe and _score_safe(best_safe) < -100:
+        best_safe = max(rows, key=lambda x: x["blend_pct"] if x["blend_pct"] <= 92.0 else -1.0, default=rows[0] if rows else None)
+
+    best_high = max([r for r in rows if r["is_yes"]], key=_score_high_odd, default=None)
+
+    best_by_grp = {"1": None, "2": None}
+    for s_key in ("1", "2"):
+        s_rows = [r for r in rows if r["side"] == s_key]
+        if s_rows:
+            best_by_grp[s_key] = max(s_rows, key=_score_primary)
+            if _score_primary(best_by_grp[s_key]) < -100:
+                best_by_grp[s_key] = max(s_rows, key=lambda x: x["blend_pct"] if 45.0 <= x["blend_pct"] <= 86.0 else -1.0)
+
+    return {
+        "team1": t1_clean,
+        "team2": t2_clean,
+        "league": cfg["key"],
+        "archive_total_matches": len(df),
+        "h2h_any_count": n_any,
+        "h2h_exact_count": n_ex,
+        "t1_home_count": n_t1h,
+        "t2_away_count": n_t2a,
+        "t1_win_pct_h2h": round(t1_w_any, 1),
+        "t2_win_pct_h2h": round(100.0 - t1_w_any, 1),
+        "t1_win_pct_blend": t1_win_blend,
+        "t2_win_pct_blend": t2_win_blend,
+        "avg_total_h2h": round(avg_tot_any, 1),
+        "avg_total_blend": avg_tot_blend,
+        "std_total_h2h": std_tot_h2h,
+        "last10_h2h_scores": last10_scores,
+        "rows": rows,
+        "best_primary": best_primary,
+        "best_safe": best_safe,
+        "best_high_odd": best_high,
+        "best_by_group": best_by_grp,
+    }
+
+
+def build_top_archive_result_total_matchups(
+    df_matches: pd.DataFrame, league: str = "nba", min_games: int = 20, only_yes: bool = True
+) -> list[dict]:
+    """
+    Scan all 20,600+ archive matches for a league and rank the highest-hitting team pairings
+    for '1. Sonuç + Toplam' and '2. Sonuç + Toplam'.
+    """
+    cfg = get_league_config(league)
+    lines = get_default_prematch_result_total_lines(league)
+    if df_matches is None or df_matches.empty:
+        return []
+    df = df_matches.copy()
+    for c in ("home_total", "away_total", "total_score"):
+        if c in df.columns:
+            df[c] = pd.to_numeric(df[c], errors="coerce")
+    df = df.dropna(subset=["home_total", "away_total", "total_score"])
+    df = df[df["total_score"] >= int(cfg["min_total_valid"])].copy()
+    if df.empty:
+        return []
+
+    df["_h"] = df["home_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+    df["_a"] = df["away_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+    df["_w1"] = df["home_total"] > df["away_total"]
+    df["_w2"] = df["away_total"] > df["home_total"]
+
+    results = []
+    for (h_t, a_t), grp in df.groupby(["_h", "_a"]):
+        n_g = len(grp)
+        if n_g < min_games:
+            continue
+        w1_s = grp["_w1"]
+        w2_s = grp["_w2"]
+        tot_s = grp["total_score"]
+        avg_t = round(float(tot_s.mean()), 1)
+        w1_rate = round(float(w1_s.mean() * 100.0), 1)
+        best_for_pair = None
+        for p_val in lines:
+            # Skip ultra-trivial 170.5 Alt / 180.5 Ust unless it's genuinely informative; include mid lines too
+            for grp_id, _, code_k, grp_lbl, short_fmt, _, is_yes in PREMATCH_RESULT_TOTAL_OUTCOME_META:
+                if only_yes and not is_yes:
+                    continue
+                if code_k == "1_over_yes":
+                    m = w1_s & (tot_s > p_val)
+                elif code_k == "1_under_yes":
+                    m = w1_s & (tot_s < p_val)
+                elif code_k == "2_over_yes":
+                    m = w2_s & (tot_s > p_val)
+                elif code_k == "2_under_yes":
+                    m = w2_s & (tot_s < p_val)
+                elif code_k == "1_over_no":
+                    m = ~(w1_s & (tot_s > p_val))
+                elif code_k == "1_under_no":
+                    m = ~(w1_s & (tot_s < p_val))
+                elif code_k == "2_over_no":
+                    m = ~(w2_s & (tot_s > p_val))
+                else:
+                    m = ~(w2_s & (tot_s < p_val))
+                hits = int(m.sum())
+                rate = round(float(hits / n_g * 100.0), 1)
+                if (only_yes and rate < 56.0) or (not only_yes and rate < 76.0):
+                    continue
+                fair_o = round(100.0 / max(1.0, rate), 2)
+                cand = {
+                    "Eşleşme (Ev vs Deplasman)": f"{h_t} vs {a_t}",
+                    "Arşiv Maç Sayısı": n_g,
+                    "Ev Kazanma %": f"%{w1_rate:.1f}",
+                    "Ort. Toplam Sayı": avg_t,
+                    "Market Grubu": grp_lbl,
+                    "En Güçlü Seçenek": short_fmt.format(p=f"{p_val:.1f}"),
+                    "Tutma (İsabet)": f"{hits}/{n_g}",
+                    "Arşiv Yüzdesi %": rate,
+                    "Adil Oran": fair_o,
+                    "Min. Değer Oranı": round(fair_o * 1.05, 2),
+                }
+                # Prefer middle actionable lines (e.g. 190.5/200.5/210.5 in NBA, 140.5/150.5/160.5 in Euro) if rate is high
+                mid_bonus = 3.0 if p_val in (190.5, 200.5, 210.5, 140.5, 150.5, 160.5) else 0.0
+                if best_for_pair is None or (rate + mid_bonus) > (best_for_pair["Arşiv Yüzdesi %"] + best_for_pair.get("_mb", 0.0)):
+                    cand["_mb"] = mid_bonus
+                    best_for_pair = cand
+        if best_for_pair:
+            best_for_pair.pop("_mb", None)
+            results.append(best_for_pair)
+
+    results.sort(key=lambda x: (x["Arşiv Yüzdesi %"], x["Arşiv Maç Sayısı"]), reverse=True)
+    return results[:60]
+
