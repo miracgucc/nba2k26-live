@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 13:17:09",
-  "timestamp": 1795947429.8,
+  "updated_at_tr": "2026-11-29 13:18:10",
+  "timestamp": 1795947490.54,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Los Angeles Clippers",
       "quarter": 2,
-      "elapsed_mins": 23.8,
+      "elapsed_mins": 24.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "43-55",
-      "score_gap": 12,
+      "current_score": "45-55",
+      "score_gap": 10,
       "fav1_barem": "201-210",
       "fav1_odd": 2.71,
       "fav2_barem": "191-200",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 13:17:08"
+      "updated_at_tr": "2026-11-29 13:18:09"
     },
     {
       "signal_id": "CB-775179587_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 13:17:08"
+      "updated_at_tr": "2026-11-29 13:18:09"
     },
     {
       "signal_id": "CB-775161838_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 13:17:08"
+      "updated_at_tr": "2026-11-29 13:18:09"
     }
   ],
   "recent_history": [
