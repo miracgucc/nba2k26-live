@@ -98,5 +98,39 @@
       "2_over_no@200.5": 1.025,
       "2_under_no@210.5": 1.016
     }
+  },
+  "775144425": {
+    "id": "775144425",
+    "league": "euro",
+    "team1": "Hapoel Tel Aviv (cyber)",
+    "team2": "Virtus Bologna (cyber)",
+    "startTs": 1795937700,
+    "capturedAt": "2026-11-29 10:25:36",
+    "msOdds": {
+      "1": 1.25,
+      "2": 3.475
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 3.496,
+      "1_over_yes@140.5": 2.015,
+      "1_under_yes@150.5": 2.136,
+      "1_over_yes@150.5": 3.064,
+      "1_under_yes@160.5": 1.49,
+      "1_over_yes@160.5": 7.65,
+      "1_under_no@140.5": 1.25,
+      "1_over_no@140.5": 1.8,
+      "1_under_no@150.5": 1.648,
+      "1_over_no@150.5": 1.312,
+      "1_under_no@160.5": 2.405,
+      "1_over_no@160.5": 1.02,
+      "2_over_yes@140.5": 4.67,
+      "2_under_yes@150.5": 6.55,
+      "2_over_yes@150.5": 7.06,
+      "2_under_yes@160.5": 4.37,
+      "2_over_no@140.5": 1.115,
+      "2_under_no@150.5": 1.045,
+      "2_over_no@150.5": 1.03,
+      "2_under_no@160.5": 1.135
+    }
   }
 }
