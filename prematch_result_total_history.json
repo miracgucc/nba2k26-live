@@ -234,5 +234,39 @@
       "2_under_no@210.5": 1.11,
       "2_over_no@210.5": 1.32
     }
+  },
+  "775156479": {
+    "id": "775156479",
+    "league": "euro",
+    "team1": "Valencia (cyber)",
+    "team2": "Maccabi Tel Aviv (cyber)",
+    "startTs": 1795941300,
+    "capturedAt": "2026-11-29 11:25:53",
+    "msOdds": {
+      "1": 1.555,
+      "2": 2.312
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 3.475,
+      "1_over_yes@140.5": 2.76,
+      "1_under_yes@150.5": 2.13,
+      "1_over_yes@150.5": 5.56,
+      "1_under_yes@160.5": 1.792,
+      "1_under_no@140.5": 1.25,
+      "1_over_no@140.5": 1.38,
+      "1_under_no@150.5": 1.65,
+      "1_over_no@150.5": 1.075,
+      "1_under_no@160.5": 2.02,
+      "2_under_yes@140.5": 6.21,
+      "2_over_yes@140.5": 3.58,
+      "2_under_yes@150.5": 3.55,
+      "2_over_yes@150.5": 6.3,
+      "2_under_yes@160.5": 2.745,
+      "2_under_no@140.5": 1.05,
+      "2_over_no@140.5": 1.24,
+      "2_under_no@150.5": 1.24,
+      "2_over_no@150.5": 1.05,
+      "2_under_no@160.5": 1.384
+    }
   }
 }
