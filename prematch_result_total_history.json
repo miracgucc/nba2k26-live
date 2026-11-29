@@ -926,5 +926,39 @@
       "2_under_no@150.5": 1.66,
       "2_under_no@160.5": 1.87
     }
+  },
+  "775235702": {
+    "id": "775235702",
+    "league": "nba2k27",
+    "team1": "Detroit Pistons (cyber)",
+    "team2": "Cleveland Cavaliers (cyber)",
+    "startTs": 1795959600,
+    "capturedAt": "2026-11-29 16:30:22",
+    "msOdds": {
+      "1": 1.87,
+      "2": 1.93
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.905,
+      "1_over_yes@190.5": 2.015,
+      "1_over_yes@200.5": 2.28,
+      "1_under_yes@210.5": 4.67,
+      "1_over_yes@210.5": 2.915,
+      "1_over_no@180.5": 1.895,
+      "1_over_no@190.5": 1.8,
+      "1_over_no@200.5": 1.57,
+      "1_under_no@210.5": 1.115,
+      "1_over_no@210.5": 1.344,
+      "2_over_yes@180.5": 1.968,
+      "2_over_yes@190.5": 2.035,
+      "2_over_yes@200.5": 2.325,
+      "2_under_yes@210.5": 4.79,
+      "2_over_yes@210.5": 3.025,
+      "2_over_no@180.5": 1.84,
+      "2_over_no@190.5": 1.71,
+      "2_over_no@200.5": 1.52,
+      "2_under_no@210.5": 1.11,
+      "2_over_no@210.5": 1.32
+    }
   }
 }
