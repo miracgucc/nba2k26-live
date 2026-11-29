@@ -4097,6 +4097,7 @@ def analyze_prematch_result_total_archive(
                     pass
     lines = sorted(line_set)
 
+    def_avg_tot = float(cfg.get("avg_total", 145.7 if cfg["key"] == "euro" else 209.6))
     empty_out = {
         "team1": t1_clean,
         "team2": t2_clean,
@@ -4110,8 +4111,8 @@ def analyze_prematch_result_total_archive(
         "t2_win_pct_h2h": 50.0,
         "t1_win_pct_blend": 50.0,
         "t2_win_pct_blend": 50.0,
-        "avg_total_h2h": float(cfg["avg_total"]),
-        "avg_total_blend": float(cfg["avg_total"]),
+        "avg_total_h2h": def_avg_tot,
+        "avg_total_blend": def_avg_tot,
         "std_total_h2h": 14.0,
         "last10_h2h_scores": [],
         "rows": [],
@@ -4178,11 +4179,11 @@ def analyze_prematch_result_total_archive(
     t1_win_blend = round(w_any * t1_w_any + w_ex * t1_w_ex + w_l15 * t1_w_l15 + w_gen * t1_w_gen, 1)
     t2_win_blend = round(100.0 - t1_win_blend, 1)
 
-    avg_tot_any = float(h2h_any_raw["total_score"].mean()) if n_any > 0 else float(cfg["avg_total"])
+    avg_tot_any = float(h2h_any_raw["total_score"].mean()) if n_any > 0 else def_avg_tot
     avg_tot_ex = float(h2h_exact["total_score"].mean()) if n_ex > 0 else avg_tot_any
     avg_tot_l15 = float(h2h_last15["total_score"].mean()) if n_l15 > 0 else avg_tot_any
-    avg_tot_gen_h = float(t1_home_df["total_score"].mean()) if n_t1h > 0 else float(cfg["avg_total"])
-    avg_tot_gen_a = float(t2_away_df["total_score"].mean()) if n_t2a > 0 else float(cfg["avg_total"])
+    avg_tot_gen_h = float(t1_home_df["total_score"].mean()) if n_t1h > 0 else def_avg_tot
+    avg_tot_gen_a = float(t2_away_df["total_score"].mean()) if n_t2a > 0 else def_avg_tot
     avg_tot_gen = (avg_tot_gen_h + avg_tot_gen_a) / 2.0
     avg_tot_blend = round(w_any * avg_tot_any + w_ex * avg_tot_ex + w_l15 * avg_tot_l15 + w_gen * avg_tot_gen, 1)
     std_tot_h2h = round(float(h2h_any_raw["total_score"].std()), 1) if n_any >= 3 else 14.0
