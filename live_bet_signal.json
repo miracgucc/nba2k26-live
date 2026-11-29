@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-29 12:29:45",
-  "timestamp": 1795944585.53,
+  "updated_at_tr": "2026-11-29 12:30:33",
+  "timestamp": 1795944633.27,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -14,6 +14,41 @@
   "active_signals": [],
   "live_matches": [
     {
+      "signal_id": "CB-775170433_35m",
+      "game_id": "CB-775170433",
+      "raw_game_id": "775170433",
+      "game_name": "Atlanta Hawks vs Los Angeles Clippers",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Los Angeles Clippers",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "stakes": {
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
+      },
+      "updated_at_tr": "2026-11-29 12:30:31"
+    },
+    {
       "signal_id": "CB-775161838_35m",
       "game_id": "CB-775161838",
       "raw_game_id": "775161838",
@@ -21,11 +56,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "New York Knicks",
       "quarter": 2,
-      "elapsed_mins": 20.0,
+      "elapsed_mins": 20.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "38-38",
-      "score_gap": 0,
+      "current_score": "40-38",
+      "score_gap": 2,
       "fav1_barem": "191-200",
       "fav1_odd": 3.3,
       "fav2_barem": "201-210",
@@ -46,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 12:29:44"
+      "updated_at_tr": "2026-11-29 12:30:31"
     },
     {
       "signal_id": "CB-775153787_35m",
@@ -56,13 +91,13 @@
       "home_team": "Golden State Warriors",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 44.0,
+      "elapsed_mins": 44.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "107-107",
-      "score_gap": 0,
+      "current_score": "107-109",
+      "score_gap": 2,
       "fav1_barem": "231+",
-      "fav1_odd": 1.01,
+      "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
       "decision": "PAS",
@@ -74,14 +109,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-29 12:29:44"
+      "updated_at_tr": "2026-11-29 12:30:31"
     }
   ],
   "recent_history": [
