@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 00:18:41",
-  "timestamp": 1796073521.95,
+  "updated_at_tr": "2026-12-01 00:19:12",
+  "timestamp": 1796073552.33,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 1,
-      "elapsed_mins": 11.9,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "39-15",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:18:40"
+      "updated_at_tr": "2026-12-01 00:19:10"
     },
     {
       "signal_id": "CB-775602615_35m",
@@ -56,7 +56,7 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 39.3,
+      "elapsed_mins": 39.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "98-87",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:18:40"
+      "updated_at_tr": "2026-12-01 00:19:10"
     }
   ],
   "recent_history": [
