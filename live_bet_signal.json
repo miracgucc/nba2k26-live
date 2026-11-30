@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 00:03:17",
-  "timestamp": 1796072597.3,
+  "updated_at_tr": "2026-12-01 00:03:58",
+  "timestamp": 1796072638.63,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -14,41 +14,6 @@
   "active_signals": [],
   "live_matches": [
     {
-      "signal_id": "CB-775593863_35m",
-      "game_id": "CB-775593863",
-      "raw_game_id": "775593863",
-      "game_name": "Denver Nuggets vs Los Angeles Lakers",
-      "home_team": "Denver Nuggets",
-      "away_team": "Los Angeles Lakers",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "130-129",
-      "score_gap": 1,
-      "fav1_barem": "231+",
-      "fav1_odd": 1.01,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-12-01 00:03:16"
-    },
-    {
       "signal_id": "CB-775610533_35m",
       "game_id": "CB-775610533",
       "raw_game_id": "775610533",
@@ -56,15 +21,15 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 1,
-      "elapsed_mins": 1.8,
+      "elapsed_mins": 2.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "7-3",
       "score_gap": 4,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.63,
+      "fav1_odd": 3.67,
       "fav2_barem": "211-220",
-      "fav2_odd": 4.07,
+      "fav2_odd": 4.3,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.63)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.67)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:03:16"
+      "updated_at_tr": "2026-12-01 00:03:57"
     },
     {
       "signal_id": "CB-775602615_35m",
@@ -91,11 +56,11 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 3,
-      "elapsed_mins": 30.2,
+      "elapsed_mins": 30.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "72-61",
-      "score_gap": 11,
+      "current_score": "72-63",
+      "score_gap": 9,
       "fav1_barem": "211-220",
       "fav1_odd": 2.65,
       "fav2_barem": "221-230",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:03:16"
+      "updated_at_tr": "2026-12-01 00:03:57"
     }
   ],
   "recent_history": [
