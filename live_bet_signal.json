@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 13:56:23",
-  "timestamp": 1796036183.46,
+  "updated_at_tr": "2026-11-30 13:57:07",
+  "timestamp": 1796036227.11,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 13:56:21"
+      "updated_at_tr": "2026-11-30 13:57:05"
     },
     {
       "signal_id": "CB-775483029_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 13:56:21"
+      "updated_at_tr": "2026-11-30 13:57:05"
     },
     {
       "signal_id": "CB-775468470_35m",
@@ -90,12 +90,12 @@
       "game_name": "Indiana Pacers vs Los Angeles Lakers",
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
+      "quarter": 5,
+      "elapsed_mins": 48.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "106-106",
-      "score_gap": 0,
+      "current_score": "106-109",
+      "score_gap": 3,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -109,14 +109,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 3 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 13:56:21"
+      "updated_at_tr": "2026-11-30 13:57:05"
     }
   ],
   "recent_history": [
