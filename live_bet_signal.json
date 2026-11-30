@@ -1,13 +1,13 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 09:09:45",
-  "timestamp": 1796018985.7,
+  "updated_at_tr": "2026-11-30 09:10:25",
+  "timestamp": 1796019025.92,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
-    "prev_shift": -1,
-    "prev2_shift": -2
+    "prev_shift": 0,
+    "prev2_shift": -1
   },
   "has_active_play_signal": false,
   "current_play_signal": null,
@@ -46,22 +46,22 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 09:09:44"
+      "updated_at_tr": "2026-11-30 09:10:24"
     },
     {
-      "signal_id": "CB-775423213_35m",
-      "game_id": "CB-775423213",
-      "raw_game_id": "775423213",
-      "game_name": "Indiana Pacers vs Detroit Pistons",
-      "home_team": "Indiana Pacers",
-      "away_team": "Detroit Pistons",
-      "quarter": 4,
-      "elapsed_mins": 47.9,
+      "signal_id": "CB-775434452_35m",
+      "game_id": "CB-775434452",
+      "raw_game_id": "775434452",
+      "game_name": "Golden State Warriors vs Houston Rockets",
+      "home_team": "Golden State Warriors",
+      "away_team": "Houston Rockets",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "90-116",
-      "score_gap": 26,
-      "fav1_barem": "201-210",
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -73,15 +73,15 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 09:09:44"
+      "updated_at_tr": "2026-11-30 09:10:24"
     }
   ],
   "recent_history": [
@@ -100,9 +100,9 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 201-210: 2.26)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "90-116",
+      "actual_range": "201-210",
+      "result": "PAS"
     },
     {
       "signal_id": "CB-775418345_35m",
