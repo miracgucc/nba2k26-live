@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 06:35:37",
-  "timestamp": 1796009737.55,
+  "updated_at_tr": "2026-11-30 06:36:19",
+  "timestamp": 1796009779.58,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:35:36"
+      "updated_at_tr": "2026-11-30 06:36:18"
     },
     {
       "signal_id": "CB-775408116_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:35:36"
+      "updated_at_tr": "2026-11-30 06:36:18"
     },
     {
       "signal_id": "CB-775403130_35m",
@@ -91,12 +91,12 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 46.9,
+      "elapsed_mins": 47.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "85-90",
-      "score_gap": 5,
-      "fav1_barem": "171-180",
+      "current_score": "85-91",
+      "score_gap": 6,
+      "fav1_barem": "181-190",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -108,15 +108,15 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
+      "zone_type": "PASS_SELECTIVE",
+      "zone_badge": "⏳ Oran Bekleniyor",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:35:36"
+      "updated_at_tr": "2026-11-30 06:36:18"
     }
   ],
   "recent_history": [
