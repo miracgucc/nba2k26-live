@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 01:57:13",
-  "timestamp": 1796079433.89,
+  "updated_at_tr": "2026-12-01 01:57:57",
+  "timestamp": 1796079477.53,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -13,41 +13,6 @@
   "current_play_signal": null,
   "active_signals": [],
   "live_matches": [
-    {
-      "signal_id": "CB-775617396_35m",
-      "game_id": "CB-775617396",
-      "raw_game_id": "775617396",
-      "game_name": "Denver Nuggets vs Cleveland Cavaliers",
-      "home_team": "Denver Nuggets",
-      "away_team": "Cleveland Cavaliers",
-      "quarter": 4,
-      "elapsed_mins": 47.9,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "113-107",
-      "score_gap": 6,
-      "fav1_barem": "221-230",
-      "fav1_odd": 0.0,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-12-01 01:57:12"
-    },
     {
       "signal_id": "CB-775629394_35m",
       "game_id": "CB-775629394",
@@ -81,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 01:57:12"
+      "updated_at_tr": "2026-12-01 01:57:56"
     },
     {
       "signal_id": "CB-775623520_35m",
@@ -91,11 +56,11 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 2,
-      "elapsed_mins": 23.6,
+      "elapsed_mins": 24.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "63-58",
-      "score_gap": 5,
+      "current_score": "63-61",
+      "score_gap": 2,
       "fav1_barem": "231+",
       "fav1_odd": 2.31,
       "fav2_barem": "221-230",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 01:57:12"
+      "updated_at_tr": "2026-12-01 01:57:56"
     }
   ],
   "recent_history": [
