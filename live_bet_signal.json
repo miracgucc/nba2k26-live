@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 06:11:31",
-  "timestamp": 1796008291.94,
+  "updated_at_tr": "2026-11-30 06:12:15",
+  "timestamp": 1796008335.5,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:11:30"
+      "updated_at_tr": "2026-11-30 06:12:14"
     },
     {
       "signal_id": "CB-775403130_35m",
@@ -56,14 +56,14 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 3,
-      "elapsed_mins": 32.0,
+      "elapsed_mins": 32.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "51-60",
+      "current_score": "54-63",
       "score_gap": 9,
       "fav1_barem": "181-190",
-      "fav1_odd": 2.73,
-      "fav2_barem": "191-200",
+      "fav1_odd": 2.62,
+      "fav2_barem": "171-180",
       "fav2_odd": 3.49,
       "decision": "PAS",
       "pick_type": "PAS",
@@ -74,17 +74,36 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.73)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.62)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:11:30"
+      "updated_at_tr": "2026-11-30 06:12:14"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-775403130_35m",
+      "game_id": "CB-775403130",
+      "raw_game_id": "775403130",
+      "date": "2026-11-30",
+      "game_name": "Detroit Pistons vs Los Angeles Clippers",
+      "current_score": "54-63",
+      "score_gap": 9,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.62)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-775397807_35m",
       "game_id": "CB-775397807",
@@ -407,25 +426,6 @@
       "actual_score": "107-94",
       "actual_range": "201-210",
       "result": "PAS"
-    },
-    {
-      "signal_id": "CB-775248693_35m",
-      "game_id": "CB-775248693",
-      "raw_game_id": "775248693",
-      "date": "2026-11-29",
-      "game_name": "Denver Nuggets vs Los Angeles Lakers",
-      "current_score": "78-58",
-      "score_gap": 20,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "181-190",
-      "target_barem_tr": "181-190",
-      "target_t_id": 1841,
-      "target_odd": 2.03,
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 181-190 (2.03)",
-      "actual_score": "101-89",
-      "actual_range": "181-190",
-      "result": "TUTTU"
     }
   ]
 }
