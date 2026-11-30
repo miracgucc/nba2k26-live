@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 02:25:00",
-  "timestamp": 1796081100.8,
+  "updated_at_tr": "2026-12-01 02:25:44",
+  "timestamp": 1796081144.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Dallas Mavericks",
       "quarter": 2,
-      "elapsed_mins": 17.5,
+      "elapsed_mins": 17.7,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "42-41",
-      "score_gap": 1,
+      "current_score": "43-41",
+      "score_gap": 2,
       "fav1_barem": "231+",
       "fav1_odd": 1.8,
       "fav2_barem": "221-230",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 02:24:59"
+      "updated_at_tr": "2026-12-01 02:25:43"
     },
     {
       "signal_id": "CB-775623520_35m",
@@ -56,11 +56,11 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 41.2,
+      "elapsed_mins": 41.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "85-101",
-      "score_gap": 16,
+      "current_score": "85-102",
+      "score_gap": 17,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 02:24:59"
+      "updated_at_tr": "2026-12-01 02:25:43"
     }
   ],
   "recent_history": [
