@@ -3838,5 +3838,39 @@
       "2_under_no@160.5": 1.285,
       "2_over_no@160.5": 1.01
     }
+  },
+  "775498751": {
+    "id": "775498751",
+    "league": "nba",
+    "team1": "New York Knicks (cyber)",
+    "team2": "Boston Celtics (cyber)",
+    "startTs": 1796041200,
+    "capturedAt": "2026-11-30 15:10:28",
+    "msOdds": {
+      "1": 1.565,
+      "2": 2.296
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.575,
+      "1_over_yes@190.5": 1.63,
+      "1_over_yes@200.5": 1.845,
+      "1_under_yes@210.5": 3.99,
+      "1_over_yes@210.5": 2.49,
+      "1_over_no@180.5": 2.265,
+      "1_over_no@190.5": 2.165,
+      "1_over_no@200.5": 1.96,
+      "1_under_no@210.5": 1.16,
+      "1_over_no@210.5": 1.46,
+      "2_over_yes@180.5": 2.31,
+      "2_over_yes@190.5": 2.464,
+      "2_over_yes@200.5": 2.855,
+      "2_under_yes@210.5": 5.9,
+      "2_over_yes@210.5": 3.64,
+      "2_over_no@180.5": 1.53,
+      "2_over_no@190.5": 1.47,
+      "2_over_no@200.5": 1.36,
+      "2_under_no@210.5": 1.06,
+      "2_over_no@210.5": 1.23
+    }
   }
 }
