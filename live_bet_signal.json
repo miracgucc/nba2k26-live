@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 15:01:31",
-  "timestamp": 1796040091.62,
+  "updated_at_tr": "2026-11-30 15:02:28",
+  "timestamp": 1796040148.25,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,10 +21,10 @@
       "home_team": "Detroit Pistons",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 38.2,
+      "elapsed_mins": 38.7,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "80-74",
+      "current_score": "82-76",
       "score_gap": 6,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 15:01:30"
+      "updated_at_tr": "2026-11-30 15:02:26"
     },
     {
       "signal_id": "CB-775490825_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 15:01:30"
+      "updated_at_tr": "2026-11-30 15:02:26"
     }
   ],
   "recent_history": [
