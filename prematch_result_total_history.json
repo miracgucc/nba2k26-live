@@ -3600,5 +3600,37 @@
       "2_under_no@210.5": 1.83,
       "2_over_no@210.5": 1.145
     }
+  },
+  "775477959": {
+    "id": "775477959",
+    "league": "euro",
+    "team1": "Valencia (cyber)",
+    "team2": "Panathinaikos (cyber)",
+    "startTs": 1796034900,
+    "capturedAt": "2026-11-30 13:25:46",
+    "msOdds": {
+      "1": 2.62,
+      "2": 1.42
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 2.865,
+      "1_over_yes@150.5": 3.52,
+      "1_under_yes@160.5": 5.27,
+      "1_over_yes@160.5": 4.99,
+      "1_over_no@140.5": 1.355,
+      "1_over_no@150.5": 1.248,
+      "1_under_no@160.5": 1.088,
+      "1_over_no@160.5": 1.1,
+      "2_over_yes@140.5": 1.6,
+      "2_under_yes@150.5": 4.91,
+      "2_over_yes@150.5": 2.04,
+      "2_under_yes@160.5": 2.704,
+      "2_over_yes@160.5": 2.984,
+      "2_over_no@140.5": 2.216,
+      "2_under_no@150.5": 1.1,
+      "2_over_no@150.5": 1.775,
+      "2_under_no@160.5": 1.392,
+      "2_over_no@160.5": 1.33
+    }
   }
 }
