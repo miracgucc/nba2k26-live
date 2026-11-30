@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 08:34:23",
-  "timestamp": 1796016863.23,
+  "updated_at_tr": "2026-11-30 08:35:10",
+  "timestamp": 1796016910.64,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Dallas Mavericks",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 47.7,
+      "elapsed_mins": 47.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "92-92",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 08:34:21"
+      "updated_at_tr": "2026-11-30 08:35:09"
     },
     {
       "signal_id": "CB-775428610_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 08:34:21"
+      "updated_at_tr": "2026-11-30 08:35:09"
     },
     {
       "signal_id": "CB-775423213_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 08:34:21"
+      "updated_at_tr": "2026-11-30 08:35:09"
     }
   ],
   "recent_history": [
