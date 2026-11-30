@@ -4800,5 +4800,41 @@
       "2_over_no@150.5": 1.13,
       "2_under_no@160.5": 1.304
     }
+  },
+  "775593863": {
+    "id": "775593863",
+    "league": "nba",
+    "team1": "Denver Nuggets (cyber)",
+    "team2": "Los Angeles Lakers (cyber)",
+    "startTs": 1796067600,
+    "capturedAt": "2026-11-30 22:30:23",
+    "msOdds": {
+      "1": 1.38,
+      "2": 2.76
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.41,
+      "1_over_yes@190.5": 1.475,
+      "1_under_yes@200.5": 7.47,
+      "1_over_yes@200.5": 1.704,
+      "1_under_yes@210.5": 3.58,
+      "1_over_yes@210.5": 2.27,
+      "1_over_no@180.5": 2.65,
+      "1_over_no@190.5": 2.44,
+      "1_under_no@200.5": 1.025,
+      "1_over_no@200.5": 2.05,
+      "1_under_no@210.5": 1.24,
+      "1_over_no@210.5": 1.575,
+      "2_over_yes@180.5": 2.85,
+      "2_over_yes@190.5": 3.05,
+      "2_over_yes@200.5": 3.52,
+      "2_under_yes@210.5": 6.87,
+      "2_over_yes@210.5": 4.44,
+      "2_over_no@180.5": 1.36,
+      "2_over_no@190.5": 1.315,
+      "2_over_no@200.5": 1.245,
+      "2_under_no@210.5": 1.035,
+      "2_over_no@210.5": 1.13
+    }
   }
 }
