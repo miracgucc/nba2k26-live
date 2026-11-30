@@ -5332,5 +5332,39 @@
       "2_under_no@210.5": 1.105,
       "2_over_no@210.5": 1.264
     }
+  },
+  "775638963": {
+    "id": "775638963",
+    "league": "euro",
+    "team1": "Bayern Munich (cyber)",
+    "team2": "Baskonia (cyber)",
+    "startTs": 1796083500,
+    "capturedAt": "2026-12-01 02:55:15",
+    "msOdds": {
+      "1": 2.47,
+      "2": 1.465
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 5.95,
+      "1_over_yes@140.5": 4.06,
+      "1_under_yes@150.5": 3.56,
+      "1_over_yes@150.5": 7.87,
+      "1_under_yes@160.5": 2.79,
+      "1_under_no@140.5": 1.06,
+      "1_over_no@140.5": 1.155,
+      "1_under_no@150.5": 1.24,
+      "1_over_no@150.5": 1.016,
+      "1_under_no@160.5": 1.37,
+      "2_under_yes@140.5": 3.47,
+      "2_over_yes@140.5": 2.54,
+      "2_under_yes@150.5": 2.145,
+      "2_over_yes@150.5": 4.63,
+      "2_under_yes@160.5": 1.63,
+      "2_under_no@140.5": 1.25,
+      "2_over_no@140.5": 1.44,
+      "2_under_no@150.5": 1.64,
+      "2_over_no@150.5": 1.115,
+      "2_under_no@160.5": 2.16
+    }
   }
 }
