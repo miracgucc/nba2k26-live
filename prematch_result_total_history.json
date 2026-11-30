@@ -2658,5 +2658,75 @@
       "2_over_no@150.5": 1.04,
       "2_under_no@160.5": 1.79
     }
+  },
+  "775408116": {
+    "id": "775408116",
+    "league": "nba",
+    "team1": "Denver Nuggets (cyber)",
+    "team2": "New York Knicks (cyber)",
+    "startTs": 1796007600,
+    "capturedAt": "2026-11-30 05:50:33",
+    "msOdds": {
+      "1": 1.915,
+      "2": 1.885
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.955,
+      "1_over_yes@190.5": 2.04,
+      "1_under_yes@200.5": 8.15,
+      "1_over_yes@200.5": 2.384,
+      "1_under_yes@210.5": 4.31,
+      "1_over_yes@210.5": 3.205,
+      "1_over_no@180.5": 1.85,
+      "1_over_no@190.5": 1.71,
+      "1_under_no@200.5": 1.01,
+      "1_over_no@200.5": 1.496,
+      "1_under_no@210.5": 1.14,
+      "1_over_no@210.5": 1.29,
+      "2_over_yes@180.5": 1.93,
+      "2_over_yes@190.5": 2.035,
+      "2_under_yes@200.5": 7.59,
+      "2_over_yes@200.5": 2.385,
+      "2_under_yes@210.5": 3.91,
+      "2_over_yes@210.5": 3.365,
+      "2_over_no@180.5": 1.87,
+      "2_over_no@190.5": 1.712,
+      "2_under_no@200.5": 1.02,
+      "2_over_no@200.5": 1.496,
+      "2_under_no@210.5": 1.17,
+      "2_over_no@210.5": 1.265
+    }
+  },
+  "775408123": {
+    "id": "775408123",
+    "league": "nba2k27",
+    "team1": "Atlanta Hawks (cyber)",
+    "team2": "Minnesota Timberwolves (cyber)",
+    "startTs": 1796007600,
+    "capturedAt": "2026-11-30 05:50:37",
+    "msOdds": {
+      "1": 5.42,
+      "2": 1.08
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 5.5,
+      "1_over_yes@190.5": 5.71,
+      "1_over_yes@200.5": 6.57,
+      "1_over_no@180.5": 1.075,
+      "1_over_no@190.5": 1.07,
+      "1_over_no@200.5": 1.045,
+      "2_over_yes@180.5": 1.09,
+      "2_over_yes@190.5": 1.136,
+      "2_under_yes@200.5": 7.03,
+      "2_over_yes@200.5": 1.304,
+      "2_under_yes@210.5": 3.248,
+      "2_over_yes@210.5": 1.69,
+      "2_over_no@180.5": 5.12,
+      "2_over_no@190.5": 4.31,
+      "2_under_no@200.5": 1.03,
+      "2_over_no@200.5": 3.13,
+      "2_under_no@210.5": 1.285,
+      "2_over_no@210.5": 2.07
+    }
   }
 }
