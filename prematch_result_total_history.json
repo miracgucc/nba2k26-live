@@ -4482,5 +4482,39 @@
       "2_over_no@200.5": 1.925,
       "2_over_no@210.5": 1.78
     }
+  },
+  "775559468": {
+    "id": "775559468",
+    "league": "euro",
+    "team1": "Anadolu Efes (cyber)",
+    "team2": "Baskonia (cyber)",
+    "startTs": 1796058300,
+    "capturedAt": "2026-11-30 19:55:30",
+    "msOdds": {
+      "1": 3.61,
+      "2": 1.2
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 4.11,
+      "1_over_yes@150.5": 5.16,
+      "1_under_yes@160.5": 6.67,
+      "1_over_yes@160.5": 7.89,
+      "1_over_no@140.5": 1.15,
+      "1_over_no@150.5": 1.09,
+      "1_under_no@160.5": 1.04,
+      "1_over_no@160.5": 1.016,
+      "2_under_yes@140.5": 7.49,
+      "2_over_yes@140.5": 1.46,
+      "2_under_yes@150.5": 3.07,
+      "2_over_yes@150.5": 2.06,
+      "2_under_yes@160.5": 1.9,
+      "2_over_yes@160.5": 3.66,
+      "2_under_no@140.5": 1.025,
+      "2_over_no@140.5": 2.49,
+      "2_under_no@150.5": 1.312,
+      "2_over_no@150.5": 1.696,
+      "2_under_no@160.5": 1.9,
+      "2_over_no@160.5": 1.23
+    }
   }
 }
