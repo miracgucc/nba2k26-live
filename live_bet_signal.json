@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 03:10:07",
-  "timestamp": 1795997407.18,
+  "updated_at_tr": "2026-11-30 03:10:55",
+  "timestamp": 1795997455.79,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 03:10:06"
+      "updated_at_tr": "2026-11-30 03:10:54"
     },
     {
       "signal_id": "CB-775373606_35m",
@@ -56,11 +56,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Los Angeles Lakers",
       "quarter": 4,
-      "elapsed_mins": 45.4,
+      "elapsed_mins": 46.2,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "107-100",
-      "score_gap": 7,
+      "current_score": "107-102",
+      "score_gap": 5,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -73,15 +73,50 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 03:10:06"
+      "updated_at_tr": "2026-11-30 03:10:54"
+    },
+    {
+      "signal_id": "CB-775387226_35m",
+      "game_id": "CB-775387226",
+      "raw_game_id": "775387226",
+      "game_name": "Los Angeles Clippers vs Houston Rockets",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "stakes": {
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
+      },
+      "updated_at_tr": "2026-11-30 03:10:54"
     }
   ],
   "recent_history": [
