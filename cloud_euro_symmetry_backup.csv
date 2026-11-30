@@ -10455,19 +10455,19 @@ CB-775621218,Dubai (cyber) vs Panathinaikos (cyber),2026-12-01,Q3 - Minute 26,36
 CB-775621218,Dubai (cyber) vs Panathinaikos (cyber),2026-12-01,Q3 - Minute 27,39-68,99.0,5.76,2.48,2.45,10.0,99.0,1.9,13.6,36.7,34.2,11.7,1.8,151-160,151-160,141-160,71.0,59-94,151-160,COMPLETED
 CB-775621218,Dubai (cyber) vs Panathinaikos (cyber),2026-12-01,Q3 - Minute 28,42-71,99.0,6.95,2.435,2.29,11.0,99.0,1.8,13.7,38.8,34.5,10.1,1.1,151-160,141-150,141-160,73.3,59-94,151-160,COMPLETED
 CB-775621218,Dubai (cyber) vs Panathinaikos (cyber),2026-12-01,Q3 - Minute 29,42-71,99.0,6.95,2.435,2.29,11.0,99.0,2.4,16.0,40.5,32.1,8.3,0.8,151-160,141-150,141-160,72.6,59-94,151-160,COMPLETED
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 0,0-2,99.0,7.69,3.55,3.26,4.56,7.81,7.5,14.6,24.4,25.6,17.4,10.5,151-160,151-160,141-160,50.1,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 4,5-19,99.0,10.0,3.83,3.165,3.87,6.37,2.8,9.1,20.0,27.8,23.7,16.5,151-160,151-160,151-170,51.5,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 6,9-22,99.0,10.0,3.66,3.22,3.89,6.59,2.3,7.9,18.9,28.4,24.4,18.1,151-160,151-160,151-170,52.8,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 11,15-30,99.0,8.69,3.045,3.25,4.59,9.29,4.7,13.9,26.9,28.9,18.2,7.4,141-150,141-150,141-160,55.8,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 13,21-38,99.0,99.0,11.0,3.65,2.568,3.02,1.7,7.0,19.7,31.0,25.7,14.9,161-170,161-170,151-170,56.7,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 17,28-48,99.0,99.0,16.0,4.1,2.425,2.712,0.5,2.6,12.1,27.3,31.8,25.7,161-170,161-170,151-170,59.1,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 20,33-55,99.0,99.0,13.0,3.1,2.304,3.91,0.2,2.2,11.2,28.0,33.3,25.1,161-170,161-170,151-170,61.3,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 22,42-58,99.0,99.0,99.0,4.57,2.205,2.61,0.1,1.2,7.3,23.6,36.4,31.4,161-170,161-170,161+,67.8,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 24,45-64,99.0,99.0,20.0,3.77,2.175,3.085,0.0,0.6,6.0,22.7,37.0,33.7,161-170,161-170,161+,70.7,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 25,47-69,99.0,99.0,99.0,6.32,2.1,2.315,0.0,0.2,3.8,19.5,38.1,38.4,161-170,161-170,161+,76.4,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 26,49-71,99.0,99.0,99.0,7.76,2.155,2.08,0.0,0.2,2.8,16.5,37.1,43.4,170'den Fazla,161-170,161+,80.5,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 27,49-71,99.0,99.0,99.0,5.66,2.008,2.57,0.0,0.4,5.0,23.5,40.4,30.6,161-170,161-170,161+,71.0,,,PENDING
-CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 28,53-75,99.0,99.0,99.0,5.19,1.784,3.21,0.0,0.2,3.6,22.8,43.3,30.0,161-170,161-170,161+,73.3,,,PENDING
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 0,0-2,99.0,7.69,3.55,3.26,4.56,7.81,7.5,14.6,24.4,25.6,17.4,10.5,151-160,151-160,141-160,50.1,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 4,5-19,99.0,10.0,3.83,3.165,3.87,6.37,2.8,9.1,20.0,27.8,23.7,16.5,151-160,151-160,151-170,51.5,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q1 - Minute 6,9-22,99.0,10.0,3.66,3.22,3.89,6.59,2.3,7.9,18.9,28.4,24.4,18.1,151-160,151-160,151-170,52.8,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 11,15-30,99.0,8.69,3.045,3.25,4.59,9.29,4.7,13.9,26.9,28.9,18.2,7.4,141-150,141-150,141-160,55.8,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 13,21-38,99.0,99.0,11.0,3.65,2.568,3.02,1.7,7.0,19.7,31.0,25.7,14.9,161-170,161-170,151-170,56.7,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 17,28-48,99.0,99.0,16.0,4.1,2.425,2.712,0.5,2.6,12.1,27.3,31.8,25.7,161-170,161-170,151-170,59.1,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q2 - Minute 20,33-55,99.0,99.0,13.0,3.1,2.304,3.91,0.2,2.2,11.2,28.0,33.3,25.1,161-170,161-170,151-170,61.3,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 22,42-58,99.0,99.0,99.0,4.57,2.205,2.61,0.1,1.2,7.3,23.6,36.4,31.4,161-170,161-170,161+,67.8,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 24,45-64,99.0,99.0,20.0,3.77,2.175,3.085,0.0,0.6,6.0,22.7,37.0,33.7,161-170,161-170,161+,70.7,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 25,47-69,99.0,99.0,99.0,6.32,2.1,2.315,0.0,0.2,3.8,19.5,38.1,38.4,161-170,161-170,161+,76.4,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 26,49-71,99.0,99.0,99.0,7.76,2.155,2.08,0.0,0.2,2.8,16.5,37.1,43.4,170'den Fazla,161-170,161+,80.5,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 27,49-71,99.0,99.0,99.0,5.66,2.008,2.57,0.0,0.4,5.0,23.5,40.4,30.6,161-170,161-170,161+,71.0,78-100,170'den Fazla,COMPLETED
+CB-775625860,Baskonia (cyber) vs Olympiacos SFP Pireus (cyber),2026-12-01,Q3 - Minute 28,53-75,99.0,99.0,99.0,5.19,1.784,3.21,0.0,0.2,3.6,22.8,43.3,30.0,161-170,161-170,161+,73.3,78-100,170'den Fazla,COMPLETED
 CB-775630224,Virtus Bologna (cyber) vs Hapoel Tel Aviv (cyber),2026-12-01,Q1 - Minute 1,0-2,3.456,3.45,3.53,6.16,19.0,99.0,13.3,19.8,26.9,21.6,12.9,5.4,131-140,131-140,141-160,48.5,,,PENDING
 CB-775630224,Virtus Bologna (cyber) vs Hapoel Tel Aviv (cyber),2026-12-01,Q1 - Minute 5,6-7,3.36,3.225,3.52,6.94,20.0,99.0,22.2,25.4,27.2,16.8,6.7,1.8,131-140,131-140,131-150,52.6,,,PENDING
 CB-775630224,Virtus Bologna (cyber) vs Hapoel Tel Aviv (cyber),2026-12-01,Q1 - Minute 6,8-10,2.66,3.16,3.98,8.56,99.0,99.0,20.2,25.0,27.8,17.8,7.2,2.0,131'den Az,131'den Az,131-150,52.8,,,PENDING
