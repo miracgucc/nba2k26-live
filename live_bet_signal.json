@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 08:19:16",
-  "timestamp": 1796015956.74,
+  "updated_at_tr": "2026-11-30 08:19:56",
+  "timestamp": 1796015996.46,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Dallas Mavericks",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 37.7,
+      "elapsed_mins": 38.5,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "61-86",
-      "score_gap": 25,
+      "current_score": "63-86",
+      "score_gap": 23,
       "fav1_barem": "181-190",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 08:19:15"
+      "updated_at_tr": "2026-11-30 08:19:55"
     },
     {
       "signal_id": "CB-775423213_35m",
@@ -56,11 +56,11 @@
       "home_team": "Indiana Pacers",
       "away_team": "Detroit Pistons",
       "quarter": 2,
-      "elapsed_mins": 14.7,
+      "elapsed_mins": 15.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "19-39",
-      "score_gap": 20,
+      "current_score": "22-39",
+      "score_gap": 17,
       "fav1_barem": "201-210",
       "fav1_odd": 3.49,
       "fav2_barem": "191-200",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 08:19:15"
+      "updated_at_tr": "2026-11-30 08:19:55"
     }
   ],
   "recent_history": [
