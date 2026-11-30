@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 11:13:27",
-  "timestamp": 1796026407.77,
+  "updated_at_tr": "2026-11-30 11:14:12",
+  "timestamp": 1796026452.01,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 11:13:26"
+      "updated_at_tr": "2026-11-30 11:14:11"
     },
     {
       "signal_id": "CB-775446490_35m",
@@ -56,15 +56,15 @@
       "home_team": "Minnesota Timberwolves",
       "away_team": "Indiana Pacers",
       "quarter": 2,
-      "elapsed_mins": 21.9,
+      "elapsed_mins": 22.8,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "44-32",
       "score_gap": 12,
       "fav1_barem": "181-190",
-      "fav1_odd": 2.77,
+      "fav1_odd": 2.82,
       "fav2_barem": "191-200",
-      "fav2_odd": 3.82,
+      "fav2_odd": 3.66,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.77)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 2.82)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 11:13:26"
+      "updated_at_tr": "2026-11-30 11:14:11"
     },
     {
       "signal_id": "CB-775440333_35m",
@@ -91,10 +91,10 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Miami Heat",
       "quarter": 4,
-      "elapsed_mins": 47.3,
+      "elapsed_mins": 48.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "107-93",
+      "current_score": "109-95",
       "score_gap": 14,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 11:13:26"
+      "updated_at_tr": "2026-11-30 11:14:11"
     }
   ],
   "recent_history": [
