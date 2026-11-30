@@ -5088,5 +5088,41 @@
       "2_under_no@160.5": 1.57,
       "2_over_no@160.5": 1.035
     }
+  },
+  "775617396": {
+    "id": "775617396",
+    "league": "nba",
+    "team1": "Denver Nuggets (cyber)",
+    "team2": "Cleveland Cavaliers (cyber)",
+    "startTs": 1796074800,
+    "capturedAt": "2026-12-01 00:30:32",
+    "msOdds": {
+      "1": 1.232,
+      "2": 3.62
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.325,
+      "1_under_yes@190.5": 6.78,
+      "1_over_yes@190.5": 1.5,
+      "1_under_yes@200.5": 3.23,
+      "1_over_yes@200.5": 2.016,
+      "1_under_yes@210.5": 2.06,
+      "1_over_yes@210.5": 3.13,
+      "1_over_no@180.5": 3.02,
+      "1_under_no@190.5": 1.04,
+      "1_over_no@190.5": 2.38,
+      "1_under_no@200.5": 1.288,
+      "1_over_no@200.5": 1.725,
+      "1_under_no@210.5": 1.696,
+      "1_over_no@210.5": 1.304,
+      "2_over_yes@180.5": 3.75,
+      "2_over_yes@190.5": 4.22,
+      "2_over_yes@200.5": 5.48,
+      "2_under_yes@210.5": 5.91,
+      "2_over_no@180.5": 1.184,
+      "2_over_no@190.5": 1.144,
+      "2_over_no@200.5": 1.075,
+      "2_under_no@210.5": 1.06
+    }
   }
 }
