@@ -4452,5 +4452,35 @@
       "2_under_no@160.5": 1.405,
       "2_over_no@160.5": 1.336
     }
+  },
+  "775558558": {
+    "id": "775558558",
+    "league": "nba",
+    "team1": "Golden State Warriors (cyber)",
+    "team2": "Houston Rockets (cyber)",
+    "startTs": 1796058000,
+    "capturedAt": "2026-11-30 19:50:55",
+    "msOdds": {
+      "1": 1.99,
+      "2": 1.816
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.992,
+      "1_over_yes@190.5": 2.0,
+      "1_over_yes@200.5": 2.04,
+      "1_over_yes@210.5": 2.144,
+      "1_over_no@180.5": 1.816,
+      "1_over_no@190.5": 1.81,
+      "1_over_no@200.5": 1.775,
+      "1_over_no@210.5": 1.64,
+      "2_over_yes@180.5": 1.82,
+      "2_over_yes@190.5": 1.832,
+      "2_over_yes@200.5": 1.875,
+      "2_over_yes@210.5": 2.035,
+      "2_over_no@180.5": 1.985,
+      "2_over_no@190.5": 1.975,
+      "2_over_no@200.5": 1.925,
+      "2_over_no@210.5": 1.78
+    }
   }
 }
