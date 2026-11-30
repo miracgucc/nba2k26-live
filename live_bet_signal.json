@@ -1,13 +1,13 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 14:34:14",
-  "timestamp": 1796038454.82,
+  "updated_at_tr": "2026-11-30 14:34:55",
+  "timestamp": 1796038495.45,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
-    "prev_shift": 2,
-    "prev2_shift": 0
+    "prev_shift": 0,
+    "prev2_shift": 2
   },
   "has_active_play_signal": false,
   "current_play_signal": null,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 14:34:13"
+      "updated_at_tr": "2026-11-30 14:34:54"
     },
     {
       "signal_id": "CB-775483029_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 14:34:13"
+      "updated_at_tr": "2026-11-30 14:34:54"
     },
     {
       "signal_id": "CB-775490825_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 14:34:13"
+      "updated_at_tr": "2026-11-30 14:34:54"
     }
   ],
   "recent_history": [
@@ -135,9 +135,9 @@
       "target_t_id": 1841,
       "target_odd": 2.13,
       "zone_badge": "💎 NBA 2.10–2.30 BEKLENTİ 1. FAVORİSİ (Düşük Kalan Sayı (45.5 ≤ 48.5 — %56.5)): 181-190 (2.13)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "85-97",
+      "actual_range": "181-190",
+      "result": "TUTTU"
     },
     {
       "signal_id": "CB-775468470_35m",
