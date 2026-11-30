@@ -4254,5 +4254,29 @@
       "2_under_no@210.5": 1.125,
       "2_over_no@210.5": 1.175
     }
+  },
+  "775534309": {
+    "id": "775534309",
+    "league": "euro",
+    "team1": "Maccabi Tel Aviv (cyber)",
+    "team2": "Panathinaikos (cyber)",
+    "startTs": 1796051100,
+    "capturedAt": "2026-11-30 17:56:08",
+    "msOdds": {
+      "1": 7.95,
+      "2": 1.016
+    },
+    "resultTotalOdds": {
+      "2_under_yes@140.5": 2.608,
+      "2_over_yes@140.5": 1.78,
+      "2_under_yes@150.5": 1.52,
+      "2_over_yes@150.5": 3.27,
+      "2_under_yes@160.5": 1.155,
+      "2_under_no@140.5": 1.42,
+      "2_over_no@140.5": 2.04,
+      "2_under_no@150.5": 2.335,
+      "2_over_no@150.5": 1.28,
+      "2_under_no@160.5": 4.08
+    }
   }
 }
