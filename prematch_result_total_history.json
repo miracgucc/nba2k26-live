@@ -3250,5 +3250,71 @@
       "2_under_no@210.5": 1.045,
       "2_over_no@210.5": 1.03
     }
+  },
+  "775453183": {
+    "id": "775453183",
+    "league": "nba",
+    "team1": "Golden State Warriors (cyber)",
+    "team2": "New York Knicks (cyber)",
+    "startTs": 1796026800,
+    "capturedAt": "2026-11-30 11:10:22",
+    "msOdds": {
+      "1": 1.66,
+      "2": 2.11
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.665,
+      "1_over_yes@190.5": 1.69,
+      "1_over_yes@200.5": 1.81,
+      "1_over_yes@210.5": 2.01,
+      "1_over_no@180.5": 2.104,
+      "1_over_no@190.5": 2.07,
+      "1_over_no@200.5": 2.0,
+      "1_over_no@210.5": 1.805,
+      "2_over_yes@180.5": 2.112,
+      "2_over_yes@190.5": 2.13,
+      "2_over_yes@200.5": 2.215,
+      "2_over_yes@210.5": 2.416,
+      "2_over_no@180.5": 1.66,
+      "2_over_no@190.5": 1.65,
+      "2_over_no@200.5": 1.605,
+      "2_over_no@210.5": 1.488
+    }
+  },
+  "775453190": {
+    "id": "775453190",
+    "league": "nba2k27",
+    "team1": "New York Knicks (cyber)",
+    "team2": "Boston Celtics (cyber)",
+    "startTs": 1796026800,
+    "capturedAt": "2026-11-30 11:10:27",
+    "msOdds": {
+      "1": 3.38,
+      "2": 1.264
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 4.0,
+      "1_over_yes@190.5": 5.35,
+      "1_under_yes@200.5": 5.36,
+      "1_under_yes@210.5": 4.17,
+      "1_over_no@180.5": 1.16,
+      "1_over_no@190.5": 1.08,
+      "1_under_no@200.5": 1.08,
+      "1_under_no@210.5": 1.15,
+      "2_over_yes@180.5": 1.47,
+      "2_under_yes@190.5": 3.82,
+      "2_over_yes@190.5": 1.93,
+      "2_under_yes@200.5": 2.3,
+      "2_over_yes@200.5": 2.848,
+      "2_under_yes@210.5": 1.696,
+      "2_over_yes@210.5": 5.0,
+      "2_over_no@180.5": 2.456,
+      "2_under_no@190.5": 1.175,
+      "2_over_no@190.5": 1.87,
+      "2_under_no@200.5": 1.56,
+      "2_over_no@200.5": 1.36,
+      "2_under_no@210.5": 2.056,
+      "2_over_no@210.5": 1.096
+    }
   }
 }
