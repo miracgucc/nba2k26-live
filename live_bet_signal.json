@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 06:40:05",
-  "timestamp": 1796010005.75,
+  "updated_at_tr": "2026-11-30 06:40:42",
+  "timestamp": 1796010042.95,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:40:04"
+      "updated_at_tr": "2026-11-30 06:40:42"
     },
     {
       "signal_id": "CB-775408116_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-11-30 06:40:04"
+      "updated_at_tr": "2026-11-30 06:40:42"
     },
     {
       "signal_id": "CB-775403130_35m",
@@ -91,7 +91,7 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 47.5,
+      "elapsed_mins": 47.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "89-95",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 06:40:04"
+      "updated_at_tr": "2026-11-30 06:40:42"
     }
   ],
   "recent_history": [
