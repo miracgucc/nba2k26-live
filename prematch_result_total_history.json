@@ -3672,5 +3672,39 @@
       "2_under_no@210.5": 1.344,
       "2_over_no@210.5": 1.03
     }
+  },
+  "775483029": {
+    "id": "775483029",
+    "league": "nba",
+    "team1": "Detroit Pistons (cyber)",
+    "team2": "Oklahoma City Thunder (cyber)",
+    "startTs": 1796036400,
+    "capturedAt": "2026-11-30 13:51:24",
+    "msOdds": {
+      "1": 6.5,
+      "2": 1.045
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 7.1,
+      "1_over_yes@190.5": 8.29,
+      "1_over_no@180.5": 1.03,
+      "1_over_no@190.5": 1.01,
+      "2_under_yes@180.5": 6.69,
+      "2_over_yes@180.5": 1.264,
+      "2_under_yes@190.5": 3.13,
+      "2_over_yes@190.5": 1.64,
+      "2_under_yes@200.5": 1.925,
+      "2_over_yes@200.5": 2.496,
+      "2_under_yes@210.5": 1.38,
+      "2_over_yes@210.5": 4.64,
+      "2_under_no@180.5": 1.04,
+      "2_over_no@180.5": 3.37,
+      "2_under_no@190.5": 1.304,
+      "2_over_no@190.5": 2.15,
+      "2_under_no@200.5": 1.875,
+      "2_over_no@200.5": 1.456,
+      "2_under_no@210.5": 2.768,
+      "2_over_no@210.5": 1.115
+    }
   }
 }
