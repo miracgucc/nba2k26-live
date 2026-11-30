@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 05:32:41",
-  "timestamp": 1796005961.27,
+  "updated_at_tr": "2026-11-30 05:33:09",
+  "timestamp": 1796005989.87,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -9,79 +9,9 @@
     "prev_shift": 4,
     "prev2_shift": 0
   },
-  "has_active_play_signal": true,
-  "current_play_signal": {
-    "signal_id": "CB-775397807_35m",
-    "game_id": "CB-775397807",
-    "raw_game_id": "775397807",
-    "game_name": "Miami Heat vs Indiana Pacers",
-    "home_team": "Miami Heat",
-    "away_team": "Indiana Pacers",
-    "quarter": 3,
-    "elapsed_mins": 35.6,
-    "in_decision_window_35m": true,
-    "is_barem_open": true,
-    "current_score": "57-74",
-    "score_gap": 17,
-    "fav1_barem": "171-180",
-    "fav1_odd": 1.92,
-    "fav2_barem": "181-190",
-    "fav2_odd": 3.44,
-    "decision": "OYNA",
-    "pick_type": "1. Favori",
-    "target_barem": "171-180",
-    "target_barem_tr": "171-180",
-    "target_barem_en": "171-180",
-    "target_t_id": 1840,
-    "target_odd": 1.92,
-    "min_acceptable_odd": 1.77,
-    "zone_type": "GOLDEN",
-    "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.92)",
-    "stakes": {
-      "kasa_8000": 400,
-      "kasa_10000": 500,
-      "kasa_15000": 750,
-      "kasa_20000": 1000
-    },
-    "updated_at_tr": "2026-11-30 05:32:38"
-  },
-  "active_signals": [
-    {
-      "signal_id": "CB-775397807_35m",
-      "game_id": "CB-775397807",
-      "raw_game_id": "775397807",
-      "game_name": "Miami Heat vs Indiana Pacers",
-      "home_team": "Miami Heat",
-      "away_team": "Indiana Pacers",
-      "quarter": 3,
-      "elapsed_mins": 35.6,
-      "in_decision_window_35m": true,
-      "is_barem_open": true,
-      "current_score": "57-74",
-      "score_gap": 17,
-      "fav1_barem": "171-180",
-      "fav1_odd": 1.92,
-      "fav2_barem": "181-190",
-      "fav2_odd": 3.44,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "171-180",
-      "target_barem_tr": "171-180",
-      "target_barem_en": "171-180",
-      "target_t_id": 1840,
-      "target_odd": 1.92,
-      "min_acceptable_odd": 1.77,
-      "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.92)",
-      "stakes": {
-        "kasa_8000": 400,
-        "kasa_10000": 500,
-        "kasa_15000": 750,
-        "kasa_20000": 1000
-      },
-      "updated_at_tr": "2026-11-30 05:32:38"
-    }
-  ],
+  "has_active_play_signal": false,
+  "current_play_signal": null,
+  "active_signals": [],
   "live_matches": [
     {
       "signal_id": "CB-775403130_35m",
@@ -91,7 +21,7 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 1,
-      "elapsed_mins": 11.7,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "22-19",
@@ -116,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:32:38"
+      "updated_at_tr": "2026-11-30 05:33:08"
     },
     {
       "signal_id": "CB-775397807_35m",
@@ -126,9 +56,9 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 3,
-      "elapsed_mins": 35.6,
-      "in_decision_window_35m": true,
-      "is_barem_open": true,
+      "elapsed_mins": 36.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
       "current_score": "57-74",
       "score_gap": 17,
       "fav1_barem": "171-180",
@@ -151,7 +81,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-11-30 05:32:38"
+      "updated_at_tr": "2026-11-30 05:33:08"
     }
   ],
   "recent_history": [
