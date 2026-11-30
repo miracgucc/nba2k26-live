@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 05:39:24",
-  "timestamp": 1796006364.84,
+  "updated_at_tr": "2026-11-30 05:40:08",
+  "timestamp": 1796006408.11,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "Los Angeles Clippers",
       "quarter": 2,
-      "elapsed_mins": 16.9,
+      "elapsed_mins": 17.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "25-25",
-      "score_gap": 0,
+      "current_score": "28-25",
+      "score_gap": 3,
       "fav1_barem": "181-190",
       "fav1_odd": 3.29,
       "fav2_barem": "191-200",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:39:23"
+      "updated_at_tr": "2026-11-30 05:40:06"
     },
     {
       "signal_id": "CB-775397807_35m",
@@ -56,11 +56,11 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 4,
-      "elapsed_mins": 39.1,
+      "elapsed_mins": 39.7,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "61-75",
-      "score_gap": 14,
+      "current_score": "61-78",
+      "score_gap": 17,
       "fav1_barem": "171-180",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:39:23"
+      "updated_at_tr": "2026-11-30 05:40:06"
     }
   ],
   "recent_history": [
