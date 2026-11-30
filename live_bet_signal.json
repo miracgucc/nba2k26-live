@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 00:52:40",
-  "timestamp": 1796075560.08,
+  "updated_at_tr": "2026-12-01 00:53:09",
+  "timestamp": 1796075589.74,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:52:39"
+      "updated_at_tr": "2026-12-01 00:53:08"
     },
     {
       "signal_id": "CB-775610533_35m",
@@ -56,11 +56,11 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 3,
-      "elapsed_mins": 35.2,
+      "elapsed_mins": 35.6,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "93-44",
-      "score_gap": 49,
+      "current_score": "93-47",
+      "score_gap": 46,
       "fav1_barem": "191-200",
       "fav1_odd": 1.73,
       "fav2_barem": "181-190",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 00:52:39"
+      "updated_at_tr": "2026-12-01 00:53:08"
     }
   ],
   "recent_history": [
@@ -91,8 +91,8 @@
       "raw_game_id": "775610533",
       "date": "2026-12-01",
       "game_name": "Miami Heat vs Indiana Pacers",
-      "current_score": "93-44",
-      "score_gap": 49,
+      "current_score": "93-47",
+      "score_gap": 46,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
