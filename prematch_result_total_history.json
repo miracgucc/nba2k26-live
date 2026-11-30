@@ -4620,5 +4620,43 @@
       "2_over_no@150.5": 1.03,
       "2_under_no@160.5": 1.36
     }
+  },
+  "775577060": {
+    "id": "775577060",
+    "league": "nba",
+    "team1": "Detroit Pistons (cyber)",
+    "team2": "New York Knicks (cyber)",
+    "startTs": 1796062800,
+    "capturedAt": "2026-11-30 21:10:29",
+    "msOdds": {
+      "1": 1.984,
+      "2": 1.82
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.045,
+      "1_over_yes@190.5": 2.3,
+      "1_under_yes@200.5": 5.27,
+      "1_over_yes@200.5": 2.992,
+      "1_under_yes@210.5": 3.03,
+      "1_over_yes@210.5": 5.15,
+      "1_over_no@180.5": 1.704,
+      "1_over_no@190.5": 1.56,
+      "1_under_no@200.5": 1.088,
+      "1_over_no@200.5": 1.33,
+      "1_under_no@210.5": 1.32,
+      "1_over_no@210.5": 1.09,
+      "2_over_yes@180.5": 1.91,
+      "2_over_yes@190.5": 2.1,
+      "2_under_yes@200.5": 5.23,
+      "2_over_yes@200.5": 2.63,
+      "2_under_yes@210.5": 3.04,
+      "2_over_yes@210.5": 4.11,
+      "2_over_no@180.5": 1.89,
+      "2_over_no@190.5": 1.67,
+      "2_under_no@200.5": 1.088,
+      "2_over_no@200.5": 1.416,
+      "2_under_no@210.5": 1.32,
+      "2_over_no@210.5": 1.15
+    }
   }
 }
