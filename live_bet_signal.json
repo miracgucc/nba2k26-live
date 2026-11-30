@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 02:36:21",
-  "timestamp": 1796081781.08,
+  "updated_at_tr": "2026-12-01 02:37:22",
+  "timestamp": 1796081842.87,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 02:36:19"
+      "updated_at_tr": "2026-12-01 02:37:21"
     },
     {
       "signal_id": "CB-775629394_35m",
@@ -81,42 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 02:36:19"
-    },
-    {
-      "signal_id": "CB-775623520_35m",
-      "game_id": "CB-775623520",
-      "raw_game_id": "775623520",
-      "game_name": "Los Angeles Lakers vs Oklahoma City Thunder",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Oklahoma City Thunder",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "93-119",
-      "score_gap": 26,
-      "fav1_barem": "211-220",
-      "fav1_odd": 0.0,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-12-01 02:36:19"
+      "updated_at_tr": "2026-12-01 02:37:21"
     }
   ],
   "recent_history": [
@@ -135,9 +100,9 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 221-230: 2.35)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "93-119",
+      "actual_range": "211-220",
+      "result": "PAS"
     },
     {
       "signal_id": "CB-775617396_35m",
