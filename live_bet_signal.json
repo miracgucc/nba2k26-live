@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 05:19:37",
-  "timestamp": 1796005177.79,
+  "updated_at_tr": "2026-11-30 05:20:02",
+  "timestamp": 1796005202.04,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,12 +21,12 @@
       "home_team": "Dallas Mavericks",
       "away_team": "Oklahoma City Thunder",
       "quarter": 4,
-      "elapsed_mins": 47.9,
+      "elapsed_mins": 48.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "105-103",
-      "score_gap": 2,
-      "fav1_barem": "201-210",
+      "current_score": "105-105",
+      "score_gap": 0,
+      "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:19:36"
+      "updated_at_tr": "2026-11-30 05:20:00"
     },
     {
       "signal_id": "CB-775403130_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:19:36"
+      "updated_at_tr": "2026-11-30 05:20:00"
     },
     {
       "signal_id": "CB-775397807_35m",
@@ -91,7 +91,7 @@
       "home_team": "Miami Heat",
       "away_team": "Indiana Pacers",
       "quarter": 3,
-      "elapsed_mins": 26.7,
+      "elapsed_mins": 26.8,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "37-52",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 05:19:36"
+      "updated_at_tr": "2026-11-30 05:20:00"
     }
   ],
   "recent_history": [
