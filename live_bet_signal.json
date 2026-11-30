@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 12:36:57",
-  "timestamp": 1796031417.08,
+  "updated_at_tr": "2026-11-30 12:37:36",
+  "timestamp": 1796031456.75,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -13,41 +13,6 @@
   "current_play_signal": null,
   "active_signals": [],
   "live_matches": [
-    {
-      "signal_id": "CB-775453183_35m",
-      "game_id": "CB-775453183",
-      "raw_game_id": "775453183",
-      "game_name": "Golden State Warriors vs New York Knicks",
-      "home_team": "Golden State Warriors",
-      "away_team": "New York Knicks",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "106-123",
-      "score_gap": 17,
-      "fav1_barem": "221-230",
-      "fav1_odd": 0.0,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-11-30 12:36:56"
-    },
     {
       "signal_id": "CB-775468470_35m",
       "game_id": "CB-775468470",
@@ -81,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 12:36:56"
+      "updated_at_tr": "2026-11-30 12:37:35"
     },
     {
       "signal_id": "CB-775460282_35m",
@@ -91,7 +56,7 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 2,
-      "elapsed_mins": 23.9,
+      "elapsed_mins": 24.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "55-41",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 12:36:56"
+      "updated_at_tr": "2026-11-30 12:37:35"
     }
   ],
   "recent_history": [
