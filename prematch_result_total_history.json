@@ -3738,5 +3738,35 @@
       "2_over_no@150.5": 1.104,
       "2_under_no@160.5": 2.336
     }
+  },
+  "775489912": {
+    "id": "775489912",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Dubai (cyber)",
+    "startTs": 1796038500,
+    "capturedAt": "2026-11-30 14:25:42",
+    "msOdds": {
+      "1": 3.69,
+      "2": 1.19
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 5.64,
+      "1_under_yes@150.5": 5.94,
+      "1_under_yes@160.5": 4.53,
+      "1_over_no@140.5": 1.07,
+      "1_under_no@150.5": 1.06,
+      "1_under_no@160.5": 1.125,
+      "2_under_yes@140.5": 2.82,
+      "2_over_yes@140.5": 2.165,
+      "2_under_yes@150.5": 1.81,
+      "2_over_yes@150.5": 3.89,
+      "2_under_yes@160.5": 1.42,
+      "2_under_no@140.5": 1.368,
+      "2_over_no@140.5": 1.63,
+      "2_under_no@150.5": 1.995,
+      "2_over_no@150.5": 1.17,
+      "2_under_no@160.5": 2.615
+    }
   }
 }
