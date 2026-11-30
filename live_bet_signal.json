@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-11-30 23:45:52",
-  "timestamp": 1796071552.94,
+  "updated_at_tr": "2026-11-30 23:46:47",
+  "timestamp": 1796071607.42,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Denver Nuggets",
       "away_team": "Los Angeles Lakers",
       "quarter": 4,
-      "elapsed_mins": 43.3,
+      "elapsed_mins": 43.7,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "115-106",
-      "score_gap": 9,
+      "current_score": "117-107",
+      "score_gap": 10,
       "fav1_barem": "231+",
       "fav1_odd": 1.01,
       "fav2_barem": "-",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 23:45:51"
+      "updated_at_tr": "2026-11-30 23:46:46"
     },
     {
       "signal_id": "CB-775602615_35m",
@@ -59,8 +59,8 @@
       "elapsed_mins": 18.9,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "43-32",
-      "score_gap": 11,
+      "current_score": "43-34",
+      "score_gap": 9,
       "fav1_barem": "211-220",
       "fav1_odd": 3.15,
       "fav2_barem": "201-210",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-11-30 23:45:51"
+      "updated_at_tr": "2026-11-30 23:46:46"
     }
   ],
   "recent_history": [
