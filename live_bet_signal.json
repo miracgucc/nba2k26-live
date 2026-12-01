@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 16:24:55",
-  "timestamp": 1796131495.44,
+  "updated_at_tr": "2026-12-01 16:25:36",
+  "timestamp": 1796131536.02,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Houston Rockets",
       "quarter": 2,
-      "elapsed_mins": 17.0,
+      "elapsed_mins": 17.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "38-36",
-      "score_gap": 2,
+      "current_score": "40-36",
+      "score_gap": 4,
       "fav1_barem": "231+",
       "fav1_odd": 1.78,
       "fav2_barem": "221-230",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 16:24:54"
+      "updated_at_tr": "2026-12-01 16:25:35"
     },
     {
       "signal_id": "CB-775763133_35m",
@@ -56,10 +56,10 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 4,
-      "elapsed_mins": 40.2,
+      "elapsed_mins": 42.1,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "85-86",
+      "current_score": "89-88",
       "score_gap": 1,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 16:24:54"
+      "updated_at_tr": "2026-12-01 16:25:35"
     }
   ],
   "recent_history": [
