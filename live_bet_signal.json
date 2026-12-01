@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 06:22:29",
-  "timestamp": 1796095349.36,
+  "updated_at_tr": "2026-12-01 06:23:11",
+  "timestamp": 1796095391.56,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Cleveland Cavaliers",
       "away_team": "Indiana Pacers",
       "quarter": 4,
-      "elapsed_mins": 40.3,
+      "elapsed_mins": 40.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "100-69",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 06:22:27"
+      "updated_at_tr": "2026-12-01 06:23:10"
     },
     {
       "signal_id": "CB-775662922_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 06:22:27"
+      "updated_at_tr": "2026-12-01 06:23:10"
     }
   ],
   "recent_history": [
