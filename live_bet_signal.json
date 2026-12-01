@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 20:53:21",
-  "timestamp": 1796147601.14,
+  "updated_at_tr": "2026-12-01 20:54:01",
+  "timestamp": 1796147641.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-01 20:53:19"
+    "updated_at_tr": "2026-12-01 20:54:00"
   },
   "active_signals": [
     {
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 20:53:19"
+      "updated_at_tr": "2026-12-01 20:54:00"
     }
   ],
   "live_matches": [
@@ -116,7 +116,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 20:53:19"
+      "updated_at_tr": "2026-12-01 20:54:00"
     },
     {
       "signal_id": "CB-775837257_35m",
@@ -126,15 +126,15 @@
       "home_team": "New York Knicks",
       "away_team": "Boston Celtics",
       "quarter": 1,
-      "elapsed_mins": 7.4,
+      "elapsed_mins": 8.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "12-18",
-      "score_gap": 6,
+      "current_score": "12-20",
+      "score_gap": 8,
       "fav1_barem": "201-210",
       "fav1_odd": 3.61,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.95,
+      "fav2_odd": 3.98,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -151,7 +151,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 20:53:19"
+      "updated_at_tr": "2026-12-01 20:54:00"
     }
   ],
   "recent_history": [
