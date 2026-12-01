@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 17:50:10",
-  "timestamp": 1796136610.27,
+  "updated_at_tr": "2026-12-01 17:50:41",
+  "timestamp": 1796136641.22,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 44.3,
+      "elapsed_mins": 44.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "78-112",
-      "score_gap": 34,
+      "current_score": "78-115",
+      "score_gap": 37,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -46,7 +46,42 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:50:05"
+      "updated_at_tr": "2026-12-01 17:50:39"
+    },
+    {
+      "signal_id": "CB-775798144_35m",
+      "game_id": "CB-775798144",
+      "raw_game_id": "775798144",
+      "game_name": "Golden State Warriors vs Minnesota Timberwolves",
+      "home_team": "Golden State Warriors",
+      "away_team": "Minnesota Timberwolves",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "stakes": {
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
+      },
+      "updated_at_tr": "2026-12-01 17:50:39"
     },
     {
       "signal_id": "CB-775789892_35m",
@@ -56,7 +91,7 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "New York Knicks",
       "quarter": 2,
-      "elapsed_mins": 21.0,
+      "elapsed_mins": 21.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "41-42",
@@ -81,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:50:05"
+      "updated_at_tr": "2026-12-01 17:50:39"
     }
   ],
   "recent_history": [
