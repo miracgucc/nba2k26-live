@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 00:52:12",
-  "timestamp": 1796161932.69,
+  "updated_at_tr": "2026-12-02 00:52:33",
+  "timestamp": 1796161953.64,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Denver Nuggets",
       "away_team": "Atlanta Hawks",
       "quarter": 3,
-      "elapsed_mins": 34.8,
+      "elapsed_mins": 34.9,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "77-81",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 00:52:11"
+      "updated_at_tr": "2026-12-02 00:52:32"
     },
     {
       "signal_id": "CB-775894409_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 00:52:11"
+      "updated_at_tr": "2026-12-02 00:52:32"
     }
   ],
   "recent_history": [
