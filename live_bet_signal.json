@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 18:01:29",
-  "timestamp": 1796137289.47,
+  "updated_at_tr": "2026-12-01 18:02:11",
+  "timestamp": 1796137331.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,32 +21,32 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 1,
-      "elapsed_mins": 0.9,
+      "elapsed_mins": 1.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "3-5",
-      "score_gap": 2,
+      "current_score": "3-8",
+      "score_gap": 5,
       "fav1_barem": "231+",
-      "fav1_odd": 1.96,
+      "fav1_odd": 1.92,
       "fav2_barem": "221-230",
-      "fav2_odd": 4.19,
+      "fav2_odd": 4.28,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "231+",
       "target_barem_tr": "231 veya daha fazla",
       "target_barem_en": "231 or more",
       "target_t_id": 1846,
-      "target_odd": 1.96,
-      "min_acceptable_odd": 1.81,
+      "target_odd": 1.92,
+      "min_acceptable_odd": 1.77,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 231+ (1.96)",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 231+ (1.92)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 18:01:28"
+      "updated_at_tr": "2026-12-01 18:02:10"
     },
     {
       "signal_id": "CB-775789892_35m",
@@ -56,7 +56,7 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "New York Knicks",
       "quarter": 3,
-      "elapsed_mins": 28.3,
+      "elapsed_mins": 28.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "60-50",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 18:01:28"
+      "updated_at_tr": "2026-12-01 18:02:10"
     }
   ],
   "recent_history": [
