@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 07:04:06",
-  "timestamp": 1796097846.7,
+  "updated_at_tr": "2026-12-01 07:04:47",
+  "timestamp": 1796097887.73,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "New York Knicks",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 41.2,
+      "elapsed_mins": 41.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "96-96",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 07:04:05"
+      "updated_at_tr": "2026-12-01 07:04:46"
     },
     {
       "signal_id": "CB-775667887_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 07:04:05"
+      "updated_at_tr": "2026-12-01 07:04:46"
     }
   ],
   "recent_history": [
