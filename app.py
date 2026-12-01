@@ -114,7 +114,7 @@ EXP_REM_DEC = float(LEAGUE_CFG["exp_rem_decision"])
 SCRAPE_LOCK = threading.Lock()
 
 
-ENGINE_VERSION = "v8.7-prematch-result-total-archive"
+ENGINE_VERSION = "v8.8-strict-dec-min-and-fast-poll"
 
 
 @st.cache_resource
@@ -2231,36 +2231,52 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
                 "ps": ps,
                 "ps2": ps2,
             }
-            dec, reason = _rule_nba_v81(rec) if lg == "nba" else _rule_euro_v81(rec)
+            if (gid not in locked_recs) and (int(last_r["_min"]) < dec_min):
+                dec = None
+                reason = f"Karar dakikası ({dec_min}. dk) yakalanamadı ({int(last_r['_min'])}. dk erken kayıt) — bahis alınmadı"
+                dna_dec = None
+                dna_reason = reason
+                close_dec = None
+                close_reason = ""
+            else:
+                dec, reason = _rule_nba_v81(rec) if lg == "nba" else _rule_euro_v81(rec)
+                dna_dec = dec
+                dna_reason = reason
+                if dec is not None and lg == "euro" and dec[0] == 1 and not rec["f2_is_upper"] and q4_over >= 3.2:
+                    dna_dec = None
+                    dna_reason = f"🧬 Takım Q4 Kalkanı: İki takım Q4 beklentisi ({exp_rem_team:.1f}) < İstenen ({req1_val:.1f}) ➔ Pas"
+                elif (
+                    dec is None
+                    and 10 <= gap <= 24
+                    and not rec["f2_is_upper"]
+                    and i1 < len(barem_names) - 1
+                    and q4_over >= 4.2
+                    and 1.85 <= o1 <= 2.35
+                    and o2 <= 3.15
+                ):
+                    dna_dec = (2, f2, o2)
+                    dna_reason = f"🧬 Yavaş Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f} vs İstenen:{req1_val:.1f}) ➔ Alt 2.Fav"
+                elif dec is None and lg == "nba" and 6 <= gap <= 18 and rec["f2_is_upper"] and q4_over <= -3.0 and 1.95 <= o1 <= 2.40 and o2 <= 3.10:
+                    dna_dec = (2, f2, o2)
+                    dna_reason = f"🧬 Hızlı Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f} vs İstenen:{req1_val:.1f}) ➔ Üst 2.Fav"
+                elif dec is None and lg == "euro" and 6 <= gap <= 15 and 1.85 <= o1 <= 2.15 and q4_over <= -0.8:
+                    dna_dec = (1, f1, o1)
+                    dna_reason = f"🧬 Hızlı Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f}, İstenen {req1_val:.1f} rahat çıkar) ➔ 1.Fav"
+
+                close_dec = None
+                close_reason = ""
+                if dec is None and gap < 6 and not rec["f2_is_upper"]:
+                    if lg == "nba" and 1.95 <= o1 <= 2.45:
+                        close_dec = (1, f1, o1)
+                        close_reason = f"⚖️ Başa Baş ({gap} fark) & 1.Fav Üst Baremde (2.Fav Altta) — Tempo düşmez 1.Fav"
+                    elif lg == "euro" and 1.85 <= o1 <= 2.35:
+                        close_dec = (1, f1, o1)
+                        close_reason = f"⚖️ Başa Baş ({gap} fark) & 1.Fav Üst Baremde (2.Fav Altta) — Tempo düşmez 1.Fav"
+
             rec["dec"] = dec
             rec["reason"] = reason
-
-            dna_dec = dec
-            dna_reason = reason
-            if dec is not None and lg == "euro" and dec[0] == 1 and not rec["f2_is_upper"] and q4_over >= 3.2:
-                dna_dec = None
-                dna_reason = f"🧬 Takım Q4 Kalkanı: İki takım Q4 beklentisi ({exp_rem_team:.1f}) < İstenen ({req1_val:.1f}) ➔ Pas"
-            elif dec is None and 6 <= gap <= 24 and not rec["f2_is_upper"] and q4_over >= 4.2 and 1.85 <= o1 <= 2.35 and o2 <= 3.15:
-                dna_dec = (2, f2, o2)
-                dna_reason = f"🧬 Yavaş Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f} vs İstenen:{req1_val:.1f}) ➔ Alt 2.Fav"
-            elif dec is None and lg == "nba" and 6 <= gap <= 18 and rec["f2_is_upper"] and q4_over <= -3.0 and 1.95 <= o1 <= 2.40 and o2 <= 3.10:
-                dna_dec = (2, f2, o2)
-                dna_reason = f"🧬 Hızlı Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f} vs İstenen:{req1_val:.1f}) ➔ Üst 2.Fav"
-            elif dec is None and lg == "euro" and 6 <= gap <= 15 and 1.85 <= o1 <= 2.15 and q4_over <= -0.8:
-                dna_dec = (1, f1, o1)
-                dna_reason = f"🧬 Hızlı Takım Q4 DNA (Q4 Ort:{team_q4_raw:.1f}, İstenen {req1_val:.1f} rahat çıkar) ➔ 1.Fav"
             rec["dna_dec"] = dna_dec
             rec["dna_reason"] = dna_reason
-
-            close_dec = None
-            close_reason = ""
-            if dec is None and gap < 6 and not rec["f2_is_upper"]:
-                if lg == "nba" and 1.95 <= o1 <= 2.45:
-                    close_dec = (1, f1, o1)
-                    close_reason = f"⚖️ Başa Baş ({gap} fark) & 1.Fav Üst Baremde (2.Fav Altta) — Tempo düşmez 1.Fav"
-                elif lg == "euro" and 1.85 <= o1 <= 2.35:
-                    close_dec = (1, f1, o1)
-                    close_reason = f"⚖️ Başa Baş ({gap} fark) & 1.Fav Üst Baremde (2.Fav Altta) — Tempo düşmez 1.Fav"
             rec["close_dec"] = close_dec
             rec["close_reason"] = close_reason
 
@@ -2366,10 +2382,10 @@ def render_v81_live_trial_bankroll():
     with c_p3:
         sort_newest = st.toggle("🔽 En Yeni Maç Üstte", value=True, key="v81_trial_sort_newest_def")
         include_q4_dna = st.toggle(
-            "🧬 İki Takım Gerçek Q4 Ortalaması (DNA) Aktif",
-            value=True,
-            help="20.150+ arşiv maçından sahadaki iki takımın gerçek 4. çeyrek sayı ortalamasını hesaplar; yavaş takımlarda üst barem tuzaklarını eler ve takım Q4 temposuna uyan fırsatları (+1.109 TL ekstra kâr) yakalar.",
-            key="v81_trial_inc_q4_dna",
+            "🧬 İki Takım Gerçek Q4 Ortalaması (DNA) Ekstra Maçlar",
+            value=False,
+            help="Varsayılan olarak kapalıdır (Saf v8.1 Çekirdek = En yüksek tutma yüzdesi). Açtığınızda normalde pas geçilen maçlardan iki takımın 4. çeyrek ortalamasına göre ekstra bahisler ekler.",
+            key="v81_trial_inc_q4_dna_v88",
         )
         include_close_upper = st.toggle(
             "⚖️ Başa Baş (0-5 Fark & 1.Fav Üstte) Dahil Et",

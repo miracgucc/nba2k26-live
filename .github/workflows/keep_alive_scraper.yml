@@ -12,6 +12,7 @@ on:
       - 'cloud_euro_matches_backup.csv'
       - 'cloud_status.json'
       - 'live_bet_signal.json'
+      - 'prematch_result_total_history.json'
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
@@ -47,59 +48,69 @@ jobs:
           python -c "
           import shutil, os, json, time, subprocess, importlib, period_predictor, run_live_auto_scraper
           start_loop = time.time()
+          last_git_pull_ts = 0.0
+          last_git_push_ts = 0.0
           cycle = 0
+          for src_f, dst_f in [
+              ('cloud_symmetry_backup.csv', 'symmetry_analysis_log.csv'),
+              ('cloud_matches_backup.csv', 'matches_data.csv'),
+              ('cloud_nba2k27_symmetry_backup.csv', 'nba2k27_symmetry_log.csv'),
+              ('cloud_nba2k27_matches_backup.csv', 'nba2k27_matches_data.csv'),
+              ('cloud_euro_symmetry_backup.csv', 'euro_symmetry_log.csv'),
+              ('cloud_euro_matches_backup.csv', 'euro_matches_data.csv'),
+          ]:
+              if os.path.exists(src_f):
+                  shutil.copyfile(src_f, dst_f)
           while time.time() - start_loop < 560:
               cycle += 1
-              try:
-                  subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
-                  importlib.reload(period_predictor)
-                  importlib.reload(run_live_auto_scraper)
-              except Exception:
-                  pass
-              if os.path.exists('cloud_symmetry_backup.csv'):
-                  shutil.copyfile('cloud_symmetry_backup.csv', 'symmetry_analysis_log.csv')
-              if os.path.exists('cloud_matches_backup.csv'):
-                  shutil.copyfile('cloud_matches_backup.csv', 'matches_data.csv')
-              if os.path.exists('cloud_nba2k27_symmetry_backup.csv'):
-                  shutil.copyfile('cloud_nba2k27_symmetry_backup.csv', 'nba2k27_symmetry_log.csv')
-              if os.path.exists('cloud_nba2k27_matches_backup.csv'):
-                  shutil.copyfile('cloud_nba2k27_matches_backup.csv', 'nba2k27_matches_data.csv')
-              if os.path.exists('cloud_euro_symmetry_backup.csv'):
-                  shutil.copyfile('cloud_euro_symmetry_backup.csv', 'euro_symmetry_log.csv')
-              if os.path.exists('cloud_euro_matches_backup.csv'):
-                  shutil.copyfile('cloud_euro_matches_backup.csv', 'euro_matches_data.csv')
+              now_t = time.time()
+              if now_t - last_git_pull_ts >= 90.0:
+                  last_git_pull_ts = now_t
+                  try:
+                      h_before = subprocess.check_output(['git', 'rev-parse', 'HEAD'], timeout=5).decode().strip()
+                      subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
+                      h_after = subprocess.check_output(['git', 'rev-parse', 'HEAD'], timeout=5).decode().strip()
+                      if h_after != h_before:
+                          saved_settle = dict(getattr(run_live_auto_scraper, '_LAST_SETTLE_TS', {}))
+                          importlib.reload(period_predictor)
+                          importlib.reload(run_live_auto_scraper)
+                          run_live_auto_scraper._LAST_SETTLE_TS.update(saved_settle)
+                  except Exception:
+                      pass
               try:
                   poll_sec = run_live_auto_scraper.run_single_cycle()
               except Exception as e:
                   print('Cycle error:', e)
-                  poll_sec = 20
-              if os.path.exists('symmetry_analysis_log.csv'):
-                  shutil.copyfile('symmetry_analysis_log.csv', 'cloud_symmetry_backup.csv')
-              if os.path.exists('matches_data.csv'):
-                  shutil.copyfile('matches_data.csv', 'cloud_matches_backup.csv')
-              if os.path.exists('nba2k27_symmetry_log.csv'):
-                  shutil.copyfile('nba2k27_symmetry_log.csv', 'cloud_nba2k27_symmetry_backup.csv')
-              if os.path.exists('nba2k27_matches_data.csv'):
-                  shutil.copyfile('nba2k27_matches_data.csv', 'cloud_nba2k27_matches_backup.csv')
-              if os.path.exists('euro_symmetry_log.csv'):
-                  shutil.copyfile('euro_symmetry_log.csv', 'cloud_euro_symmetry_backup.csv')
-              if os.path.exists('euro_matches_data.csv'):
-                  shutil.copyfile('euro_matches_data.csv', 'cloud_euro_matches_backup.csv')
-              try:
-                  add_files = ['cloud_symmetry_backup.csv', 'cloud_matches_backup.csv', 'cloud_nba2k27_symmetry_backup.csv', 'cloud_nba2k27_matches_backup.csv', 'cloud_euro_symmetry_backup.csv', 'cloud_euro_matches_backup.csv', 'live_bet_signal.json']
-                  if os.path.exists('prematch_result_total_history.json'):
-                      add_files.append('prematch_result_total_history.json')
-                  subprocess.run(['git', 'add', '-f'] + add_files, timeout=10)
-                  subprocess.run(['git', 'checkout', '--', '.'], timeout=10)
-                  diff_res = subprocess.run(['git', 'diff', '--staged', '--quiet'])
-                  if diff_res.returncode != 0:
-                      subprocess.run(['git', 'commit', '-m', 'Cloud 24/7 live odds sync'], timeout=10)
-                      subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
-                      subprocess.run(['git', 'push', 'origin', 'main'], timeout=15)
-                      print(f'[Cycle {cycle}] Pushed updated CSVs to GitHub!')
-              except Exception as e:
-                  print('Git sync warning:', e)
-              wait_s = min(20, max(6, int(poll_sec or 20)))
+                  poll_sec = 15
+              for src_f, dst_f in [
+                  ('symmetry_analysis_log.csv', 'cloud_symmetry_backup.csv'),
+                  ('matches_data.csv', 'cloud_matches_backup.csv'),
+                  ('nba2k27_symmetry_log.csv', 'cloud_nba2k27_symmetry_backup.csv'),
+                  ('nba2k27_matches_data.csv', 'cloud_nba2k27_matches_backup.csv'),
+                  ('euro_symmetry_log.csv', 'cloud_euro_symmetry_backup.csv'),
+                  ('euro_matches_data.csv', 'cloud_euro_matches_backup.csv'),
+              ]:
+                  if os.path.exists(src_f):
+                      shutil.copyfile(src_f, dst_f)
+              is_urgent_close = int(poll_sec or 15) <= 5
+              if (not is_urgent_close) or (time.time() - last_git_push_ts >= 14.0):
+                  try:
+                      add_files = ['cloud_symmetry_backup.csv', 'cloud_matches_backup.csv', 'cloud_nba2k27_symmetry_backup.csv', 'cloud_nba2k27_matches_backup.csv', 'cloud_euro_symmetry_backup.csv', 'cloud_euro_matches_backup.csv', 'live_bet_signal.json']
+                      if os.path.exists('prematch_result_total_history.json'):
+                          add_files.append('prematch_result_total_history.json')
+                      subprocess.run(['git', 'add', '-f'] + add_files, timeout=10)
+                      subprocess.run(['git', 'checkout', '--', '.'], timeout=10)
+                      diff_res = subprocess.run(['git', 'diff', '--staged', '--quiet'])
+                      if diff_res.returncode != 0:
+                          subprocess.run(['git', 'commit', '-m', 'Cloud 24/7 live odds sync'], timeout=10)
+                          subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
+                          subprocess.run(['git', 'push', 'origin', 'main'], timeout=15)
+                          last_git_push_ts = time.time()
+                          last_git_pull_ts = last_git_push_ts
+                          print(f'[Cycle {cycle}] Pushed updated CSVs to GitHub!')
+                  except Exception as e:
+                      print('Git sync warning:', e)
+              wait_s = min(15, max(4, int(poll_sec or 15)))
               if time.time() - start_loop + wait_s >= 560:
                   break
               time.sleep(wait_s)

@@ -12,7 +12,8 @@ import threading
 from datetime import datetime, timedelta, timezone
 
 _FILE_LOCK = threading.RLock()
-_LAST_SETTLE_TS = {}
+if "_LAST_SETTLE_TS" not in globals():
+    _LAST_SETTLE_TS = {}
 
 TR_TZ = timezone(timedelta(hours=3))
 
@@ -798,9 +799,9 @@ def get_required_interval(elapsed_mins: float, close_min: float = 36.0) -> int:
     if elapsed_mins >= close_min:
         return 60
     elif elapsed_mins >= close_min - 1.5:
-        return 6
-    elif elapsed_mins >= close_min - 2.0:
-        return 15
+        return 4
+    elif elapsed_mins >= close_min - 2.2:
+        return 10
     elif elapsed_mins >= close_min - 4.0:
         return 60
     elif elapsed_mins >= close_min - 6.0:
@@ -1021,10 +1022,10 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
         remaining_mins = max(0.0, min(q_len, q_len - quarter_elapsed))
         dec_min_int = int(cfg["decision_min"])
         eff_min_int = int(total_match_elapsed)
-        # Wait until the final ~25 seconds of Q3 (>= 35.55m NBA / >= 29.55m Euro, i.e., 35:33+ / 29:33+)
+        # Wait until the final ~35 seconds of Q3 (>= 35.42m NBA / >= 29.42m Euro, i.e., 35:25+ / 29:25+)
         # before stamping and locking the closing decision minute (Minute 35 / Minute 29),
-        # so we never lock 55 seconds too early at 35:01 / 29:01 while 6-10 more Q3 points are scored!
-        if eff_min_int == dec_min_int and total_match_elapsed < (close_min - 0.45):
+        # so we never lock too early at 35:01 / 29:01 AND never miss the closing window before Q4!
+        if eff_min_int == dec_min_int and total_match_elapsed < (close_min - 0.58):
             eff_min_int = dec_min_int - 1
         check_time = f"Q{current_quarter} - Minute {eff_min_int}"
 

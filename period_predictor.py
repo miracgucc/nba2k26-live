@@ -2995,8 +2995,11 @@ def simulate_35m_strategies(df_log: pd.DataFrame, league: str = "nba") -> dict:
             proj_tot=proj_35,
         )
 
-        # 1) v6.1 1. Tercih (Ana Öneri — Seçici OYNA)
-        is_v6_pass = str(sm_sim.get("zone_type", "")).startswith("PASS_")
+        # 1) v6.1 1. Tercih (Ana Öneri — Seçici OYNA: Sadece Karar Dakikası [35m NBA / 29m Euro] Yakalanmışsa!)
+        is_v6_pass = str(sm_sim.get("zone_type", "")).startswith("PASS_") or (min_val < dec_min)
+        if min_val < dec_min:
+            sm_sim["zone_badge"] = f"⛔ Karar Dakikası ({dec_min}. Dk) Yakalanamadı ({min_val}. Dk Erken Kayıt)"
+            sm_sim["primary_pick"] = f"⛔ Bahis Alma ({min_val}. Dk Erken Kayıt)"
         p_bs = sm_sim.get("primary_barems") or [fav_b]
         p_ws = sm_sim.get("primary_weights") or [1.0]
         pri_ret_1000 = 0.0
