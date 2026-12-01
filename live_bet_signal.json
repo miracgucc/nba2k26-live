@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 08:08:53",
-  "timestamp": 1796101733.66,
+  "updated_at_tr": "2026-12-01 08:09:38",
+  "timestamp": 1796101778.92,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
       "quarter": 3,
-      "elapsed_mins": 30.2,
+      "elapsed_mins": 30.9,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "51-78",
       "score_gap": 27,
       "fav1_barem": "191-200",
-      "fav1_odd": 2.75,
+      "fav1_odd": 2.69,
       "fav2_barem": "181-190",
-      "fav2_odd": 3.21,
+      "fav2_odd": 3.04,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 2.75)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 2.69)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 08:08:52"
+      "updated_at_tr": "2026-12-01 08:09:37"
     },
     {
       "signal_id": "CB-775678678_35m",
@@ -56,15 +56,15 @@
       "home_team": "Miami Heat",
       "away_team": "Los Angeles Clippers",
       "quarter": 1,
-      "elapsed_mins": 4.9,
+      "elapsed_mins": 5.5,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "17-7",
-      "score_gap": 10,
+      "current_score": "19-7",
+      "score_gap": 12,
       "fav1_barem": "211-220",
-      "fav1_odd": 3.49,
+      "fav1_odd": 3.48,
       "fav2_barem": "201-210",
-      "fav2_odd": 3.56,
+      "fav2_odd": 3.52,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.49)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.48)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 08:08:52"
+      "updated_at_tr": "2026-12-01 08:09:37"
     }
   ],
   "recent_history": [
