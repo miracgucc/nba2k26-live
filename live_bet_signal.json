@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 13:25:14",
-  "timestamp": 1796120714.97,
+  "updated_at_tr": "2026-12-01 13:26:13",
+  "timestamp": 1796120773.92,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -27,8 +27,8 @@
       "current_score": "2-13",
       "score_gap": 11,
       "fav1_barem": "231+",
-      "fav1_odd": 3.17,
-      "fav2_barem": "211-220",
+      "fav1_odd": 2.9,
+      "fav2_barem": "221-230",
       "fav2_odd": 3.75,
       "decision": "PAS",
       "pick_type": "PAS",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 3.17)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 2.90)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:25:13"
+      "updated_at_tr": "2026-12-01 13:26:12"
     },
     {
       "signal_id": "CB-775728228_35m",
@@ -56,15 +56,15 @@
       "home_team": "New York Knicks",
       "away_team": "Boston Celtics",
       "quarter": 3,
-      "elapsed_mins": 31.9,
+      "elapsed_mins": 32.5,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "77-63",
-      "score_gap": 14,
+      "current_score": "77-65",
+      "score_gap": 12,
       "fav1_barem": "211-220",
-      "fav1_odd": 2.62,
+      "fav1_odd": 2.57,
       "fav2_barem": "201-210",
-      "fav2_odd": 2.65,
+      "fav2_odd": 2.66,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,17 +74,36 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.62)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.57)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:25:13"
+      "updated_at_tr": "2026-12-01 13:26:12"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-775728228_35m",
+      "game_id": "CB-775728228",
+      "raw_game_id": "775728228",
+      "date": "2026-12-01",
+      "game_name": "New York Knicks vs Boston Celtics",
+      "current_score": "77-65",
+      "score_gap": 12,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.57)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-775719335_35m",
       "game_id": "CB-775719335",
@@ -405,25 +424,6 @@
       "target_odd": 0.0,
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 221-230: 2.35)",
       "actual_score": "93-119",
-      "actual_range": "211-220",
-      "result": "PAS"
-    },
-    {
-      "signal_id": "CB-775617396_35m",
-      "game_id": "CB-775617396",
-      "raw_game_id": "775617396",
-      "date": "2026-12-01",
-      "game_name": "Denver Nuggets vs Cleveland Cavaliers",
-      "current_score": "82-82",
-      "score_gap": 0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
-      "actual_score": "113-107",
       "actual_range": "211-220",
       "result": "PAS"
     }
