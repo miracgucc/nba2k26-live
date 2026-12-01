@@ -5982,5 +5982,43 @@
       "2_under_no@160.5": 1.57,
       "2_over_no@160.5": 1.04
     }
+  },
+  "775678678": {
+    "id": "775678678",
+    "league": "nba",
+    "team1": "Miami Heat (cyber)",
+    "team2": "Los Angeles Clippers (cyber)",
+    "startTs": 1796101200,
+    "capturedAt": "2026-12-01 07:50:41",
+    "msOdds": {
+      "1": 2.512,
+      "2": 1.45
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.62,
+      "1_over_yes@190.5": 2.83,
+      "1_over_yes@200.5": 3.51,
+      "1_under_yes@210.5": 4.77,
+      "1_over_yes@210.5": 5.07,
+      "1_over_no@180.5": 1.42,
+      "1_over_no@190.5": 1.365,
+      "1_over_no@200.5": 1.248,
+      "1_under_no@210.5": 1.11,
+      "1_over_no@210.5": 1.096,
+      "2_over_yes@180.5": 1.635,
+      "2_under_yes@190.5": 6.3,
+      "2_over_yes@190.5": 1.936,
+      "2_under_yes@200.5": 3.42,
+      "2_over_yes@200.5": 2.52,
+      "2_under_yes@210.5": 2.232,
+      "2_over_yes@210.5": 4.13,
+      "2_over_no@180.5": 2.152,
+      "2_under_no@190.5": 1.05,
+      "2_over_no@190.5": 1.865,
+      "2_under_no@200.5": 1.26,
+      "2_over_no@200.5": 1.45,
+      "2_under_no@210.5": 1.592,
+      "2_over_no@210.5": 1.15
+    }
   }
 }
