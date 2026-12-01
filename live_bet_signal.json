@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 20:16:54",
-  "timestamp": 1796145414.15,
+  "updated_at_tr": "2026-12-01 20:17:16",
+  "timestamp": 1796145436.08,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -18,15 +18,15 @@
     "home_team": "Los Angeles Clippers",
     "away_team": "Denver Nuggets",
     "quarter": 3,
-    "elapsed_mins": 35.5,
+    "elapsed_mins": 35.9,
     "in_decision_window_35m": true,
     "is_barem_open": true,
-    "current_score": "91-71",
+    "current_score": "93-73",
     "score_gap": 20,
     "fav1_barem": "211-220",
     "fav1_odd": 1.9,
     "fav2_barem": "221-230",
-    "fav2_odd": 2.99,
+    "fav2_odd": 3.14,
     "decision": "OYNA",
     "pick_type": "1. Favori",
     "target_barem": "211-220",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-01 20:16:52"
+    "updated_at_tr": "2026-12-01 20:17:14"
   },
   "active_signals": [
     {
@@ -54,15 +54,15 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Denver Nuggets",
       "quarter": 3,
-      "elapsed_mins": 35.5,
+      "elapsed_mins": 35.9,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "91-71",
+      "current_score": "93-73",
       "score_gap": 20,
       "fav1_barem": "211-220",
       "fav1_odd": 1.9,
       "fav2_barem": "221-230",
-      "fav2_odd": 2.99,
+      "fav2_odd": 3.14,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "211-220",
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 20:16:52"
+      "updated_at_tr": "2026-12-01 20:17:14"
     }
   ],
   "live_matches": [
@@ -91,15 +91,15 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Denver Nuggets",
       "quarter": 3,
-      "elapsed_mins": 35.5,
+      "elapsed_mins": 35.9,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "91-71",
+      "current_score": "93-73",
       "score_gap": 20,
       "fav1_barem": "211-220",
       "fav1_odd": 1.9,
       "fav2_barem": "221-230",
-      "fav2_odd": 2.99,
+      "fav2_odd": 3.14,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "211-220",
@@ -116,7 +116,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 20:16:52"
+      "updated_at_tr": "2026-12-01 20:17:14"
     },
     {
       "signal_id": "CB-775826615_35m",
@@ -151,7 +151,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 20:16:52"
+      "updated_at_tr": "2026-12-01 20:17:14"
     }
   ],
   "recent_history": [
