@@ -7108,5 +7108,35 @@
       "2_under_no@210.5": 1.14,
       "2_over_no@210.5": 1.175
     }
+  },
+  "775786126": {
+    "id": "775786126",
+    "league": "euro",
+    "team1": "Olimpia Milano (cyber)",
+    "team2": "Bayern Munich (cyber)",
+    "startTs": 1796133900,
+    "capturedAt": "2026-12-01 16:55:30",
+    "msOdds": {
+      "1": 1.165,
+      "2": 3.96
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 2.21,
+      "1_over_yes@140.5": 2.616,
+      "1_under_yes@150.5": 1.496,
+      "1_over_yes@150.5": 5.74,
+      "1_under_yes@160.5": 1.275,
+      "1_under_no@140.5": 1.608,
+      "1_over_no@140.5": 1.42,
+      "1_under_no@150.5": 2.395,
+      "1_over_no@150.5": 1.065,
+      "1_under_no@160.5": 3.315,
+      "2_under_yes@140.5": 7.27,
+      "2_under_yes@150.5": 5.0,
+      "2_under_yes@160.5": 4.25,
+      "2_under_no@140.5": 1.025,
+      "2_under_no@150.5": 1.1,
+      "2_under_no@160.5": 1.14
+    }
   }
 }
