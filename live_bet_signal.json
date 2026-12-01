@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 01:20:27",
-  "timestamp": 1796163627.68,
+  "updated_at_tr": "2026-12-02 01:20:59",
+  "timestamp": 1796163659.9,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Golden State Warriors",
       "away_team": "New York Knicks",
       "quarter": 3,
-      "elapsed_mins": 25.9,
+      "elapsed_mins": 26.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "58-55",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 01:20:26"
+      "updated_at_tr": "2026-12-02 01:20:58"
     },
     {
       "signal_id": "CB-775901317_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 01:20:26"
+      "updated_at_tr": "2026-12-02 01:20:58"
     }
   ],
   "recent_history": [
