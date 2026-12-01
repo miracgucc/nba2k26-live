@@ -7560,5 +7560,33 @@
       "2_under_no@150.5": 1.235,
       "2_under_no@160.5": 1.305
     }
+  },
+  "775836090": {
+    "id": "775836090",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Bayern Munich (cyber)",
+    "startTs": 1796146500,
+    "capturedAt": "2026-12-01 20:25:43",
+    "msOdds": {
+      "1": 1.136,
+      "2": 4.36
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 2.235,
+      "1_over_yes@140.5": 2.435,
+      "1_under_yes@150.5": 1.456,
+      "1_over_yes@150.5": 5.56,
+      "1_under_yes@160.5": 1.24,
+      "1_under_no@140.5": 1.59,
+      "1_over_no@140.5": 1.48,
+      "1_under_no@150.5": 2.496,
+      "1_over_no@150.5": 1.075,
+      "1_under_no@160.5": 3.58,
+      "2_under_yes@150.5": 5.57,
+      "2_under_yes@160.5": 4.74,
+      "2_under_no@150.5": 1.075,
+      "2_under_no@160.5": 1.11
+    }
   }
 }
