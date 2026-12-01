@@ -2063,7 +2063,7 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
         close_start = int(cfg["closing_start_min"])
         df_s = df_s[
             (df_s["_gid_num"] >= int(cfg["min_clean_gid"]))
-            & (df_s["_min"] >= close_start)
+            & (df_s["_min"] >= 0)
             & (df_s["_min"] <= dec_min)
         ].sort_values(["_gid_num", "_min"]).reset_index(drop=True)
 
@@ -2119,7 +2119,8 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
         ps = 0
         ps2 = 0
         for gid, grp in df_s.groupby("game_id", sort=False):
-            cands = grp
+            first_r = grp.iloc[0]
+            cands = grp[grp["_min"] >= close_start]
             if cands.empty:
                 continue
             last_r = None
@@ -2176,9 +2177,10 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
                 continue
             cur_tot = s1 + s2
             gap = abs(s1 - s2)
-            full_dt = m_map.get(gid, (0, "", "", str(last_r.get("date", "")).strip()))[3]
+            _f_dt_fallback = str(first_r.get("date", "")).strip() or str(last_r.get("date", "")).strip()
+            full_dt = m_map.get(gid, (0, "", "", _f_dt_fallback))[3]
             if len(full_dt) < 10:
-                full_dt = str(last_r.get("date", "")).strip()
+                full_dt = _f_dt_fallback
 
             teams_clean = str(last_r.get("game_name", "")).replace(" (cyber)", "")
             if " vs " in teams_clean:
@@ -2350,23 +2352,23 @@ def render_v81_live_trial_bankroll():
     c_p1, c_p2, c_p3 = st.columns([2.2, 1.7, 1.3])
     with c_p1:
         start_bankroll_in = st.number_input(
-            "💰 Başlangıç Kasası Girin (TL — Tüm Bahis & Kademeler Otomatik Ölçeklenir):",
+            "💰 v8.1 Başlangıç Kasası Girin (TL — Tüm Bahis & Kademeler Otomatik Ölçeklenir):",
             min_value=100,
             max_value=10000000,
-            value=3000,
+            value=5000,
             step=500,
-            key="v81_custom_start_bankroll_val",
-            help="İstediğiniz başlangıç kasasını girin: Sistem otomatik olarak 1. Favoriye kasanın %5'i, 2. Favoriye %4'ü, Sigortalı İkili yan baremine +%2'si ve Kademe 1–7 bileşik artış basamaklarını girdiğiniz kasaya göre hesaplar.",
+            key="v81_custom_start_bankroll_5000",
+            help="Varsayılan 5.000 TL kasa: 1. Favoriye kasanın %5'i (250 TL), 2. Favoriye %4'ü (200 TL), Sigortalı İkili yan baremine +%2'si (+100 TL) ve Kademe 1–7 basamakları otomatik ölçeklenir.",
         )
         period_mode = st.radio(
-            "📅 Takip Başlangıç Noktası:",
+            "📅 v8.1 Takip Başlangıç Noktası:",
             [
-                "🚀 27 Kasım 00:00'dan İtibaren Canlı Kasa (27 Kasım – Bugün)",
-                "🏆 Tüm Canlı Veri (12 Kasım – Bugün)",
+                "🚀 02.12.2026 Saat 00:00'dan İtibaren Sıfırdan Canlı Kasa (2 Aralık – Bugün)",
+                "🏆 Tüm Geçmiş Canlı Veri Arşivi (12 Kasım – Bugün)",
             ],
             index=0,
             horizontal=False,
-            key="v81_trial_period_mode_nov27",
+            key="v81_trial_period_mode_dec02",
         )
     with c_p2:
         filter_mode = st.radio(
@@ -2395,8 +2397,8 @@ def render_v81_live_trial_bankroll():
             key="v81_trial_inc_close_upper",
         )
 
-    if "27 Kasım" in period_mode:
-        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-11-27"]
+    if "02.12.2026" in period_mode:
+        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-12-02"]
     else:
         sub_eval = [m.copy() for m in all_eval]
 
@@ -2411,7 +2413,10 @@ def render_v81_live_trial_bankroll():
         else:
             m["is_close_extra"] = False
 
-    live_decided_view = [lm.copy() for lm in live_decided]
+    if "02.12.2026" in period_mode:
+        live_decided_view = [lm.copy() for lm in live_decided if lm["day"] >= "2026-12-02"]
+    else:
+        live_decided_view = [lm.copy() for lm in live_decided]
     for lm in live_decided_view:
         if include_q4_dna:
             lm["dec"] = lm.get("dna_dec")
@@ -2420,32 +2425,35 @@ def render_v81_live_trial_bankroll():
             lm["dec"] = lm["close_dec"]
             lm["reason"] = lm["close_reason"]
 
-    start_k = float(start_bankroll_in or 3000.0)
+    start_k = float(start_bankroll_in or 5000.0)
     scale_k = start_k / 3000.0
-    base_s1 = max(1.0, round(150.0 * scale_k, 1))
-    base_s2 = max(1.0, round(120.0 * scale_k, 1))
-    base_ins = max(1.0, round(60.0 * scale_k, 1))
+    base_s1 = max(1.0, round(150.0 * scale_k) if start_k >= 1000 else round(150.0 * scale_k, 1))
+    base_s2 = max(1.0, round(120.0 * scale_k) if start_k >= 1000 else round(120.0 * scale_k, 1))
+    base_ins = max(1.0, round(60.0 * scale_k) if start_k >= 1000 else round(60.0 * scale_k, 1))
 
     st.markdown(
         f'<div class="section-hdr">💰 v8.1 Canlı Deneme & Kasa Simülasyonu — {start_k:,.0f} TL Başlangıç '
-        f'(1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
+        f'(02.12.2026 Sıfır Başlangıç | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
         unsafe_allow_html=True,
     )
 
+    def _r_st(v_raw: float) -> float:
+        return max(1.0, float(round(v_raw)) if start_k >= 1000 else round(v_raw, 1))
+
     def _get_tier_scaled(b_val: float):
         if b_val < 4200.0 * scale_k:
-            return (1, max(1.0, round(150.0 * scale_k, 1)), max(1.0, round(120.0 * scale_k, 1)))
+            return (1, _r_st(150.0 * scale_k), _r_st(120.0 * scale_k))
         if b_val < 5700.0 * scale_k:
-            return (2, max(1.0, round(210.0 * scale_k, 1)), max(1.0, round(170.0 * scale_k, 1)))
+            return (2, _r_st(210.0 * scale_k), _r_st(170.0 * scale_k))
         if b_val < 7600.0 * scale_k:
-            return (3, max(1.0, round(280.0 * scale_k, 1)), max(1.0, round(220.0 * scale_k, 1)))
+            return (3, _r_st(280.0 * scale_k), _r_st(220.0 * scale_k))
         if b_val < 10400.0 * scale_k:
-            return (4, max(1.0, round(380.0 * scale_k, 1)), max(1.0, round(300.0 * scale_k, 1)))
+            return (4, _r_st(380.0 * scale_k), _r_st(300.0 * scale_k))
         if b_val < 14200.0 * scale_k:
-            return (5, max(1.0, round(520.0 * scale_k, 1)), max(1.0, round(420.0 * scale_k, 1)))
+            return (5, _r_st(520.0 * scale_k), _r_st(420.0 * scale_k))
         if b_val < 19400.0 * scale_k:
-            return (6, max(1.0, round(710.0 * scale_k, 1)), max(1.0, round(570.0 * scale_k, 1)))
-        return (7, max(1.0, round(850.0 * scale_k, 1)), max(1.0, round(680.0 * scale_k, 1)))
+            return (6, _r_st(710.0 * scale_k), _r_st(570.0 * scale_k))
+        return (7, _r_st(850.0 * scale_k), _r_st(680.0 * scale_k))
 
     k_flat = start_k
     k_tier = start_k
@@ -2669,37 +2677,46 @@ def render_v81_live_trial_bankroll():
     if sort_newest:
         view_list = list(reversed(view_list))
 
-    st.markdown(f"##### 🏀🇪🇺 Maç Maç Canlı Takip Tablosu (`{len(view_list)}` Maç Gösteriliyor)")
-    table_rows = []
-    for m in view_list:
-        table_rows.append(
-            {
-                "Sıra": m["seq_i"],
-                "Kupon / Durum": m["kupon_lbl"],
-                "Başlangıç Saati": m["full_dt"],
-                "Lig": "🏀 NBA" if m["lg"] == "NBA" else "🇪🇺 EURO",
-                "Maç": m["teams"],
-                "Karar Skoru (Fark)": f"{m['cur_sc']} ({m['gap']} Fark)",
-                "1. Favori (İstenen Sayı)": f"{m['f1']} @{m['o1']:.2f} ({m['req1']:.1f} sayı)",
-                "🧬 İki Takım Q4 Ort (Kalan Beklenti)": m.get("team_q4_lbl", "-"),
-                "2. Favori": f"{m['f2']} @{m['o2']:.2f}",
-                "Sistem Kararı & Kural Gerekçesi": m["pick_lbl"],
-                "Bahis Tutarı": m["stake_lbl"],
-                "Maç Sonu (Toplam ➔ Barem)": f"{m['fin_sc']} ({m['fin_tot']} ➔ {m['act_b']})",
-                "Tekli Sonuç": m["res_lbl"],
-                "Tekli Net": f"{m['net_f']:+,.1f} TL" if m["dec"] is not None else "0,0 TL",
-                f"💰 {start_k:,.0f} TL Tekli Kasa": f"{m['k_flat']:,.1f} TL",
-                "🚀 Kademeli (Tutar ➔ Kasa)": m["tier_lbl"],
-                "🛡️ Sigortalı İkili Sonuç & Net": m["ins_res_lbl"],
-                "🛡️ Sigortalı İkili Kasa (1.Fav+2.Fav)": f"{m['k_ins']:,.1f} TL",
-            }
+    if not sub_eval:
+        st.info(
+            f"🚀 **02.12.2026 Saat 00:00 İtibarıyla `{start_k:,.0f} TL` Sıfır Kasa Başlangıcı Hazır!** "
+            f"(1. Favori: `{base_s1:g} TL` | 2. Favori: `{base_s2:g} TL` | 🛡️ Sigorta: `+{base_ins:g} TL`) — "
+            "02.12.2026 00:00'dan itibaren başlayan ilk maçlarla birlikte canlı kararlar, günlük özet ve kasa tablosu otomatik olarak dolacaktır."
         )
-    st.dataframe(
-        pd.DataFrame(table_rows),
-        use_container_width=True,
-        hide_index=True,
-        height=min(620, 58 + 36 * max(1, len(table_rows))),
-    )
+    elif view_list:
+        st.markdown(f"##### 🏀🇪🇺 v8.1 Maç Maç Canlı Takip Tablosu (`{len(view_list)}` Maç Gösteriliyor)")
+        table_rows = []
+        for m in view_list:
+            table_rows.append(
+                {
+                    "Sıra": m["seq_i"],
+                    "Kupon / Durum": m["kupon_lbl"],
+                    "Başlangıç Saati": m["full_dt"],
+                    "Lig": "🏀 NBA" if m["lg"] == "NBA" else "🇪🇺 EURO",
+                    "Maç": m["teams"],
+                    "Karar Skoru (Fark)": f"{m['cur_sc']} ({m['gap']} Fark)",
+                    "1. Favori (İstenen Sayı)": f"{m['f1']} @{m['o1']:.2f} ({m['req1']:.1f} sayı)",
+                    "🧬 İki Takım Q4 Ort (Kalan Beklenti)": m.get("team_q4_lbl", "-"),
+                    "2. Favori": f"{m['f2']} @{m['o2']:.2f}",
+                    "Sistem Kararı & Kural Gerekçesi": m["pick_lbl"],
+                    "Bahis Tutarı": m["stake_lbl"],
+                    "Maç Sonu (Toplam ➔ Barem)": f"{m['fin_sc']} ({m['fin_tot']} ➔ {m['act_b']})",
+                    "Tekli Sonuç": m["res_lbl"],
+                    "Tekli Net": f"{m['net_f']:+,.1f} TL" if m["dec"] is not None else "0,0 TL",
+                    f"💰 {start_k:,.0f} TL Tekli Kasa": f"{m['k_flat']:,.1f} TL",
+                    "🚀 Kademeli (Tutar ➔ Kasa)": m["tier_lbl"],
+                    "🛡️ Sigortalı İkili Sonuç & Net": m["ins_res_lbl"],
+                    "🛡️ Sigortalı İkili Kasa (1.Fav+2.Fav)": f"{m['k_ins']:,.1f} TL",
+                }
+            )
+        st.dataframe(
+            pd.DataFrame(table_rows),
+            use_container_width=True,
+            hide_index=True,
+            height=min(620, 58 + 36 * max(1, len(table_rows))),
+        )
+    else:
+        st.info("Seçilen filtreye uygun maç bulunmuyor.")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -3042,9 +3059,10 @@ def _build_v91_combined_trial_records() -> tuple[list[dict], list[dict]]:
             gap = abs(s1 - s2)
             min_used = int(last_r["_min"])
 
-            full_dt = m_map.get(gid, (0, "", "", str(last_r.get("date", "")).strip()))[3]
+            _f_dt_fallback = str(first_r.get("date", "")).strip() or str(last_r.get("date", "")).strip()
+            full_dt = m_map.get(gid, (0, "", "", _f_dt_fallback))[3]
             if len(full_dt) < 10:
-                full_dt = str(last_r.get("date", "")).strip()
+                full_dt = _f_dt_fallback
 
             teams_clean = str(last_r.get("game_name", "")).replace(" (cyber)", "")
             t1_c, t2_c = [x.strip() for x in teams_clean.split(" vs ", 1)] if " vs " in teams_clean else (teams_clean, "")
@@ -3171,20 +3189,20 @@ def render_v91_live_trial_bankroll():
             "💰 v9.1 Başlangıç Kasası Girin (TL — Bahis & Kademeler Otomatik Ölçeklenir):",
             min_value=100,
             max_value=10000000,
-            value=3000,
+            value=5000,
             step=500,
-            key="v91_custom_start_bankroll_val",
-            help="İstediğiniz başlangıç kasasını girin: 1. Favoriye kasanın %5'i, 2. Favoriye %4'ü, Sigorta yan baremine +%2'si ve Kademe 1–7 basamakları otomatik ölçeklenir.",
+            key="v91_custom_start_bankroll_5000",
+            help="Varsayılan 5.000 TL kasa: 1. Favoriye kasanın %5'i (250 TL), 2. Favoriye %4'ü (200 TL), Sigorta yan baremine +%2'si (+100 TL) ve Kademe 1–7 basamakları otomatik ölçeklenir.",
         )
         period_mode = st.radio(
             "📅 v9.1 Takip Başlangıç Noktası:",
             [
-                "🚀 27 Kasım 00:00'dan İtibaren v9.1 Canlı Kasa (27 Kasım – Bugün)",
-                "🏆 Tüm Canlı Veri (12 Kasım – Bugün: 19/20 Pozitif Gün)",
+                "🚀 02.12.2026 Saat 00:00'dan İtibaren Sıfırdan v9.1 Canlı Kasa (2 Aralık – Bugün)",
+                "🏆 Tüm Geçmiş Canlı Veri Arşivi (12 Kasım – Bugün: 19/20 Pozitif Gün)",
             ],
             index=0,
             horizontal=False,
-            key="v91_trial_period_mode_nov27",
+            key="v91_trial_period_mode_dec02",
         )
     with c_p2:
         filter_mode = st.radio(
@@ -3211,37 +3229,42 @@ def render_v91_live_trial_bankroll():
                 """
             )
 
-    if "27 Kasım" in period_mode:
-        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-11-27"]
+    if "02.12.2026" in period_mode:
+        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-12-02"]
+        live_decided_v91 = [lm.copy() for lm in live_decided if lm["day"] >= "2026-12-02"]
     else:
         sub_eval = [m.copy() for m in all_eval]
+        live_decided_v91 = [lm.copy() for lm in live_decided]
 
-    start_k = float(start_bankroll_in or 3000.0)
+    start_k = float(start_bankroll_in or 5000.0)
     scale_k = start_k / 3000.0
-    base_s1 = max(1.0, round(150.0 * scale_k, 1))
-    base_s2 = max(1.0, round(120.0 * scale_k, 1))
-    base_ins = max(1.0, round(60.0 * scale_k, 1))
+    base_s1 = max(1.0, round(150.0 * scale_k) if start_k >= 1000 else round(150.0 * scale_k, 1))
+    base_s2 = max(1.0, round(120.0 * scale_k) if start_k >= 1000 else round(120.0 * scale_k, 1))
+    base_ins = max(1.0, round(60.0 * scale_k) if start_k >= 1000 else round(60.0 * scale_k, 1))
 
     st.markdown(
         f'<div class="section-hdr">🚀 v9.1 Canlı Deneme & Kasa Simülasyonu — {start_k:,.0f} TL Başlangıç '
-        f'(20.596 Arşiv + Oran Keskinleşmesi + Canlı Tempo Motoru | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
+        f'(02.12.2026 Sıfır Başlangıç | 20.596 Arşiv + OranΔ + TempoΔ | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
         unsafe_allow_html=True,
     )
 
+    def _r_st_v91(v_raw: float) -> float:
+        return max(1.0, float(round(v_raw)) if start_k >= 1000 else round(v_raw, 1))
+
     def _get_tier_scaled_v91(b_val: float):
         if b_val < 4200.0 * scale_k:
-            return (1, max(1.0, round(150.0 * scale_k, 1)), max(1.0, round(120.0 * scale_k, 1)))
+            return (1, _r_st_v91(150.0 * scale_k), _r_st_v91(120.0 * scale_k))
         if b_val < 5700.0 * scale_k:
-            return (2, max(1.0, round(210.0 * scale_k, 1)), max(1.0, round(170.0 * scale_k, 1)))
+            return (2, _r_st_v91(210.0 * scale_k), _r_st_v91(170.0 * scale_k))
         if b_val < 7600.0 * scale_k:
-            return (3, max(1.0, round(280.0 * scale_k, 1)), max(1.0, round(220.0 * scale_k, 1)))
+            return (3, _r_st_v91(280.0 * scale_k), _r_st_v91(220.0 * scale_k))
         if b_val < 10400.0 * scale_k:
-            return (4, max(1.0, round(380.0 * scale_k, 1)), max(1.0, round(300.0 * scale_k, 1)))
+            return (4, _r_st_v91(380.0 * scale_k), _r_st_v91(300.0 * scale_k))
         if b_val < 14200.0 * scale_k:
-            return (5, max(1.0, round(520.0 * scale_k, 1)), max(1.0, round(420.0 * scale_k, 1)))
+            return (5, _r_st_v91(520.0 * scale_k), _r_st_v91(420.0 * scale_k))
         if b_val < 19400.0 * scale_k:
-            return (6, max(1.0, round(710.0 * scale_k, 1)), max(1.0, round(570.0 * scale_k, 1)))
-        return (7, max(1.0, round(850.0 * scale_k, 1)), max(1.0, round(680.0 * scale_k, 1)))
+            return (6, _r_st_v91(710.0 * scale_k), _r_st_v91(570.0 * scale_k))
+        return (7, _r_st_v91(850.0 * scale_k), _r_st_v91(680.0 * scale_k))
 
     k_flat = start_k
     k_tier = start_k
@@ -3397,9 +3420,9 @@ def render_v91_live_trial_bankroll():
         f"{net_tier_tot:+,.1f} TL Net Kâr",
     )
 
-    if live_decided:
+    if live_decided_v91:
         live_html_items = []
-        for lm in live_decided:
+        for lm in live_decided_v91:
             lg_b = "🏀 NBA" if lm["lg"] == "NBA" else "🇪🇺 EURO"
             if lm["dec"] is not None:
                 fn_l, pb_l, po_l = lm["dec"]
@@ -3414,7 +3437,7 @@ def render_v91_live_trial_bankroll():
         st.markdown(
             f"""
             <div style="background:var(--bg-card); border:1px solid #10b981; border-left:4px solid #10b981; border-radius:10px; padding:0.75rem 1rem; margin:0.5rem 0 0.8rem 0;">
-                <div style="font-size:0.88rem; font-weight:800; color:var(--text-primary);">🔴 [v9.1] Şu An Karar Dakikasındaki & 4. Çeyreği Oynanan Canlı Maçlar ({len(live_decided)} Maç)</div>
+                <div style="font-size:0.88rem; font-weight:800; color:var(--text-primary);">🔴 [v9.1] Şu An Karar Dakikasındaki & 4. Çeyreği Oynanan Canlı Maçlar ({len(live_decided_v91)} Maç)</div>
                 <div style="font-size:0.82rem; color:var(--text-secondary);">{''.join(live_html_items)}</div>
             </div>
             """,
@@ -3454,37 +3477,46 @@ def render_v91_live_trial_bankroll():
     if sort_newest:
         view_list = list(reversed(view_list))
 
-    st.markdown(f"##### 🏀🇪🇺 v9.1 Maç Maç Canlı Takip Tablosu (`{len(view_list)}` Maç Gösteriliyor)")
-    table_rows = []
-    for m in view_list:
-        table_rows.append(
-            {
-                "Sıra": m["seq_i"],
-                "Kupon / Durum": m["kupon_lbl"],
-                "Başlangıç Saati": m["full_dt"],
-                "Lig": "🏀 NBA" if m["lg"] == "NBA" else "🇪🇺 EURO",
-                "Maç": m["teams"],
-                "Karar Skoru (Fark)": f"{m['cur_sc']} ({m['gap']} Fark)",
-                "1. Favori (İstenen Sayı)": f"{m['f1']} @{m['o1']:.2f} ({m['req1']:.1f} sayı)",
-                "📡 v9.1 Sinyalleri (OranΔ | TempoΔ | Arşiv)": m.get("v91_sig_lbl", "-"),
-                "2. Favori": f"{m['f2']} @{m['o2']:.2f}",
-                "v9.1 Sistem Kararı & Kural Gerekçesi": m["pick_lbl"],
-                "Bahis Tutarı": m["stake_lbl"],
-                "Maç Sonu (Toplam ➔ Barem)": f"{m['fin_sc']} ({m['fin_tot']} ➔ {m['act_b']})",
-                "Tekli Sonuç": m["res_lbl"],
-                "Tekli Net": f"{m['net_f']:+,.1f} TL" if m["dec"] is not None else "0,0 TL",
-                f"💰 {start_k:,.0f} TL Tekli Kasa": f"{m['k_flat']:,.1f} TL",
-                "🚀 Kademeli (Tutar ➔ Kasa)": m["tier_lbl"],
-                "🛡️ Sigortalı İkili Sonuç & Net": m["ins_res_lbl"],
-                "🛡️ Sigortalı İkili Kasa": f"{m['k_ins']:,.1f} TL",
-            }
+    if not sub_eval:
+        st.info(
+            f"🚀 **02.12.2026 Saat 00:00 İtibarıyla `{start_k:,.0f} TL` Sıfır v9.1 Kasa Başlangıcı Hazır!** "
+            f"(1. Favori: `{base_s1:g} TL` | 2. Favori: `{base_s2:g} TL` | 🛡️ Sigorta: `+{base_ins:g} TL`) — "
+            "02.12.2026 00:00'dan itibaren başlayan ilk maçlarla birlikte canlı kararlar, günlük özet ve kasa tablosu otomatik olarak dolacaktır."
         )
-    st.dataframe(
-        pd.DataFrame(table_rows),
-        use_container_width=True,
-        hide_index=True,
-        height=min(620, 58 + 36 * max(1, len(table_rows))),
-    )
+    elif view_list:
+        st.markdown(f"##### 🏀🇪🇺 v9.1 Maç Maç Canlı Takip Tablosu (`{len(view_list)}` Maç Gösteriliyor)")
+        table_rows = []
+        for m in view_list:
+            table_rows.append(
+                {
+                    "Sıra": m["seq_i"],
+                    "Kupon / Durum": m["kupon_lbl"],
+                    "Başlangıç Saati": m["full_dt"],
+                    "Lig": "🏀 NBA" if m["lg"] == "NBA" else "🇪🇺 EURO",
+                    "Maç": m["teams"],
+                    "Karar Skoru (Fark)": f"{m['cur_sc']} ({m['gap']} Fark)",
+                    "1. Favori (İstenen Sayı)": f"{m['f1']} @{m['o1']:.2f} ({m['req1']:.1f} sayı)",
+                    "📡 v9.1 Sinyalleri (OranΔ | TempoΔ | Arşiv)": m.get("v91_sig_lbl", "-"),
+                    "2. Favori": f"{m['f2']} @{m['o2']:.2f}",
+                    "v9.1 Sistem Kararı & Kural Gerekçesi": m["pick_lbl"],
+                    "Bahis Tutarı": m["stake_lbl"],
+                    "Maç Sonu (Toplam ➔ Barem)": f"{m['fin_sc']} ({m['fin_tot']} ➔ {m['act_b']})",
+                    "Tekli Sonuç": m["res_lbl"],
+                    "Tekli Net": f"{m['net_f']:+,.1f} TL" if m["dec"] is not None else "0,0 TL",
+                    f"💰 {start_k:,.0f} TL Tekli Kasa": f"{m['k_flat']:,.1f} TL",
+                    "🚀 Kademeli (Tutar ➔ Kasa)": m["tier_lbl"],
+                    "🛡️ Sigortalı İkili Sonuç & Net": m["ins_res_lbl"],
+                    "🛡️ Sigortalı İkili Kasa": f"{m['k_ins']:,.1f} TL",
+                }
+            )
+        st.dataframe(
+            pd.DataFrame(table_rows),
+            use_container_width=True,
+            hide_index=True,
+            height=min(620, 58 + 36 * max(1, len(table_rows))),
+        )
+    else:
+        st.info("Seçilen filtreye uygun maç bulunmuyor.")
 
 
 render_v91_live_trial_bankroll()
