@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 11:55:18",
-  "timestamp": 1796115318.95,
+  "updated_at_tr": "2026-12-01 11:56:00",
+  "timestamp": 1796115360.6,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 11:55:17"
+      "updated_at_tr": "2026-12-01 11:55:59"
     },
     {
       "signal_id": "CB-775704488_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 11:55:17"
+      "updated_at_tr": "2026-12-01 11:55:59"
     },
     {
       "signal_id": "CB-775711541_35m",
@@ -91,7 +91,7 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Miami Heat",
       "quarter": 2,
-      "elapsed_mins": 23.7,
+      "elapsed_mins": 24.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "51-46",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 11:55:17"
+      "updated_at_tr": "2026-12-01 11:55:59"
     }
   ],
   "recent_history": [
