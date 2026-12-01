@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 13:17:00",
-  "timestamp": 1796120220.59,
+  "updated_at_tr": "2026-12-01 13:17:46",
+  "timestamp": 1796120266.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:16:59"
+      "updated_at_tr": "2026-12-01 13:17:45"
     },
     {
       "signal_id": "CB-775719335_35m",
@@ -56,11 +56,11 @@
       "home_team": "Indiana Pacers",
       "away_team": "Atlanta Hawks",
       "quarter": 4,
-      "elapsed_mins": 47.7,
+      "elapsed_mins": 47.9,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "102-96",
-      "score_gap": 6,
+      "current_score": "103-96",
+      "score_gap": 7,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:16:59"
+      "updated_at_tr": "2026-12-01 13:17:45"
     },
     {
       "signal_id": "CB-775728228_35m",
@@ -90,33 +90,33 @@
       "game_name": "New York Knicks vs Boston Celtics",
       "home_team": "New York Knicks",
       "away_team": "Boston Celtics",
-      "quarter": 2,
-      "elapsed_mins": 24.0,
+      "quarter": 3,
+      "elapsed_mins": 24.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "66-39",
-      "score_gap": 27,
+      "current_score": "68-39",
+      "score_gap": 29,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.2,
+      "fav1_odd": 2.08,
       "fav2_barem": "211-220",
-      "fav2_odd": 2.77,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 201-210: 2.20)",
+      "fav2_odd": 2.9,
+      "decision": "OYNA",
+      "pick_type": "1. Favori",
+      "target_barem": "201-210",
+      "target_barem_tr": "201-210",
+      "target_barem_en": "201-210",
+      "target_t_id": 1843,
+      "target_odd": 2.08,
+      "min_acceptable_odd": 1.93,
+      "zone_type": "GOLDEN",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 201-210 (2.08)",
       "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
+        "kasa_8000": 400,
+        "kasa_10000": 500,
+        "kasa_15000": 750,
+        "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 13:16:59"
+      "updated_at_tr": "2026-12-01 13:17:45"
     }
   ],
   "recent_history": [
