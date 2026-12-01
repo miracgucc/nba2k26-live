@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 17:17:03",
-  "timestamp": 1796134623.3,
+  "updated_at_tr": "2026-12-01 17:17:30",
+  "timestamp": 1796134650.97,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,13 +21,13 @@
       "home_team": "Atlanta Hawks",
       "away_team": "Dallas Mavericks",
       "quarter": 2,
-      "elapsed_mins": 23.3,
+      "elapsed_mins": 23.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "41-58",
-      "score_gap": 17,
+      "current_score": "41-60",
+      "score_gap": 19,
       "fav1_barem": "191-200",
-      "fav1_odd": 3.09,
+      "fav1_odd": 3.08,
       "fav2_barem": "201-210",
       "fav2_odd": 3.44,
       "decision": "PAS",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.09)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.08)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:17:02"
+      "updated_at_tr": "2026-12-01 17:17:29"
     },
     {
       "signal_id": "CB-775772321_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:17:02"
+      "updated_at_tr": "2026-12-01 17:17:29"
     },
     {
       "signal_id": "CB-775789892_35m",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:17:02"
+      "updated_at_tr": "2026-12-01 17:17:29"
     }
   ],
   "recent_history": [
