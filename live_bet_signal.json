@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 20:11:44",
-  "timestamp": 1796145104.0,
+  "updated_at_tr": "2026-12-01 20:12:06",
+  "timestamp": 1796145126.11,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,32 +21,32 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Denver Nuggets",
       "quarter": 3,
-      "elapsed_mins": 32.4,
+      "elapsed_mins": 32.7,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "81-66",
-      "score_gap": 15,
+      "current_score": "83-66",
+      "score_gap": 17,
       "fav1_barem": "211-220",
-      "fav1_odd": 2.1,
+      "fav1_odd": 2.15,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.56,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "211-220",
-      "target_barem_tr": "211-220",
-      "target_barem_en": "211-220",
-      "target_t_id": 1844,
-      "target_odd": 2.1,
-      "min_acceptable_odd": 1.95,
-      "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 211-220 (2.10)",
+      "fav2_odd": 3.55,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_SELECTIVE",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 211-220: 2.15)",
       "stakes": {
-        "kasa_8000": 400,
-        "kasa_10000": 500,
-        "kasa_15000": 750,
-        "kasa_20000": 1000
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 20:11:41"
+      "updated_at_tr": "2026-12-01 20:12:04"
     },
     {
       "signal_id": "CB-775826615_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 20:11:41"
+      "updated_at_tr": "2026-12-01 20:12:04"
     }
   ],
   "recent_history": [
