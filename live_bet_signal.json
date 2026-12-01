@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 21:46:21",
-  "timestamp": 1796150781.16,
+  "updated_at_tr": "2026-12-01 21:46:52",
+  "timestamp": 1796150812.5,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Houston Rockets",
       "away_team": "Golden State Warriors",
       "quarter": 2,
-      "elapsed_mins": 14.8,
+      "elapsed_mins": 14.9,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "37-36",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 21:46:20"
+      "updated_at_tr": "2026-12-01 21:46:51"
     },
     {
       "signal_id": "CB-775837257_35m",
@@ -59,8 +59,8 @@
       "elapsed_mins": 44.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "76-90",
-      "score_gap": 14,
+      "current_score": "77-90",
+      "score_gap": 13,
       "fav1_barem": "181-190",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 21:46:20"
+      "updated_at_tr": "2026-12-01 21:46:51"
     }
   ],
   "recent_history": [
