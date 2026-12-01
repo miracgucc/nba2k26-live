@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 13:05:10",
-  "timestamp": 1796119510.24,
+  "updated_at_tr": "2026-12-01 13:05:52",
+  "timestamp": 1796119552.28,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,10 +21,10 @@
       "home_team": "Indiana Pacers",
       "away_team": "Atlanta Hawks",
       "quarter": 4,
-      "elapsed_mins": 41.9,
+      "elapsed_mins": 42.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "87-81",
+      "current_score": "89-83",
       "score_gap": 6,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:05:08"
+      "updated_at_tr": "2026-12-01 13:05:50"
     },
     {
       "signal_id": "CB-775728228_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:05:08"
+      "updated_at_tr": "2026-12-01 13:05:50"
     }
   ],
   "recent_history": [
