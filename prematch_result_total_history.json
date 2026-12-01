@@ -6378,5 +6378,43 @@
       "2_under_no@160.5": 3.1,
       "2_over_no@160.5": 1.07
     }
+  },
+  "775711548": {
+    "id": "775711548",
+    "league": "nba2k27",
+    "team1": "Cleveland Cavaliers (cyber)",
+    "team2": "Philadelphia 76ers (cyber)",
+    "startTs": 1796113200,
+    "capturedAt": "2026-12-01 11:10:40",
+    "msOdds": {
+      "1": 1.82,
+      "2": 1.99
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.85,
+      "1_over_yes@190.5": 1.968,
+      "1_under_yes@200.5": 7.72,
+      "1_over_yes@200.5": 2.29,
+      "1_under_yes@210.5": 3.72,
+      "1_over_yes@210.5": 3.28,
+      "1_over_no@180.5": 1.952,
+      "1_over_no@190.5": 1.835,
+      "1_under_no@200.5": 1.02,
+      "1_over_no@200.5": 1.568,
+      "1_under_no@210.5": 1.185,
+      "1_over_no@210.5": 1.28,
+      "2_over_yes@180.5": 2.01,
+      "2_over_yes@190.5": 2.184,
+      "2_under_yes@200.5": 6.85,
+      "2_over_yes@200.5": 2.66,
+      "2_under_yes@210.5": 3.66,
+      "2_over_yes@210.5": 3.98,
+      "2_over_no@180.5": 1.735,
+      "2_over_no@190.5": 1.62,
+      "2_under_no@200.5": 1.035,
+      "2_over_no@200.5": 1.408,
+      "2_under_no@210.5": 1.23,
+      "2_over_no@210.5": 1.165
+    }
   }
 }
