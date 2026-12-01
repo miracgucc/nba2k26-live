@@ -4127,53 +4127,63 @@ def analyze_prematch_result_total_archive(
     if df_matches is None or df_matches.empty or not t1_clean or not t2_clean:
         return empty_out
 
-    df = df_matches.copy()
-    for c in ("home_total", "away_total", "total_score"):
-        if c in df.columns:
-            df[c] = pd.to_numeric(df[c], errors="coerce")
-    df = df.dropna(subset=["home_total", "away_total", "total_score"])
-    df = df[df["total_score"] >= int(cfg["min_total_valid"])].copy()
+    if "_h_clean" in df_matches.columns and "_a_clean" in df_matches.columns and "_rt_precleaned" in df_matches.attrs:
+        df = df_matches
+    else:
+        df = df_matches.copy()
+        for c in ("home_total", "away_total", "total_score"):
+            if c in df.columns:
+                df[c] = pd.to_numeric(df[c], errors="coerce")
+        df = df.dropna(subset=["home_total", "away_total", "total_score"])
+        df = df[df["total_score"] >= int(cfg["min_total_valid"])].copy()
+        if df.empty:
+            return empty_out
+        df["_h_clean"] = df["home_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+        df["_a_clean"] = df["away_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+        df.attrs["_rt_precleaned"] = True
+
     if df.empty:
         return empty_out
 
-    df["_h_clean"] = df["home_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
-    df["_a_clean"] = df["away_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+    h_col_arr = df["_h_clean"].values
+    a_col_arr = df["_a_clean"].values
+    ht_all = df["home_total"].values.astype(float)
+    at_all = df["away_total"].values.astype(float)
+    tot_all = df["total_score"].values.astype(float)
 
-    h2h_exact = df[(df["_h_clean"] == t1_clean) & (df["_a_clean"] == t2_clean)].copy()
-    h2h_rev = df[(df["_h_clean"] == t2_clean) & (df["_a_clean"] == t1_clean)].copy()
+    m_t1_h = h_col_arr == t1_clean
+    m_t2_a = a_col_arr == t2_clean
+    m_ex = m_t1_h & m_t2_a
+    m_rev = (h_col_arr == t2_clean) & (a_col_arr == t1_clean)
+    m_any = m_ex | m_rev
 
-    # Build normalized H2H table where t1_pts is always t1_clean's score and t2_pts is always t2_clean's score
-    h2h_any_raw = df[
-        ((df["_h_clean"] == t1_clean) & (df["_a_clean"] == t2_clean))
-        | ((df["_h_clean"] == t2_clean) & (df["_a_clean"] == t1_clean))
-    ].copy()
-    if not h2h_any_raw.empty:
-        is_t1_home = h2h_any_raw["_h_clean"] == t1_clean
-        h2h_any_raw["_t1_pts"] = np.where(is_t1_home, h2h_any_raw["home_total"], h2h_any_raw["away_total"])
-        h2h_any_raw["_t2_pts"] = np.where(is_t1_home, h2h_any_raw["away_total"], h2h_any_raw["home_total"])
+    n_any = int(m_any.sum())
+    n_ex = int(m_ex.sum())
+    n_t1h = int(m_t1_h.sum())
+    n_t2a = int(m_t2_a.sum())
+
+    if n_any > 0:
+        any_t1 = np.where(m_t1_h[m_any], ht_all[m_any], at_all[m_any])
+        any_t2 = np.where(m_t1_h[m_any], at_all[m_any], ht_all[m_any])
+        any_tot = tot_all[m_any]
     else:
-        h2h_any_raw["_t1_pts"] = pd.Series(dtype=float)
-        h2h_any_raw["_t2_pts"] = pd.Series(dtype=float)
+        any_t1 = np.empty(0, dtype=float)
+        any_t2 = np.empty(0, dtype=float)
+        any_tot = np.empty(0, dtype=float)
 
-    h2h_last15 = h2h_any_raw.tail(15).copy()
-    t1_home_df = df[df["_h_clean"] == t1_clean].copy()
-    t2_away_df = df[df["_a_clean"] == t2_clean].copy()
+    ex_t1, ex_t2, ex_tot = ht_all[m_ex], at_all[m_ex], tot_all[m_ex]
+    l15_t1, l15_t2, l15_tot = any_t1[-15:], any_t2[-15:], any_tot[-15:]
+    n_l15 = len(l15_tot)
+    g1_t1, g1_t2, g1_tot = ht_all[m_t1_h], at_all[m_t1_h], tot_all[m_t1_h]
+    g2_t1, g2_t2, g2_tot = ht_all[m_t2_a], at_all[m_t2_a], tot_all[m_t2_a]
 
-    n_any = len(h2h_any_raw)
-    n_ex = len(h2h_exact)
-    n_l15 = len(h2h_last15)
-    n_t1h = len(t1_home_df)
-    n_t2a = len(t2_away_df)
-
-    # Team 1 / Team 2 win rates & average totals
-    t1_w_any = float((h2h_any_raw["_t1_pts"] > h2h_any_raw["_t2_pts"]).mean() * 100.0) if n_any > 0 else 50.0
-    t1_w_ex = float((h2h_exact["home_total"] > h2h_exact["away_total"]).mean() * 100.0) if n_ex > 0 else t1_w_any
-    t1_w_l15 = float((h2h_last15["_t1_pts"] > h2h_last15["_t2_pts"]).mean() * 100.0) if n_l15 > 0 else t1_w_any
-    t1_w_gen_h = float((t1_home_df["home_total"] > t1_home_df["away_total"]).mean() * 100.0) if n_t1h > 0 else 50.0
-    t2_l_gen_a = float((t2_away_df["home_total"] > t2_away_df["away_total"]).mean() * 100.0) if n_t2a > 0 else 50.0
+    t1_w_any = float((any_t1 > any_t2).mean() * 100.0) if n_any > 0 else 50.0
+    t1_w_ex = float((ex_t1 > ex_t2).mean() * 100.0) if n_ex > 0 else t1_w_any
+    t1_w_l15 = float((l15_t1 > l15_t2).mean() * 100.0) if n_l15 > 0 else t1_w_any
+    t1_w_gen_h = float((g1_t1 > g1_t2).mean() * 100.0) if n_t1h > 0 else 50.0
+    t2_l_gen_a = float((g2_t1 > g2_t2).mean() * 100.0) if n_t2a > 0 else 50.0
     t1_w_gen = (t1_w_gen_h + t2_l_gen_a) / 2.0
 
-    # Empirical-Bayes blending weights based on sample size
     w_any = min(0.45, n_any / 35.0)
     w_ex = min(0.25, n_ex / 25.0)
     w_l15 = min(0.15, n_l15 / 15.0)
@@ -4182,49 +4192,48 @@ def analyze_prematch_result_total_archive(
     t1_win_blend = round(w_any * t1_w_any + w_ex * t1_w_ex + w_l15 * t1_w_l15 + w_gen * t1_w_gen, 1)
     t2_win_blend = round(100.0 - t1_win_blend, 1)
 
-    avg_tot_any = float(h2h_any_raw["total_score"].mean()) if n_any > 0 else def_avg_tot
-    avg_tot_ex = float(h2h_exact["total_score"].mean()) if n_ex > 0 else avg_tot_any
-    avg_tot_l15 = float(h2h_last15["total_score"].mean()) if n_l15 > 0 else avg_tot_any
-    avg_tot_gen_h = float(t1_home_df["total_score"].mean()) if n_t1h > 0 else def_avg_tot
-    avg_tot_gen_a = float(t2_away_df["total_score"].mean()) if n_t2a > 0 else def_avg_tot
+    avg_tot_any = float(any_tot.mean()) if n_any > 0 else def_avg_tot
+    avg_tot_ex = float(ex_tot.mean()) if n_ex > 0 else avg_tot_any
+    avg_tot_l15 = float(l15_tot.mean()) if n_l15 > 0 else avg_tot_any
+    avg_tot_gen_h = float(g1_tot.mean()) if n_t1h > 0 else def_avg_tot
+    avg_tot_gen_a = float(g2_tot.mean()) if n_t2a > 0 else def_avg_tot
     avg_tot_gen = (avg_tot_gen_h + avg_tot_gen_a) / 2.0
     avg_tot_blend = round(w_any * avg_tot_any + w_ex * avg_tot_ex + w_l15 * avg_tot_l15 + w_gen * avg_tot_gen, 1)
-    std_tot_h2h = round(float(h2h_any_raw["total_score"].std()), 1) if n_any >= 3 else 14.0
+    std_tot_h2h = round(float(any_tot.std(ddof=1)), 1) if n_any >= 3 else 14.0
 
     last10_scores = []
     if n_any > 0:
-        for _, lr in h2h_any_raw.tail(10).iloc[::-1].iterrows():
-            p1_i, p2_i = int(lr["_t1_pts"]), int(lr["_t2_pts"])
-            tot_i = int(lr["total_score"])
+        for p1_f, p2_f, tot_f in zip(any_t1[-10:][::-1], any_t2[-10:][::-1], any_tot[-10:][::-1]):
+            p1_i, p2_i, tot_i = int(p1_f), int(p2_f), int(tot_f)
             w_tag = t1_clean[:3].upper() if p1_i > p2_i else t2_clean[:3].upper()
             last10_scores.append(f"{p1_i}-{p2_i} ({tot_i} | {w_tag})")
 
-    def _calc_df_rate(sub_df: pd.DataFrame, col1: str, col2: str, code_k: str, p_val: float) -> tuple[int, int, float]:
-        tot_n = len(sub_df)
+    any_w1, any_w2 = (any_t1 > any_t2), (any_t2 > any_t1)
+    ex_w1, ex_w2 = (ex_t1 > ex_t2), (ex_t2 > ex_t1)
+    l15_w1, l15_w2 = (l15_t1 > l15_t2), (l15_t2 > l15_t1)
+    g1_w1, g1_w2 = (g1_t1 > g1_t2), (g1_t2 > g1_t1)
+    g2_w1, g2_w2 = (g2_t1 > g2_t2), (g2_t2 > g2_t1)
+
+    def _calc_np_rate(w1_a, w2_a, tot_a, code_k: str, p_val: float) -> tuple[int, int, float]:
+        tot_n = len(tot_a)
         if tot_n == 0:
             return 0, 0, 0.0
-        s1_arr = sub_df[col1]
-        s2_arr = sub_df[col2]
-        tot_arr = sub_df["total_score"]
-        w1_m = s1_arr > s2_arr
-        w2_m = s2_arr > s1_arr
         if code_k == "1_over_yes":
-            m = w1_m & (tot_arr > p_val)
+            hits = int(np.count_nonzero(w1_a & (tot_a > p_val)))
         elif code_k == "1_under_yes":
-            m = w1_m & (tot_arr < p_val)
+            hits = int(np.count_nonzero(w1_a & (tot_a < p_val)))
         elif code_k == "1_over_no":
-            m = ~(w1_m & (tot_arr > p_val))
+            hits = tot_n - int(np.count_nonzero(w1_a & (tot_a > p_val)))
         elif code_k == "1_under_no":
-            m = ~(w1_m & (tot_arr < p_val))
+            hits = tot_n - int(np.count_nonzero(w1_a & (tot_a < p_val)))
         elif code_k == "2_over_yes":
-            m = w2_m & (tot_arr > p_val)
+            hits = int(np.count_nonzero(w2_a & (tot_a > p_val)))
         elif code_k == "2_under_yes":
-            m = w2_m & (tot_arr < p_val)
+            hits = int(np.count_nonzero(w2_a & (tot_a < p_val)))
         elif code_k == "2_over_no":
-            m = ~(w2_m & (tot_arr > p_val))
+            hits = tot_n - int(np.count_nonzero(w2_a & (tot_a > p_val)))
         else:
-            m = ~(w2_m & (tot_arr < p_val))
-        hits = int(m.sum())
+            hits = tot_n - int(np.count_nonzero(w2_a & (tot_a < p_val)))
         return hits, tot_n, float(hits / tot_n * 100.0)
 
     def _lookup_live_odd(code_k: str, p_val: float) -> float:
@@ -4242,11 +4251,11 @@ def analyze_prematch_result_total_archive(
     rows = []
     for p_val in lines:
         for grp_id, t_id, code_k, grp_lbl, short_fmt, cond_fmt, is_yes in PREMATCH_RESULT_TOTAL_OUTCOME_META:
-            h_any, t_any, pct_any = _calc_df_rate(h2h_any_raw, "_t1_pts", "_t2_pts", code_k, p_val)
-            h_ex, t_ex, pct_ex = _calc_df_rate(h2h_exact, "home_total", "away_total", code_k, p_val)
-            h_l15, t_l15, pct_l15 = _calc_df_rate(h2h_last15, "_t1_pts", "_t2_pts", code_k, p_val)
-            _, t_g1, pct_g1 = _calc_df_rate(t1_home_df, "home_total", "away_total", code_k, p_val)
-            _, t_g2, pct_g2 = _calc_df_rate(t2_away_df, "home_total", "away_total", code_k, p_val)
+            h_any, t_any, pct_any = _calc_np_rate(any_w1, any_w2, any_tot, code_k, p_val)
+            h_ex, t_ex, pct_ex = _calc_np_rate(ex_w1, ex_w2, ex_tot, code_k, p_val)
+            h_l15, t_l15, pct_l15 = _calc_np_rate(l15_w1, l15_w2, l15_tot, code_k, p_val)
+            _, t_g1, pct_g1 = _calc_np_rate(g1_w1, g1_w2, g1_tot, code_k, p_val)
+            _, t_g2, pct_g2 = _calc_np_rate(g2_w1, g2_w2, g2_tot, code_k, p_val)
             pct_gen = (pct_g1 + pct_g2) / 2.0 if (t_g1 > 0 and t_g2 > 0) else (pct_g1 or pct_g2 or 50.0)
 
             eff_any = pct_any if t_any > 0 else pct_gen

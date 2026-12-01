@@ -196,8 +196,8 @@ def _upsert_symmetry_log_rows_unlocked(new_rows: list, league: str = "nba", from
         if (new_gid, new_ctime) in dedup_map:
             prev = dedup_map[(new_gid, new_ctime)]
             # Once the closing decision minute (35m NBA / 29m Euro) is logged with valid open odds,
-            # or when merging delayed cloud backups, NEVER overwrite its score or odds!
-            if (new_m == int(cfg["decision_min"])) or (from_cloud_merge and new_m >= int(cfg["closing_start_min"])):
+            # or when merging delayed cloud backups, NEVER overwrite any existing valid minute's score or odds!
+            if (new_m == int(cfg["decision_min"])) or from_cloud_merge:
                 def _has_valid_open_odd(r_dict):
                     for oc in cfg["barem_odd_cols"].values():
                         try:

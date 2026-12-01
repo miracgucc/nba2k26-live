@@ -203,8 +203,9 @@ def get_background_engine(version: str = ENGINE_VERSION) -> BackgroundEngineStat
             while time.time() < sleep_target and state.version == ENGINE_VERSION:
                 time.sleep(1.0)
 
-    t = threading.Thread(target=_worker, daemon=True, name=f"NBA2K26_LiveEngine_{version}")
-    t.start()
+    if os.environ.get("AGY_APPTEST") != "1":
+        t = threading.Thread(target=_worker, daemon=True, name=f"NBA2K26_LiveEngine_{version}")
+        t.start()
     return state
 
 
@@ -3522,6 +3523,32 @@ def _fetch_github_prematch_rt_history() -> dict:
 
 
 @st.cache_data(ttl=180, show_spinner=False)
+def _cached_precleaned_rt_archive(league_k: str) -> pd.DataFrame:
+    df_raw = load_completed_matches(league_k)
+    if df_raw is None or df_raw.empty:
+        return pd.DataFrame()
+    cfg = get_league_config(league_k)
+    df = df_raw.copy()
+    for c in ("home_total", "away_total", "total_score"):
+        if c in df.columns:
+            df[c] = pd.to_numeric(df[c], errors="coerce")
+    df = df.dropna(subset=["home_total", "away_total", "total_score"])
+    df = df[df["total_score"] >= int(cfg["min_total_valid"])].copy()
+    if not df.empty:
+        df["_h_clean"] = df["home_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+        df["_a_clean"] = df["away_team"].astype(str).str.replace(" (cyber)", "", regex=False).str.strip()
+        df.attrs["_rt_precleaned"] = True
+    return df
+
+
+@st.cache_data(ttl=600, show_spinner=False)
+def _cached_eval_prematch_rt_item(league_k: str, t1: str, t2: str, odds_json: str) -> dict:
+    df_arch = _cached_precleaned_rt_archive(league_k)
+    rt_odds = json.loads(odds_json) if odds_json else {}
+    return analyze_prematch_result_total_archive(df_arch, t1, t2, league=league_k, live_market_odds=rt_odds)
+
+
+@st.cache_data(ttl=180, show_spinner=False)
 def _cached_top_archive_rt_matchups(league_k: str, min_g: int, only_yes: bool) -> list[dict]:
     df_m = load_completed_matches(league_k)
     return build_top_archive_result_total_matchups(df_m, league=league_k, min_games=min_g, only_yes=only_yes)
@@ -3552,9 +3579,9 @@ def render_prematch_result_total_system():
     )
 
     archive_map = {
-        "nba": load_completed_matches("nba"),
-        "euro": load_completed_matches("euro"),
-        "nba2k27": load_completed_matches("nba2k27"),
+        "nba": _cached_precleaned_rt_archive("nba"),
+        "euro": _cached_precleaned_rt_archive("euro"),
+        "nba2k27": _cached_precleaned_rt_archive("nba2k27"),
     }
     lg_badge_map = {
         "nba": "🏀 NBA 2K26",
@@ -3795,12 +3822,11 @@ def render_prematch_result_total_system():
                 rt_odds = h_item.get("resultTotalOdds") or {}
                 if not rt_odds:
                     continue
-                an_h = analyze_prematch_result_total_archive(
-                    archive_map.get(lg_k),
+                an_h = _cached_eval_prematch_rt_item(
+                    lg_k,
                     h_item.get("team1", ""),
                     h_item.get("team2", ""),
-                    league=lg_k,
-                    live_market_odds=rt_odds,
+                    json.dumps(rt_odds, sort_keys=True),
                 )
                 pri = an_h.get("best_primary")
                 safe = an_h.get("best_safe")
