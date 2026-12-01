@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 07:36:32",
-  "timestamp": 1796099792.15,
+  "updated_at_tr": "2026-12-01 07:37:19",
+  "timestamp": 1796099839.06,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
       "quarter": 1,
-      "elapsed_mins": 11.5,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "17-30",
-      "score_gap": 13,
+      "current_score": "17-32",
+      "score_gap": 15,
       "fav1_barem": "201-210",
       "fav1_odd": 3.63,
       "fav2_barem": "191-200",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 07:36:30"
+      "updated_at_tr": "2026-12-01 07:37:17"
     },
     {
       "signal_id": "CB-775667887_35m",
@@ -56,11 +56,11 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
       "quarter": 4,
-      "elapsed_mins": 38.7,
+      "elapsed_mins": 39.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "88-51",
-      "score_gap": 37,
+      "current_score": "90-51",
+      "score_gap": 39,
       "fav1_barem": "171-180",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 07:36:30"
+      "updated_at_tr": "2026-12-01 07:37:17"
     }
   ],
   "recent_history": [
