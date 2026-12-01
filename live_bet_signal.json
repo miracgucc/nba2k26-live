@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 04:36:24",
-  "timestamp": 1796088984.54,
+  "updated_at_tr": "2026-12-01 04:37:05",
+  "timestamp": 1796089025.48,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 04:36:23"
+      "updated_at_tr": "2026-12-01 04:37:04"
     },
     {
       "signal_id": "CB-775652676_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 04:36:23"
+      "updated_at_tr": "2026-12-01 04:37:04"
     },
     {
       "signal_id": "CB-775641380_35m",
@@ -91,12 +91,12 @@
       "home_team": "Miami Heat",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 47.1,
+      "elapsed_mins": 47.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "101-105",
-      "score_gap": 4,
-      "fav1_barem": "201-210",
+      "current_score": "103-105",
+      "score_gap": 2,
+      "fav1_barem": "211-220",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -109,14 +109,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 4 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 04:36:23"
+      "updated_at_tr": "2026-12-01 04:37:04"
     }
   ],
   "recent_history": [
