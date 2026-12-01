@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 08:17:40",
-  "timestamp": 1796102260.81,
+  "updated_at_tr": "2026-12-01 08:18:24",
+  "timestamp": 1796102304.71,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,12 +21,12 @@
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
       "quarter": 4,
-      "elapsed_mins": 37.6,
+      "elapsed_mins": 38.2,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "53-86",
-      "score_gap": 33,
-      "fav1_barem": "171-180",
+      "current_score": "57-86",
+      "score_gap": 29,
+      "fav1_barem": "181-190",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 08:17:39"
+      "updated_at_tr": "2026-12-01 08:18:23"
     },
     {
       "signal_id": "CB-775678678_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 08:17:39"
+      "updated_at_tr": "2026-12-01 08:18:23"
     }
   ],
   "recent_history": [
