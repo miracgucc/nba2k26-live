@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 15:48:32",
-  "timestamp": 1796129312.68,
+  "updated_at_tr": "2026-12-01 15:49:01",
+  "timestamp": 1796129341.89,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,10 +21,10 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Denver Nuggets",
       "quarter": 4,
-      "elapsed_mins": 46.9,
+      "elapsed_mins": 47.3,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "90-96",
+      "current_score": "92-98",
       "score_gap": 6,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 15:48:31"
+      "updated_at_tr": "2026-12-01 15:49:00"
     },
     {
       "signal_id": "CB-775763133_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 15:48:31"
+      "updated_at_tr": "2026-12-01 15:49:00"
     }
   ],
   "recent_history": [
