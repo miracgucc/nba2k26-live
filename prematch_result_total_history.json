@@ -8392,5 +8392,39 @@
       "2_over_no@150.5": 1.136,
       "2_under_no@160.5": 1.656
     }
+  },
+  "775913008": {
+    "id": "775913008",
+    "league": "euro",
+    "team1": "Olimpia Milano (cyber)",
+    "team2": "Virtus Bologna (cyber)",
+    "startTs": 1796168100,
+    "capturedAt": "2026-12-02 02:25:30",
+    "msOdds": {
+      "1": 1.448,
+      "2": 2.53
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 3.62,
+      "1_over_yes@140.5": 2.375,
+      "1_under_yes@150.5": 2.28,
+      "1_over_yes@150.5": 3.94,
+      "1_under_yes@160.5": 1.736,
+      "1_under_no@140.5": 1.2,
+      "1_over_no@140.5": 1.5,
+      "1_under_no@150.5": 1.57,
+      "1_over_no@150.5": 1.168,
+      "1_under_no@160.5": 2.0,
+      "2_under_yes@140.5": 7.03,
+      "2_over_yes@140.5": 3.82,
+      "2_under_yes@150.5": 3.92,
+      "2_over_yes@150.5": 6.7,
+      "2_under_yes@160.5": 2.995,
+      "2_under_no@140.5": 1.03,
+      "2_over_no@140.5": 1.175,
+      "2_under_no@150.5": 1.17,
+      "2_over_no@150.5": 1.04,
+      "2_under_no@160.5": 1.33
+    }
   }
 }
