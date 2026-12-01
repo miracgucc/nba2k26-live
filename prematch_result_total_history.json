@@ -6020,5 +6020,29 @@
       "2_under_no@210.5": 1.592,
       "2_over_no@210.5": 1.15
     }
+  },
+  "775679532": {
+    "id": "775679532",
+    "league": "euro",
+    "team1": "Dubai (cyber)",
+    "team2": "Olympiacos SFP Pireus (cyber)",
+    "startTs": 1796101500,
+    "capturedAt": "2026-12-01 07:55:51",
+    "msOdds": {
+      "1": 7.78,
+      "2": 1.02
+    },
+    "resultTotalOdds": {
+      "2_under_yes@140.5": 1.825,
+      "2_over_yes@140.5": 2.525,
+      "2_under_yes@150.5": 1.29,
+      "2_over_yes@150.5": 5.27,
+      "2_under_yes@160.5": 1.1,
+      "2_under_no@140.5": 1.98,
+      "2_over_no@140.5": 1.448,
+      "2_under_no@150.5": 3.21,
+      "2_over_no@150.5": 1.085,
+      "2_under_no@160.5": 4.98
+    }
   }
 }
