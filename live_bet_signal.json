@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 22:53:52",
-  "timestamp": 1796154832.13,
+  "updated_at_tr": "2026-12-01 22:54:10",
+  "timestamp": 1796154850.82,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -18,32 +18,32 @@
     "home_team": "Indiana Pacers",
     "away_team": "Atlanta Hawks",
     "quarter": 3,
-    "elapsed_mins": 34.2,
+    "elapsed_mins": 34.6,
     "in_decision_window_35m": true,
     "is_barem_open": true,
     "current_score": "50-62",
     "score_gap": 12,
     "fav1_barem": "171-180",
-    "fav1_odd": 2.06,
+    "fav1_odd": 1.98,
     "fav2_barem": "161-170",
-    "fav2_odd": 3.52,
+    "fav2_odd": 3.63,
     "decision": "OYNA",
     "pick_type": "1. Favori",
     "target_barem": "171-180",
     "target_barem_tr": "171-180",
     "target_barem_en": "171-180",
     "target_t_id": 1840,
-    "target_odd": 2.06,
-    "min_acceptable_odd": 1.91,
+    "target_odd": 1.98,
+    "min_acceptable_odd": 1.83,
     "zone_type": "GOLDEN",
-    "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (2.06)",
+    "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.98)",
     "stakes": {
       "kasa_8000": 400,
       "kasa_10000": 500,
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-01 22:53:51"
+    "updated_at_tr": "2026-12-01 22:54:09"
   },
   "active_signals": [
     {
@@ -54,32 +54,32 @@
       "home_team": "Indiana Pacers",
       "away_team": "Atlanta Hawks",
       "quarter": 3,
-      "elapsed_mins": 34.2,
+      "elapsed_mins": 34.6,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "50-62",
       "score_gap": 12,
       "fav1_barem": "171-180",
-      "fav1_odd": 2.06,
+      "fav1_odd": 1.98,
       "fav2_barem": "161-170",
-      "fav2_odd": 3.52,
+      "fav2_odd": 3.63,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "171-180",
       "target_barem_tr": "171-180",
       "target_barem_en": "171-180",
       "target_t_id": 1840,
-      "target_odd": 2.06,
-      "min_acceptable_odd": 1.91,
+      "target_odd": 1.98,
+      "min_acceptable_odd": 1.83,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (2.06)",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.98)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 22:53:51"
+      "updated_at_tr": "2026-12-01 22:54:09"
     }
   ],
   "live_matches": [
@@ -91,32 +91,32 @@
       "home_team": "Indiana Pacers",
       "away_team": "Atlanta Hawks",
       "quarter": 3,
-      "elapsed_mins": 34.2,
+      "elapsed_mins": 34.6,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "50-62",
       "score_gap": 12,
       "fav1_barem": "171-180",
-      "fav1_odd": 2.06,
+      "fav1_odd": 1.98,
       "fav2_barem": "161-170",
-      "fav2_odd": 3.52,
+      "fav2_odd": 3.63,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "171-180",
       "target_barem_tr": "171-180",
       "target_barem_en": "171-180",
       "target_t_id": 1840,
-      "target_odd": 2.06,
-      "min_acceptable_odd": 1.91,
+      "target_odd": 1.98,
+      "min_acceptable_odd": 1.83,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (2.06)",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.98)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 22:53:51"
+      "updated_at_tr": "2026-12-01 22:54:09"
     },
     {
       "signal_id": "CB-775867189_35m",
@@ -151,7 +151,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 22:53:51"
+      "updated_at_tr": "2026-12-01 22:54:09"
     }
   ],
   "recent_history": [
@@ -168,8 +168,8 @@
       "target_barem": "171-180",
       "target_barem_tr": "171-180",
       "target_t_id": 1840,
-      "target_odd": 2.06,
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (2.06)",
+      "target_odd": 1.98,
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (1.98)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
