@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 17:31:14",
-  "timestamp": 1796135474.23,
+  "updated_at_tr": "2026-12-01 17:31:43",
+  "timestamp": 1796135503.63,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:31:13"
+      "updated_at_tr": "2026-12-01 17:31:42"
     },
     {
       "signal_id": "CB-775772321_35m",
@@ -56,12 +56,12 @@
       "home_team": "Golden State Warriors",
       "away_team": "Houston Rockets",
       "quarter": 5,
-      "elapsed_mins": 52.6,
+      "elapsed_mins": 52.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "115-114",
       "score_gap": 1,
-      "fav1_barem": "211-220",
+      "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:31:13"
+      "updated_at_tr": "2026-12-01 17:31:42"
     },
     {
       "signal_id": "CB-775789892_35m",
@@ -91,11 +91,11 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "New York Knicks",
       "quarter": 1,
-      "elapsed_mins": 8.3,
+      "elapsed_mins": 8.6,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "18-14",
-      "score_gap": 4,
+      "current_score": "20-14",
+      "score_gap": 6,
       "fav1_barem": "201-210",
       "fav1_odd": 3.87,
       "fav2_barem": "191-200",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 17:31:13"
+      "updated_at_tr": "2026-12-01 17:31:42"
     }
   ],
   "recent_history": [
@@ -126,15 +126,15 @@
       "raw_game_id": "775781256",
       "date": "2026-12-01",
       "game_name": "Atlanta Hawks vs Dallas Mavericks",
-      "current_score": "57-83",
-      "score_gap": 26,
+      "current_score": "57-85",
+      "score_gap": 28,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 201-210: 2.31)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 201-210: 2.26)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
