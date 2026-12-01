@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 04:29:21",
-  "timestamp": 1796088561.26,
+  "updated_at_tr": "2026-12-01 04:30:01",
+  "timestamp": 1796088601.01,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 04:29:20"
+      "updated_at_tr": "2026-12-01 04:30:00"
     },
     {
       "signal_id": "CB-775641380_35m",
@@ -56,10 +56,10 @@
       "home_team": "Miami Heat",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 42.9,
+      "elapsed_mins": 43.5,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "87-93",
+      "current_score": "89-95",
       "score_gap": 6,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 04:29:20"
+      "updated_at_tr": "2026-12-01 04:30:00"
     }
   ],
   "recent_history": [
