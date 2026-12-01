@@ -7822,5 +7822,41 @@
       "2_over_yes@180.5": 8.06,
       "2_over_no@180.5": 1.015
     }
+  },
+  "775858481": {
+    "id": "775858481",
+    "league": "euro",
+    "team1": "Dubai (cyber)",
+    "team2": "Panathinaikos (cyber)",
+    "startTs": 1796151900,
+    "capturedAt": "2026-12-01 21:55:36",
+    "msOdds": {
+      "1": 2.352,
+      "2": 1.51
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 7.3,
+      "1_over_yes@140.5": 3.44,
+      "1_under_yes@150.5": 4.25,
+      "1_over_yes@150.5": 5.02,
+      "1_under_yes@160.5": 3.104,
+      "1_under_no@140.5": 1.025,
+      "1_over_no@140.5": 1.256,
+      "1_under_no@150.5": 1.14,
+      "1_over_no@150.5": 1.096,
+      "1_under_no@160.5": 1.31,
+      "2_under_yes@140.5": 5.42,
+      "2_over_yes@140.5": 2.1,
+      "2_under_yes@150.5": 2.81,
+      "2_over_yes@150.5": 3.264,
+      "2_under_yes@160.5": 1.98,
+      "2_over_yes@160.5": 6.98,
+      "2_under_no@140.5": 1.08,
+      "2_over_no@140.5": 1.67,
+      "2_under_no@150.5": 1.37,
+      "2_over_no@150.5": 1.28,
+      "2_under_no@160.5": 1.83,
+      "2_over_no@160.5": 1.032
+    }
   }
 }
