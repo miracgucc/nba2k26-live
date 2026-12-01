@@ -6484,5 +6484,39 @@
       "2_under_no@210.5": 1.392,
       "2_over_no@210.5": 1.08
     }
+  },
+  "775720386": {
+    "id": "775720386",
+    "league": "euro",
+    "team1": "Olimpia Milano (cyber)",
+    "team2": "Paris (cyber)",
+    "startTs": 1796115900,
+    "capturedAt": "2026-12-01 11:55:26",
+    "msOdds": {
+      "1": 1.485,
+      "2": 2.42
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 5.57,
+      "1_over_yes@140.5": 2.025,
+      "1_under_yes@150.5": 3.136,
+      "1_over_yes@150.5": 2.816,
+      "1_under_yes@160.5": 2.056,
+      "1_over_yes@160.5": 5.36,
+      "1_under_no@140.5": 1.075,
+      "1_over_no@140.5": 1.72,
+      "1_under_no@150.5": 1.3,
+      "1_over_no@150.5": 1.368,
+      "1_under_no@160.5": 1.7,
+      "1_over_no@160.5": 1.08,
+      "2_over_yes@140.5": 3.24,
+      "2_under_yes@150.5": 4.92,
+      "2_over_yes@150.5": 4.57,
+      "2_under_yes@160.5": 3.34,
+      "2_over_no@140.5": 1.285,
+      "2_under_no@150.5": 1.1,
+      "2_over_no@150.5": 1.12,
+      "2_under_no@160.5": 1.27
+    }
   }
 }
