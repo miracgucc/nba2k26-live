@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 14:51:31",
-  "timestamp": 1796125891.87,
+  "updated_at_tr": "2026-12-01 14:51:59",
+  "timestamp": 1796125919.71,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,8 +21,8 @@
     "elapsed_mins": 35.3,
     "in_decision_window_35m": true,
     "is_barem_open": true,
-    "current_score": "76-67",
-    "score_gap": 9,
+    "current_score": "77-67",
+    "score_gap": 10,
     "fav1_barem": "191-200",
     "fav1_odd": 2.31,
     "fav2_barem": "201-210",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-01 14:51:30"
+    "updated_at_tr": "2026-12-01 14:51:58"
   },
   "active_signals": [
     {
@@ -57,8 +57,8 @@
       "elapsed_mins": 35.3,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "76-67",
-      "score_gap": 9,
+      "current_score": "77-67",
+      "score_gap": 10,
       "fav1_barem": "191-200",
       "fav1_odd": 2.31,
       "fav2_barem": "201-210",
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 14:51:30"
+      "updated_at_tr": "2026-12-01 14:51:58"
     }
   ],
   "live_matches": [
@@ -94,8 +94,8 @@
       "elapsed_mins": 35.3,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "76-67",
-      "score_gap": 9,
+      "current_score": "77-67",
+      "score_gap": 10,
       "fav1_barem": "191-200",
       "fav1_odd": 2.31,
       "fav2_barem": "201-210",
@@ -116,7 +116,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 14:51:30"
+      "updated_at_tr": "2026-12-01 14:51:58"
     },
     {
       "signal_id": "CB-775754135_35m",
@@ -126,11 +126,11 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Denver Nuggets",
       "quarter": 1,
-      "elapsed_mins": 8.2,
+      "elapsed_mins": 8.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "15-17",
-      "score_gap": 2,
+      "current_score": "17-17",
+      "score_gap": 0,
       "fav1_barem": "201-210",
       "fav1_odd": 3.75,
       "fav2_barem": "211-220",
@@ -151,7 +151,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 14:51:30"
+      "updated_at_tr": "2026-12-01 14:51:58"
     }
   ],
   "recent_history": [
@@ -161,8 +161,8 @@
       "raw_game_id": "775744695",
       "date": "2026-12-01",
       "game_name": "Indiana Pacers vs Detroit Pistons",
-      "current_score": "76-67",
-      "score_gap": 9,
+      "current_score": "77-67",
+      "score_gap": 10,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "191-200",
