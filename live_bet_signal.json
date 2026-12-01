@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 21:32:10",
-  "timestamp": 1796149930.54,
+  "updated_at_tr": "2026-12-01 21:32:34",
+  "timestamp": 1796149954.53,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Houston Rockets",
       "away_team": "Golden State Warriors",
       "quarter": 1,
-      "elapsed_mins": 8.0,
+      "elapsed_mins": 8.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "20-14",
-      "score_gap": 6,
+      "current_score": "22-14",
+      "score_gap": 8,
       "fav1_barem": "231+",
-      "fav1_odd": 2.5,
+      "fav1_odd": 2.55,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.76,
+      "fav2_odd": 3.6,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 2.50)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 2.55)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 21:32:09"
+      "updated_at_tr": "2026-12-01 21:32:33"
     },
     {
       "signal_id": "CB-775837257_35m",
@@ -56,15 +56,15 @@
       "home_team": "New York Knicks",
       "away_team": "Boston Celtics",
       "quarter": 3,
-      "elapsed_mins": 34.1,
+      "elapsed_mins": 34.2,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "60-74",
       "score_gap": 14,
       "fav1_barem": "191-200",
-      "fav1_odd": 2.3,
+      "fav1_odd": 2.29,
       "fav2_barem": "181-190",
-      "fav2_odd": 3.29,
+      "fav2_odd": 3.19,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.30)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.29)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 21:32:09"
+      "updated_at_tr": "2026-12-01 21:32:33"
     }
   ],
   "recent_history": [
@@ -99,7 +99,7 @@
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.30)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 191-200: 2.29)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
