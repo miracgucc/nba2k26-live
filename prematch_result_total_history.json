@@ -7720,5 +7720,37 @@
       "2_over_no@200.5": 2.06,
       "2_over_no@210.5": 1.97
     }
+  },
+  "775851294": {
+    "id": "775851294",
+    "league": "euro",
+    "team1": "Fenerbahce (cyber)",
+    "team2": "Baskonia (cyber)",
+    "startTs": 1796150100,
+    "capturedAt": "2026-12-01 21:25:29",
+    "msOdds": {
+      "1": 2.768,
+      "2": 1.38
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 6.92,
+      "1_over_yes@140.5": 4.44,
+      "1_under_yes@150.5": 3.97,
+      "1_under_yes@160.5": 3.096,
+      "1_under_no@140.5": 1.032,
+      "1_over_no@140.5": 1.13,
+      "1_under_no@150.5": 1.165,
+      "1_under_no@160.5": 1.31,
+      "2_under_yes@140.5": 2.704,
+      "2_over_yes@140.5": 2.81,
+      "2_under_yes@150.5": 1.936,
+      "2_over_yes@150.5": 5.09,
+      "2_under_yes@160.5": 1.568,
+      "2_under_no@140.5": 1.392,
+      "2_over_no@140.5": 1.368,
+      "2_under_no@150.5": 1.864,
+      "2_over_no@150.5": 1.095,
+      "2_under_no@160.5": 2.29
+    }
   }
 }
