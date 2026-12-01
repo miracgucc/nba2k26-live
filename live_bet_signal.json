@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 13:54:18",
-  "timestamp": 1796122458.27,
+  "updated_at_tr": "2026-12-01 13:55:01",
+  "timestamp": 1796122501.75,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,32 +21,32 @@
       "home_team": "Golden State Warriors",
       "away_team": "Oklahoma City Thunder",
       "quarter": 2,
-      "elapsed_mins": 22.3,
+      "elapsed_mins": 23.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "48-59",
-      "score_gap": 11,
+      "current_score": "48-63",
+      "score_gap": 15,
       "fav1_barem": "231+",
-      "fav1_odd": 1.97,
+      "fav1_odd": 2.07,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.19,
+      "fav2_odd": 3.07,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "231+",
       "target_barem_tr": "231 veya daha fazla",
       "target_barem_en": "231 or more",
       "target_t_id": 1846,
-      "target_odd": 1.97,
-      "min_acceptable_odd": 1.82,
+      "target_odd": 2.07,
+      "min_acceptable_odd": 1.92,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 231+ (1.97)",
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 231+ (2.07)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-01 13:54:17"
+      "updated_at_tr": "2026-12-01 13:55:00"
     },
     {
       "signal_id": "CB-775744695_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:54:17"
+      "updated_at_tr": "2026-12-01 13:55:00"
     },
     {
       "signal_id": "CB-775728228_35m",
@@ -91,7 +91,7 @@
       "home_team": "New York Knicks",
       "away_team": "Boston Celtics",
       "quarter": 4,
-      "elapsed_mins": 47.2,
+      "elapsed_mins": 47.4,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "108-111",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 13:54:17"
+      "updated_at_tr": "2026-12-01 13:55:00"
     }
   ],
   "recent_history": [
