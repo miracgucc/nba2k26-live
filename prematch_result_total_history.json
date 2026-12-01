@@ -5806,5 +5806,39 @@
       "2_over_no@200.5": 1.03,
       "2_under_no@210.5": 1.015
     }
+  },
+  "775663631": {
+    "id": "775663631",
+    "league": "euro",
+    "team1": "Maccabi Tel Aviv (cyber)",
+    "team2": "Hapoel Tel Aviv (cyber)",
+    "startTs": 1796094300,
+    "capturedAt": "2026-12-01 05:56:01",
+    "msOdds": {
+      "1": 2.005,
+      "2": 1.736
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 4.12,
+      "1_over_yes@140.5": 3.67,
+      "1_under_yes@150.5": 2.81,
+      "1_over_yes@150.5": 6.59,
+      "1_under_yes@160.5": 2.3,
+      "1_under_no@140.5": 1.15,
+      "1_over_no@140.5": 1.19,
+      "1_under_no@150.5": 1.37,
+      "1_over_no@150.5": 1.04,
+      "1_under_no@160.5": 1.56,
+      "2_under_yes@140.5": 3.18,
+      "2_over_yes@140.5": 3.65,
+      "2_under_yes@150.5": 2.296,
+      "2_over_yes@150.5": 6.87,
+      "2_under_yes@160.5": 1.98,
+      "2_under_no@140.5": 1.296,
+      "2_over_no@140.5": 1.195,
+      "2_under_no@150.5": 1.565,
+      "2_over_no@150.5": 1.035,
+      "2_under_no@160.5": 1.825
+    }
   }
 }
