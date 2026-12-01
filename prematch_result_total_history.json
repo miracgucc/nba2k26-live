@@ -6352,5 +6352,31 @@
       "2_under_no@210.5": 1.168,
       "2_over_no@210.5": 1.08
     }
+  },
+  "775708693": {
+    "id": "775708693",
+    "league": "euro",
+    "team1": "Valencia (cyber)",
+    "team2": "Olympiacos SFP Pireus (cyber)",
+    "startTs": 1796112300,
+    "capturedAt": "2026-12-01 10:55:36",
+    "msOdds": {
+      "1": 6.59,
+      "2": 1.04
+    },
+    "resultTotalOdds": {
+      "2_under_yes@140.5": 2.92,
+      "2_over_yes@140.5": 1.696,
+      "2_under_yes@150.5": 1.704,
+      "2_over_yes@150.5": 2.9,
+      "2_under_yes@160.5": 1.31,
+      "2_over_yes@160.5": 5.61,
+      "2_under_no@140.5": 1.344,
+      "2_over_no@140.5": 2.06,
+      "2_under_no@150.5": 2.05,
+      "2_over_no@150.5": 1.35,
+      "2_under_no@160.5": 3.1,
+      "2_over_no@160.5": 1.07
+    }
   }
 }
