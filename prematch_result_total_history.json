@@ -6208,5 +6208,41 @@
       "2_over_no@150.5": 1.075,
       "2_under_no@160.5": 2.03
     }
+  },
+  "775697062": {
+    "id": "775697062",
+    "league": "nba",
+    "team1": "Indiana Pacers (cyber)",
+    "team2": "Los Angeles Lakers (cyber)",
+    "startTs": 1796108400,
+    "capturedAt": "2026-12-01 09:50:31",
+    "msOdds": {
+      "1": 2.384,
+      "2": 1.5
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.448,
+      "1_over_yes@190.5": 2.635,
+      "1_over_yes@200.5": 3.275,
+      "1_under_yes@210.5": 4.41,
+      "1_over_yes@210.5": 4.95,
+      "1_over_no@180.5": 1.475,
+      "1_over_no@190.5": 1.415,
+      "1_over_no@200.5": 1.28,
+      "1_under_no@210.5": 1.13,
+      "1_over_no@210.5": 1.1,
+      "2_over_yes@180.5": 1.595,
+      "2_over_yes@190.5": 1.85,
+      "2_under_yes@200.5": 4.16,
+      "2_over_yes@200.5": 2.31,
+      "2_under_yes@210.5": 2.62,
+      "2_over_yes@210.5": 3.5,
+      "2_over_no@180.5": 2.225,
+      "2_over_no@190.5": 1.95,
+      "2_under_no@200.5": 1.15,
+      "2_over_no@200.5": 1.53,
+      "2_under_no@210.5": 1.42,
+      "2_over_no@210.5": 1.25
+    }
   }
 }
