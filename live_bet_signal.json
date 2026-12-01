@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-01 10:52:25",
-  "timestamp": 1796111545.79,
+  "updated_at_tr": "2026-12-01 10:53:04",
+  "timestamp": 1796111584.1,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Indiana Pacers",
       "away_team": "Los Angeles Lakers",
       "quarter": 3,
-      "elapsed_mins": 35.0,
+      "elapsed_mins": 35.5,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "62-91",
-      "score_gap": 29,
+      "current_score": "64-94",
+      "score_gap": 30,
       "fav1_barem": "201-210",
       "fav1_odd": 2.35,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.36,
+      "fav2_odd": 2.98,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 10:52:24"
+      "updated_at_tr": "2026-12-01 10:53:02"
     },
     {
       "signal_id": "CB-775704488_35m",
@@ -56,15 +56,15 @@
       "home_team": "New York Knicks",
       "away_team": "Los Angeles Clippers",
       "quarter": 1,
-      "elapsed_mins": 7.8,
+      "elapsed_mins": 8.5,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "8-24",
-      "score_gap": 16,
+      "current_score": "8-27",
+      "score_gap": 19,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.1,
-      "fav2_barem": "211-220",
-      "fav2_odd": 4.03,
+      "fav1_odd": 3.12,
+      "fav2_barem": "191-200",
+      "fav2_odd": 3.71,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.10)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.12)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-01 10:52:24"
+      "updated_at_tr": "2026-12-01 10:53:02"
     }
   ],
   "recent_history": [
@@ -91,8 +91,8 @@
       "raw_game_id": "775697062",
       "date": "2026-12-01",
       "game_name": "Indiana Pacers vs Los Angeles Lakers",
-      "current_score": "62-91",
-      "score_gap": 29,
+      "current_score": "64-94",
+      "score_gap": 30,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
