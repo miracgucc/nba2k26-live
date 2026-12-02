@@ -8566,5 +8566,39 @@
       "2_over_no@200.5": 1.29,
       "2_over_no@210.5": 1.256
     }
+  },
+  "775922874": {
+    "id": "775922874",
+    "league": "euro",
+    "team1": "KK Partizan (cyber)",
+    "team2": "Panathinaikos (cyber)",
+    "startTs": 1796171700,
+    "capturedAt": "2026-12-02 03:25:26",
+    "msOdds": {
+      "1": 2.685,
+      "2": 1.4
+    },
+    "resultTotalOdds": {
+      "1_over_yes@140.5": 3.4,
+      "1_under_yes@150.5": 6.18,
+      "1_over_yes@150.5": 4.56,
+      "1_under_yes@160.5": 3.88,
+      "1_over_yes@160.5": 8.1,
+      "1_over_no@140.5": 1.26,
+      "1_under_no@150.5": 1.055,
+      "1_over_no@150.5": 1.12,
+      "1_under_no@160.5": 1.17,
+      "1_over_no@160.5": 1.01,
+      "2_over_yes@140.5": 1.57,
+      "2_under_yes@150.5": 5.04,
+      "2_over_yes@150.5": 1.984,
+      "2_under_yes@160.5": 2.65,
+      "2_over_yes@160.5": 2.968,
+      "2_over_no@140.5": 2.288,
+      "2_under_no@150.5": 1.096,
+      "2_over_no@150.5": 1.82,
+      "2_under_no@160.5": 1.41,
+      "2_over_no@160.5": 1.336
+    }
   }
 }
