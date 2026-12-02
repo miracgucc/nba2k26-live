@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 08:25:17",
-  "timestamp": 1796189117.33,
+  "updated_at_tr": "2026-12-02 08:25:47",
+  "timestamp": 1796189147.51,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 2,
-      "elapsed_mins": 15.6,
+      "elapsed_mins": 16.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "35-26",
-      "score_gap": 9,
+      "current_score": "35-28",
+      "score_gap": 7,
       "fav1_barem": "211-220",
-      "fav1_odd": 3.17,
-      "fav2_barem": "221-230",
-      "fav2_odd": 4.04,
+      "fav1_odd": 3.15,
+      "fav2_barem": "201-210",
+      "fav2_odd": 4.13,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.17)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.15)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 08:25:16"
+      "updated_at_tr": "2026-12-02 08:25:46"
     },
     {
       "signal_id": "CB-775958020_35m",
@@ -56,11 +56,11 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 41.5,
+      "elapsed_mins": 42.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "90-87",
-      "score_gap": 3,
+      "current_score": "90-89",
+      "score_gap": 1,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 3 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 08:25:16"
+      "updated_at_tr": "2026-12-02 08:25:46"
     }
   ],
   "recent_history": [
