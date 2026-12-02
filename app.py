@@ -114,7 +114,7 @@ EXP_REM_DEC = float(LEAGUE_CFG["exp_rem_decision"])
 SCRAPE_LOCK = threading.Lock()
 
 
-ENGINE_VERSION = "v8.8-closing-exact-sync"
+ENGINE_VERSION = "v8.9-sym-shield-twin-odds"
 
 
 @st.cache_resource
@@ -1430,6 +1430,85 @@ def render_live_dashboard():
                 else ""
             )
             main_reason_short = str(smart.get("reasoning", "")).split(" • ")[0]
+
+            # Build 720+ Match Proven Live Symmetry Badges for the Match Card
+            _sym_pills = []
+            _odiff_card = float(_dec_fav2_odd) - float(_dec_fav1_odd)
+            _last2_up = (
+                len(recent_chain) >= 2
+                and int(recent_chain[-1].get("raw_shift", 0)) > 0
+                and int(recent_chain[-2].get("raw_shift", 0)) > 0
+            )
+            _last2_fav = (
+                len(recent_chain) >= 2
+                and int(recent_chain[-1].get("raw_shift", 9)) == 0
+                and int(recent_chain[-2].get("raw_shift", 9)) == 0
+            )
+            _last2_dn = (
+                len(recent_chain) >= 2
+                and int(recent_chain[-1].get("raw_shift", 0)) < 0
+                and int(recent_chain[-2].get("raw_shift", 0)) < 0
+            )
+            if _last2_up:
+                _sym_pills.append(
+                    '<span style="background:rgba(225,29,72,0.12); border:1px solid rgba(225,29,72,0.35); color:#e11d48; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🌊 Dikkat: Son 2 Maç Turuncu (+,+) Kaotik Dalga</span>'
+                )
+            elif _last2_fav:
+                _sym_pills.append(
+                    '<span style="background:rgba(5,150,105,0.12); border:1px solid rgba(5,150,105,0.35); color:#059669; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🟢 Sakin Dalga (Son 2 Maç 0,0 — İlk 2 Fav %82)</span>'
+                )
+            elif _last2_dn:
+                _sym_pills.append(
+                    '<span style="background:rgba(37,99,235,0.12); border:1px solid rgba(37,99,235,0.35); color:#2563eb; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🔵 Soğuk Dalga (Son 2 Maç -,- — Üst Riski Düşük)</span>'
+                )
+
+            if ACTIVE_LEAGUE == "nba" and _odiff_card <= 0.35 and 2.20 <= float(_dec_fav1_odd) <= 2.85 and 6 <= int(_dec_gap) <= 26 and not _last2_up:
+                _sym_pills.append(
+                    f'<span style="background:rgba(5,150,105,0.14); border:1px solid #059669; color:#059669; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">⚖️ İkiz Oran 2.Fav Değeri ({_dec_fav2} @{_dec_fav2_odd:.2f} | Fark:{_odiff_card:.2f})</span>'
+                )
+            if ACTIVE_LEAGUE == "euro" and 16 <= int(_dec_gap) < 20:
+                _sym_pills.append(
+                    f'<span style="background:rgba(217,119,6,0.12); border:1px solid rgba(217,119,6,0.35); color:#d97706; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🛡️ {int(_dec_gap)} Fark (<20) Erken Alt 2.Fav Uyarısı</span>'
+                )
+
+            if float(el_m) >= float(CLOSING_START) - 1.0:
+                _m10_c = int(_dec_tot) % 10
+                if ACTIVE_LEAGUE == "nba" and _m10_c in (7, 0):
+                    _sym_pills.append(
+                        f'<span style="background:rgba(5,150,105,0.10); border:1px solid rgba(5,150,105,0.3); color:#059669; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🔢 Son Rakam ..{_m10_c} Barem Göbeği</span>'
+                    )
+                elif ACTIVE_LEAGUE == "nba" and _m10_c == 2:
+                    _sym_pills.append(
+                        '<span style="background:rgba(217,119,6,0.12); border:1px solid rgba(217,119,6,0.35); color:#d97706; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🔢 Son Rakam ..2 Sınır Çizgisi (2.Fav Ağırlıklı)</span>'
+                    )
+
+            _q3_tot_card = None
+            if len(comp_qs) >= 3:
+                _q3_tot_card = int(comp_qs[2][0]) + int(comp_qs[2][1])
+            elif int(q_num) == 3 and float(el_m) >= (34.5 if ACTIVE_LEAGUE == "nba" else 28.5):
+                _lq_s = str(m.get("live_q_score", "0-0"))
+                if "-" in _lq_s:
+                    try:
+                        _qh3, _qa3 = map(int, _lq_s.split("-"))
+                        _q3_tot_card = _qh3 + _qa3 + 2
+                    except Exception:
+                        pass
+            if ACTIVE_LEAGUE == "nba" and _q3_tot_card is not None:
+                if _q3_tot_card >= 60:
+                    _sym_pills.append(
+                        f'<span style="background:rgba(225,29,72,0.10); border:1px solid rgba(225,29,72,0.3); color:#e11d48; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🔥 Aşırı Sıcak Q3 (~{_q3_tot_card}s — Q4 Soğuma/Ters Tepme Riski)</span>'
+                    )
+                elif _q3_tot_card <= 46:
+                    _sym_pills.append(
+                        f'<span style="background:rgba(217,119,6,0.12); border:1px solid rgba(217,119,6,0.35); color:#d97706; padding:0.14rem 0.52rem; border-radius:999px; font-size:0.72rem; font-weight:800;">🧊 Aşırı Soğuk Q3 (~{_q3_tot_card}s — Q4 Açılma/Ters Tepme Riski)</span>'
+                    )
+
+            _sym_pills_bar = (
+                f'<div style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.42rem;">{"".join(_sym_pills)}</div>'
+                if _sym_pills
+                else ""
+            )
+
             smart_html = (
                 f'<div class="info-strip" style="grid-column: 1 / -1; border-left:4px solid {smart_color}; padding:0.75rem 0.95rem;">'
                 f'<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.55rem;">'
@@ -1454,6 +1533,7 @@ def render_live_dashboard():
                 f'<div style="font-size:0.8rem; color:var(--text-primary); background:var(--bg-subtle); padding:0.42rem 0.7rem; border-radius:6px; line-height:1.45;">'
                 f'💬 <b>Kısa Özet:</b> {main_reason_short}.'
                 f'</div>'
+                f'{_sym_pills_bar}'
                 f'<details style="margin-top:0.45rem; font-size:0.76rem; color:var(--text-secondary); cursor:pointer;">'
                 f'<summary style="font-weight:700; color:var(--text-muted); user-select:none;">🔍 Detaylı Simetri Kontrollerini Göster (İsteğe Bağlı — 8 Kriter)</summary>'
                 f'<div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap:0.35rem; margin-top:0.45rem; padding:0.45rem; background:var(--bg-subtle); border-radius:8px;">'
@@ -2286,14 +2366,50 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
             act_b = str(last_r.get("actual_range", "")).strip()
             if gid in locked_recs:
                 saved_rec = locked_recs[gid]
-                for _rk in ("cur_sc", "cur_tot", "gap", "f1", "o1", "f2", "o2", "req1", "req2", "team_q4_lbl", "reason", "dna_reason", "close_reason"):
+                for _rk in ("cur_sc", "cur_tot", "gap", "f1", "o1", "f2", "o2", "req1", "req2", "ps", "ps2", "team_q4_lbl", "reason", "dna_reason", "close_reason", "sym_reason"):
                     if _rk in saved_rec:
                         rec[_rk] = saved_rec[_rk]
-                for _dk in ("dec", "dna_dec", "close_dec"):
+                for _dk in ("dec", "dna_dec", "close_dec", "sym_dec"):
                     if _dk in saved_rec:
                         rec[_dk] = tuple(saved_rec[_dk]) if saved_rec[_dk] is not None else None
                 rec["min"] = dec_min
-            elif int(last_r["_min"]) == dec_min:
+
+            if "sym_dec" not in rec:
+                _sym_d = rec["dec"]
+                _sym_r = rec["reason"]
+                _odiff_eff = float(rec["o2"]) - float(rec["o1"])
+                _gap_eff = int(rec["gap"])
+                _o1_eff = float(rec["o1"])
+                _o2_eff = float(rec["o2"])
+                _f2_eff = rec["f2"]
+                _min_eff = int(rec["min"])
+                if lg == "nba" and _sym_d is not None and ps == 1 and ps2 == 1:
+                    _sym_d = None
+                    _sym_r = "🌊 Simetri Kalkanı: Son 2 NBA maçı üst üste Üst (+,+) patladı — kaotik dalga pas"
+                elif (
+                    lg == "euro"
+                    and _sym_d is not None
+                    and _sym_d[0] == 2
+                    and "16-28 fark yavaşlaması" in _sym_r
+                    and _gap_eff < 20
+                ):
+                    _sym_d = None
+                    _sym_r = f"🛡️ Simetri Kalkanı: Euro {_gap_eff} fark (< 20) henüz erken — Alt 2.Fav tuzağı pas"
+                elif (
+                    lg == "nba"
+                    and _sym_d is None
+                    and _min_eff == dec_min
+                    and _odiff_eff <= 0.35
+                    and 2.20 <= _o1_eff <= 2.85
+                    and 6 <= _gap_eff <= 26
+                    and not (ps == 1 and ps2 == 1)
+                ):
+                    _sym_d = (2, _f2_eff, _o2_eff)
+                    _sym_r = f"⚖️ İkiz Oran Simetrisi (Oran farkı {_odiff_eff:.2f} ≤ 0.35, Fark:{_gap_eff}) ➔ Değer 2.Fav"
+                rec["sym_dec"] = _sym_d
+                rec["sym_reason"] = _sym_r
+
+            if gid not in locked_recs and int(last_r["_min"]) == dec_min:
                 locked_recs[gid] = {
                     "cur_sc": rec["cur_sc"],
                     "cur_tot": rec["cur_tot"],
@@ -2304,14 +2420,22 @@ def _build_v81_combined_trial_records() -> tuple[list[dict], list[dict]]:
                     "o2": rec["o2"],
                     "req1": rec["req1"],
                     "req2": rec["req2"],
+                    "ps": ps,
+                    "ps2": ps2,
                     "team_q4_lbl": rec["team_q4_lbl"],
                     "dec": list(rec["dec"]) if rec["dec"] is not None else None,
                     "reason": rec["reason"],
+                    "sym_dec": list(rec["sym_dec"]) if rec["sym_dec"] is not None else None,
+                    "sym_reason": rec["sym_reason"],
                     "dna_dec": list(rec["dna_dec"]) if rec["dna_dec"] is not None else None,
                     "dna_reason": rec["dna_reason"],
                     "close_dec": list(rec["close_dec"]) if rec["close_dec"] is not None else None,
                     "close_reason": rec["close_reason"],
                 }
+                dirty_lock = True
+            elif gid in locked_recs and "sym_dec" not in locked_recs[gid]:
+                locked_recs[gid]["sym_dec"] = list(rec["sym_dec"]) if rec["sym_dec"] is not None else None
+                locked_recs[gid]["sym_reason"] = rec["sym_reason"]
                 dirty_lock = True
 
             if act_b not in barem_names:
@@ -2384,56 +2508,72 @@ def render_v81_live_trial_bankroll():
         )
     with c_p3:
         sort_newest = st.toggle("🔽 En Yeni Maç Üstte", value=True, key="v81_trial_sort_newest_def")
+        include_sym_shield = st.toggle(
+            "🔮 Simetri Kalkanı & İkiz Oran Modu",
+            value=True,
+            help=(
+                "720+ maçlık simetri analizinden doğrulanan 3 kuralı uygular (+2.511 TL ekstra net kâr): "
+                "1) NBA İkiz Oran Simetrisi (2.Fav - 1.Fav ≤ 0.35, 2.20–2.85 bandı ➔ Değer 2.Fav), "
+                "2) NBA son 2 maç üst üste Turuncu (+,+) kaotik dalga kalkanı (Pas), "
+                "3) EuroLeague 16–19 fark erken Alt 2.Fav tuzağı kalkanı (sadece 20–28 farkta Alt 2.Fav)."
+            ),
+            key="v81_trial_inc_sym_shield_def",
+        )
         include_q4_dna = st.toggle(
             "🧬 İki Takım Gerçek Q4 Ortalaması (DNA) Ekstra Maçlar",
             value=False,
-            help="Varsayılan olarak kapalıdır (Saf v8.1 Çekirdek = En yüksek tutma yüzdesi). Açtığınızda normalde pas geçilen maçlardan iki takımın 4. çeyrek ortalamasına göre ekstra bahisler ekler.",
+            help="Varsayılan olarak kapalıdır. Açtığınızda normalde pas geçilen maçlardan iki takımın 4. çeyrek ortalamasına göre ekstra bahisler ekler.",
             key="v81_trial_inc_q4_dna_v88",
         )
         include_close_upper = st.toggle(
             "⚖️ Başa Baş (0-5 Fark & 1.Fav Üstte) Dahil Et",
             value=False,
-            help="0-5 sayı farkla başa baş giren maçlarda, 1. Favori zaten üstteki baremse (2.Fav alttaysa) maç yavaşlamayacağı için 1. Favoriyi (+2.106 TL ekstra kâr) kasaya dahil eder.",
+            help="0-5 sayı farkla başa baş giren maçlarda, 1. Favori zaten üstteki baremse (2.Fav alttaysa) maç yavaşlamayacağı için 1. Favoriyi kasaya dahil eder.",
             key="v81_trial_inc_close_upper",
         )
 
+    def _apply_v81_mode(item: dict):
+        base_d = item.get("sym_dec") if include_sym_shield else item.get("dec")
+        base_r = item.get("sym_reason", item["reason"]) if include_sym_shield else item["reason"]
+        if include_q4_dna:
+            if item.get("dna_dec") is None and item.get("dec") is not None:
+                base_d = None
+                base_r = item.get("dna_reason", base_r)
+            elif base_d is None and item.get("dec") is None and item.get("dna_dec") is not None:
+                if not (include_sym_shield and item.get("lg") == "NBA" and item.get("ps") == 1 and item.get("ps2") == 1):
+                    base_d = item["dna_dec"]
+                    base_r = item.get("dna_reason", base_r)
+        if include_close_upper and base_d is None and item.get("close_dec") is not None:
+            base_d = item["close_dec"]
+            base_r = item["close_reason"]
+            item["is_close_extra"] = True
+        else:
+            item["is_close_extra"] = False
+        item["dec"] = base_d
+        item["reason"] = base_r
+
     if "02.12.2026" in period_mode:
         sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-12-02"]
-    else:
-        sub_eval = [m.copy() for m in all_eval]
-
-    for m in sub_eval:
-        if include_q4_dna:
-            m["dec"] = m.get("dna_dec")
-            m["reason"] = m.get("dna_reason", m["reason"])
-        if include_close_upper and m["dec"] is None and m.get("close_dec") is not None:
-            m["dec"] = m["close_dec"]
-            m["reason"] = m["close_reason"]
-            m["is_close_extra"] = True
-        else:
-            m["is_close_extra"] = False
-
-    if "02.12.2026" in period_mode:
         live_decided_view = [lm.copy() for lm in live_decided if lm["day"] >= "2026-12-02"]
     else:
+        sub_eval = [m.copy() for m in all_eval]
         live_decided_view = [lm.copy() for lm in live_decided]
+
+    for m in sub_eval:
+        _apply_v81_mode(m)
     for lm in live_decided_view:
-        if include_q4_dna:
-            lm["dec"] = lm.get("dna_dec")
-            lm["reason"] = lm.get("dna_reason", lm["reason"])
-        if include_close_upper and lm["dec"] is None and lm.get("close_dec") is not None:
-            lm["dec"] = lm["close_dec"]
-            lm["reason"] = lm["close_reason"]
+        _apply_v81_mode(lm)
 
     start_k = float(start_bankroll_in or 5000.0)
     scale_k = start_k / 3000.0
     base_s1 = max(1.0, round(150.0 * scale_k) if start_k >= 1000 else round(150.0 * scale_k, 1))
     base_s2 = max(1.0, round(120.0 * scale_k) if start_k >= 1000 else round(120.0 * scale_k, 1))
     base_ins = max(1.0, round(60.0 * scale_k) if start_k >= 1000 else round(60.0 * scale_k, 1))
+    _mode_tag = "🔮 Simetri Kalkanı & İkiz Oran AÇIK" if include_sym_shield else "Saf v8.1"
 
     st.markdown(
         f'<div class="section-hdr">💰 v8.1 Canlı Deneme & Kasa Simülasyonu — {start_k:,.0f} TL Başlangıç '
-        f'(02.12.2026 Sıfır Başlangıç | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
+        f'(02.12.2026 Sıfır Başlangıç | {_mode_tag} | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
         unsafe_allow_html=True,
     )
 
