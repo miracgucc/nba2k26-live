@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 04:48:32",
-  "timestamp": 1796176112.62,
+  "updated_at_tr": "2026-12-02 04:49:02",
+  "timestamp": 1796176142.16,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Los Angeles Lakers",
       "away_team": "Denver Nuggets",
       "quarter": 3,
-      "elapsed_mins": 28.3,
+      "elapsed_mins": 28.8,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "51-66",
-      "score_gap": 15,
+      "current_score": "51-68",
+      "score_gap": 17,
       "fav1_barem": "201-210",
       "fav1_odd": 2.67,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.3,
+      "fav2_odd": 3.62,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 04:48:31"
+      "updated_at_tr": "2026-12-02 04:49:01"
     },
     {
       "signal_id": "CB-775933054_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 04:48:31"
+      "updated_at_tr": "2026-12-02 04:49:01"
     }
   ],
   "recent_history": [
