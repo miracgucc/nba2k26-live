@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 06:36:50",
-  "timestamp": 1796182610.93,
+  "updated_at_tr": "2026-12-02 06:37:20",
+  "timestamp": 1796182640.1,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 06:36:50"
+      "updated_at_tr": "2026-12-02 06:37:19"
     },
     {
       "signal_id": "CB-775940205_35m",
@@ -56,7 +56,7 @@
       "home_team": "Houston Rockets",
       "away_team": "Minnesota Timberwolves",
       "quarter": 4,
-      "elapsed_mins": 46.7,
+      "elapsed_mins": 46.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "100-99",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 06:36:50"
+      "updated_at_tr": "2026-12-02 06:37:19"
     },
     {
       "signal_id": "CB-775945805_35m",
@@ -91,7 +91,7 @@
       "home_team": "Indiana Pacers",
       "away_team": "Detroit Pistons",
       "quarter": 3,
-      "elapsed_mins": 24.5,
+      "elapsed_mins": 24.7,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "67-54",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 06:36:50"
+      "updated_at_tr": "2026-12-02 06:37:19"
     }
   ],
   "recent_history": [
