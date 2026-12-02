@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 07:03:21",
-  "timestamp": 1796184201.16,
+  "updated_at_tr": "2026-12-02 07:03:50",
+  "timestamp": 1796184230.24,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,13 +21,13 @@
       "home_team": "Denver Nuggets",
       "away_team": "New York Knicks",
       "quarter": 2,
-      "elapsed_mins": 15.5,
+      "elapsed_mins": 16.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "28-22",
-      "score_gap": 6,
+      "current_score": "28-24",
+      "score_gap": 4,
       "fav1_barem": "191-200",
-      "fav1_odd": 3.62,
+      "fav1_odd": 3.65,
       "fav2_barem": "201-210",
       "fav2_odd": 3.89,
       "decision": "PAS",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.62)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.65)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:03:19"
+      "updated_at_tr": "2026-12-02 07:03:49"
     },
     {
       "signal_id": "CB-775945805_35m",
@@ -56,11 +56,11 @@
       "home_team": "Indiana Pacers",
       "away_team": "Detroit Pistons",
       "quarter": 4,
-      "elapsed_mins": 40.2,
+      "elapsed_mins": 40.8,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "92-81",
-      "score_gap": 11,
+      "current_score": "94-81",
+      "score_gap": 13,
       "fav1_barem": "201-210",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:03:19"
+      "updated_at_tr": "2026-12-02 07:03:49"
     }
   ],
   "recent_history": [
