@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 16:15:23",
-  "timestamp": 1796217323.95,
+  "updated_at_tr": "2026-12-02 16:15:52",
+  "timestamp": 1796217352.54,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 16:15:22"
+      "updated_at_tr": "2026-12-02 16:15:51"
     },
     {
       "signal_id": "CB-776054062_35m",
@@ -56,15 +56,15 @@
       "home_team": "Los Angeles Clippers",
       "away_team": "Detroit Pistons",
       "quarter": 3,
-      "elapsed_mins": 33.9,
+      "elapsed_mins": 34.0,
       "in_decision_window_35m": true,
       "is_barem_open": true,
-      "current_score": "71-70",
-      "score_gap": 1,
+      "current_score": "72-72",
+      "score_gap": 0,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.43,
+      "fav1_odd": 2.5,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.16,
+      "fav2_odd": 3.36,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_CLUTCH",
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 16:15:22"
+      "updated_at_tr": "2026-12-02 16:15:51"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "776054062",
       "date": "2026-12-02",
       "game_name": "Los Angeles Clippers vs Detroit Pistons",
-      "current_score": "71-70",
-      "score_gap": 1,
+      "current_score": "72-72",
+      "score_gap": 0,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 1 Sayı Fark)",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
