@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 09:00:21",
-  "timestamp": 1796191221.41,
+  "updated_at_tr": "2026-12-02 09:01:00",
+  "timestamp": 1796191260.37,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -24,8 +24,8 @@
       "elapsed_mins": 11.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "27-30",
-      "score_gap": 3,
+      "current_score": "27-31",
+      "score_gap": 4,
       "fav1_barem": "231+",
       "fav1_odd": 1.64,
       "fav2_barem": "221-230",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:00:20"
+      "updated_at_tr": "2026-12-02 09:00:59"
     },
     {
       "signal_id": "CB-775963626_35m",
@@ -56,13 +56,13 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 4,
-      "elapsed_mins": 40.1,
+      "elapsed_mins": 40.5,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "98-96",
+      "current_score": "100-98",
       "score_gap": 2,
       "fav1_barem": "231+",
-      "fav1_odd": 0.0,
+      "fav1_odd": 1.01,
       "fav2_barem": "-",
       "fav2_odd": 0.0,
       "decision": "PAS",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:00:20"
+      "updated_at_tr": "2026-12-02 09:00:59"
     }
   ],
   "recent_history": [
