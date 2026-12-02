@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 17:42:55",
-  "timestamp": 1796222575.59,
+  "updated_at_tr": "2026-12-02 17:43:28",
+  "timestamp": 1796222608.55,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 2,
-      "elapsed_mins": 15.1,
+      "elapsed_mins": 15.5,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "29-25",
-      "score_gap": 4,
-      "fav1_barem": "181-190",
-      "fav1_odd": 3.62,
-      "fav2_barem": "191-200",
-      "fav2_odd": 4.01,
+      "current_score": "29-28",
+      "score_gap": 1,
+      "fav1_barem": "191-200",
+      "fav1_odd": 3.61,
+      "fav2_barem": "181-190",
+      "fav2_odd": 3.9,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 181-190: 3.62)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.61)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:42:54"
+      "updated_at_tr": "2026-12-02 17:43:27"
     },
     {
       "signal_id": "CB-776071854_35m",
@@ -56,11 +56,11 @@
       "home_team": "New York Knicks",
       "away_team": "Minnesota Timberwolves",
       "quarter": 4,
-      "elapsed_mins": 39.5,
+      "elapsed_mins": 40.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "83-72",
-      "score_gap": 11,
+      "current_score": "83-74",
+      "score_gap": 9,
       "fav1_barem": "191-200",
       "fav1_odd": 0.0,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:42:54"
+      "updated_at_tr": "2026-12-02 17:43:27"
     }
   ],
   "recent_history": [
