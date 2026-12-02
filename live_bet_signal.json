@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 10:05:46",
-  "timestamp": 1796195146.52,
+  "updated_at_tr": "2026-12-02 10:06:17",
+  "timestamp": 1796195177.94,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 10:05:45"
+      "updated_at_tr": "2026-12-02 10:06:16"
     },
     {
       "signal_id": "CB-775976504_35m",
@@ -56,15 +56,15 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
       "quarter": 3,
-      "elapsed_mins": 29.5,
+      "elapsed_mins": 29.9,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "57-63",
-      "score_gap": 6,
+      "current_score": "57-65",
+      "score_gap": 8,
       "fav1_barem": "191-200",
       "fav1_odd": 2.6,
       "fav2_barem": "201-210",
-      "fav2_odd": 2.94,
+      "fav2_odd": 2.98,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 10:05:45"
+      "updated_at_tr": "2026-12-02 10:06:16"
     }
   ],
   "recent_history": [
