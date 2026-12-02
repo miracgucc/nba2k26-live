@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 04:52:46",
-  "timestamp": 1796176366.57,
+  "updated_at_tr": "2026-12-02 04:53:17",
+  "timestamp": 1796176397.05,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -24,8 +24,8 @@
       "elapsed_mins": 32.1,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "57-74",
-      "score_gap": 17,
+      "current_score": "57-76",
+      "score_gap": 19,
       "fav1_barem": "201-210",
       "fav1_odd": 2.7,
       "fav2_barem": "191-200",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 04:52:45"
+      "updated_at_tr": "2026-12-02 04:53:16"
     },
     {
       "signal_id": "CB-775933054_35m",
@@ -56,15 +56,15 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 1,
-      "elapsed_mins": 7.8,
+      "elapsed_mins": 8.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "22-14",
       "score_gap": 8,
       "fav1_barem": "201-210",
-      "fav1_odd": 3.7,
+      "fav1_odd": 3.62,
       "fav2_barem": "191-200",
-      "fav2_odd": 4.44,
+      "fav2_odd": 3.83,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.70)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 201-210: 3.62)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 04:52:45"
+      "updated_at_tr": "2026-12-02 04:53:16"
     }
   ],
   "recent_history": [
@@ -91,8 +91,8 @@
       "raw_game_id": "775926638",
       "date": "2026-12-02",
       "game_name": "Los Angeles Lakers vs Denver Nuggets",
-      "current_score": "57-74",
-      "score_gap": 17,
+      "current_score": "57-76",
+      "score_gap": 19,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
