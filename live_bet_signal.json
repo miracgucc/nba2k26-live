@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 17:59:43",
-  "timestamp": 1796223583.88,
+  "updated_at_tr": "2026-12-02 18:00:16",
+  "timestamp": 1796223616.15,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 26.1,
+      "elapsed_mins": 26.2,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "56-35",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:59:42"
+      "updated_at_tr": "2026-12-02 18:00:15"
     },
     {
       "signal_id": "CB-776089289_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:59:42"
+      "updated_at_tr": "2026-12-02 18:00:15"
     }
   ],
   "recent_history": [
