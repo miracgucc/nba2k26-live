@@ -19,7 +19,7 @@ on:
 
 concurrency:
   group: nba2k26-24x7-live-scraper
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -32,6 +32,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -41,16 +43,41 @@ jobs:
       - name: Install Dependencies
         run: pip install pandas numpy requests
 
-      - name: Run Continuous 10-Minute Live Scraper Loop (Every 15-20s)
+      - name: Run Continuous 10-Minute Live Scraper Loop (Pushes to live-data branch)
         run: |
           git config --global user.name "NBA2K26-CloudBot"
           git config --global user.email "bot@nba2k26.local"
           python -c "
-          import shutil, os, json, time, subprocess, importlib, period_predictor, run_live_auto_scraper
+          import shutil, os, json, time, tempfile, subprocess, importlib, period_predictor, run_live_auto_scraper
           start_loop = time.time()
-          last_git_pull_ts = 0.0
+          last_git_pull_ts = time.time()
           last_git_push_ts = 0.0
+          last_tree_sha = ''
           cycle = 0
+          data_files_all = [
+              'cloud_symmetry_backup.csv',
+              'cloud_matches_backup.csv',
+              'cloud_nba2k27_symmetry_backup.csv',
+              'cloud_nba2k27_matches_backup.csv',
+              'cloud_euro_symmetry_backup.csv',
+              'cloud_euro_matches_backup.csv',
+              'live_bet_signal.json',
+              'prematch_result_total_history.json',
+          ]
+          # Load latest live-data branch files so zero rows are lost across runs
+          try:
+              r_fetch = subprocess.run(['git', 'fetch', '--depth', '1', 'origin', 'live-data'], timeout=15)
+              if r_fetch.returncode == 0:
+                  ls_out = subprocess.check_output(['git', 'ls-tree', '--name-only', 'FETCH_HEAD'], timeout=5).decode().splitlines()
+                  present = [f for f in data_files_all if f in ls_out]
+                  if present:
+                      subprocess.run(['git', 'checkout', 'FETCH_HEAD', '--'] + present, timeout=10)
+                      subprocess.run(['git', 'reset', 'HEAD'], timeout=5)
+          except Exception as e:
+              print('Initial live-data fetch info:', e)
+
+          code_sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], timeout=5).decode().strip()
+
           for src_f, dst_f in [
               ('cloud_symmetry_backup.csv', 'symmetry_analysis_log.csv'),
               ('cloud_matches_backup.csv', 'matches_data.csv'),
@@ -61,16 +88,19 @@ jobs:
           ]:
               if os.path.exists(src_f):
                   shutil.copyfile(src_f, dst_f)
+
           while time.time() - start_loop < 560:
               cycle += 1
               now_t = time.time()
               if now_t - last_git_pull_ts >= 90.0:
                   last_git_pull_ts = now_t
                   try:
-                      h_before = subprocess.check_output(['git', 'rev-parse', 'HEAD'], timeout=5).decode().strip()
-                      subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
-                      h_after = subprocess.check_output(['git', 'rev-parse', 'HEAD'], timeout=5).decode().strip()
-                      if h_after != h_before:
+                      subprocess.run(['git', 'fetch', '--depth', '1', 'origin', 'main'], timeout=15)
+                      h_after = subprocess.check_output(['git', 'rev-parse', 'FETCH_HEAD'], timeout=5).decode().strip()
+                      if h_after and h_after != code_sha:
+                          subprocess.run(['git', 'checkout', 'FETCH_HEAD', '--', 'period_predictor.py', 'run_live_auto_scraper.py'], timeout=10)
+                          subprocess.run(['git', 'reset', 'HEAD'], timeout=5)
+                          code_sha = h_after
                           saved_settle = dict(getattr(run_live_auto_scraper, '_LAST_SETTLE_TS', {}))
                           importlib.reload(period_predictor)
                           importlib.reload(run_live_auto_scraper)
@@ -95,21 +125,22 @@ jobs:
               is_urgent_close = int(poll_sec or 15) <= 5
               if (not is_urgent_close) or (time.time() - last_git_push_ts >= 14.0):
                   try:
-                      add_files = ['cloud_symmetry_backup.csv', 'cloud_matches_backup.csv', 'cloud_nba2k27_symmetry_backup.csv', 'cloud_nba2k27_matches_backup.csv', 'cloud_euro_symmetry_backup.csv', 'cloud_euro_matches_backup.csv', 'live_bet_signal.json']
-                      if os.path.exists('prematch_result_total_history.json'):
-                          add_files.append('prematch_result_total_history.json')
-                      subprocess.run(['git', 'add', '-f'] + add_files, timeout=10)
-                      subprocess.run(['git', 'checkout', '--', '.'], timeout=10)
-                      diff_res = subprocess.run(['git', 'diff', '--staged', '--quiet'])
-                      if diff_res.returncode != 0:
-                          subprocess.run(['git', 'commit', '-m', 'Cloud 24/7 live odds sync'], timeout=10)
-                          subprocess.run(['git', 'pull', '--rebase', '--autostash', 'origin', 'main'], timeout=15)
-                          subprocess.run(['git', 'push', 'origin', 'main'], timeout=15)
+                      idx_path = os.path.join(tempfile.gettempdir(), 'nba2k26_live_data.idx')
+                      if os.path.exists(idx_path):
+                          os.remove(idx_path)
+                      env_idx = os.environ.copy()
+                      env_idx['GIT_INDEX_FILE'] = idx_path
+                      add_files = [f for f in data_files_all if os.path.exists(f)]
+                      subprocess.run(['git', 'add', '-f'] + add_files, env=env_idx, timeout=10, check=True)
+                      tree_sha = subprocess.check_output(['git', 'write-tree'], env=env_idx, timeout=5).decode().strip()
+                      if tree_sha and tree_sha != last_tree_sha:
+                          cmt_sha = subprocess.check_output(['git', 'commit-tree', tree_sha, '-m', 'Cloud 24/7 live odds sync'], env=env_idx, timeout=5).decode().strip()
+                          subprocess.run(['git', 'push', '--force', 'origin', f'{cmt_sha}:refs/heads/live-data'], timeout=15, check=True)
+                          last_tree_sha = tree_sha
                           last_git_push_ts = time.time()
-                          last_git_pull_ts = last_git_push_ts
-                          print(f'[Cycle {cycle}] Pushed updated CSVs to GitHub!')
+                          print(f'[Cycle {cycle}] Pushed updated CSVs to live-data branch!')
                   except Exception as e:
-                      print('Git sync warning:', e)
+                      print('Git live-data sync warning:', e)
               wait_s = min(15, max(4, int(poll_sec or 15)))
               if time.time() - start_loop + wait_s >= 560:
                   break

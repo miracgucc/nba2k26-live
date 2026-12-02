@@ -2,7 +2,7 @@
 if(window.top!==window.self||document.getElementById("nba2k26-autopilot-panel"))return;
 const TG_TOK="__TG_TOKEN__";
 const DEFAULT_CID="1244842635";
-const CLOUD="https://raw.githubusercontent.com/miracgucc/nba2k26-live/main/live_bet_signal.json";
+const CLOUD="https://raw.githubusercontent.com/miracgucc/nba2k26-live/live-data/live_bet_signal.json";
 const BAREMS_NBA=["160_or_less","161-170","171-180","181-190","191-200","201-210","211-220","221-230","231+"];
 const MID_NBA={"160_or_less":155.5,"161-170":165.5,"171-180":175.5,"181-190":185.5,"191-200":195.5,"201-210":205.5,"211-220":215.5,"221-230":225.5,"231+":235.5};
 const PMAP_NBA={"160":"160_or_less","161.17":"161-170","171.18":"171-180","181.19":"181-190","191.2":"191-200","201.21":"201-210","211.22":"211-220","221.23":"221-230","231":"231+"};

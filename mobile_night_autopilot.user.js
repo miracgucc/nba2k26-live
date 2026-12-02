@@ -13,7 +13,7 @@
 (function () {
     'use strict';
 
-    const SIGNAL_URL = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/main/live_bet_signal.json";
+    const SIGNAL_URL = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/live-data/live_bet_signal.json";
     const STORAGE_KEY_PLAYED = "nba2k26_v71_played_signals";
     const STORAGE_KEY_ENABLED = "nba2k26_v71_autopilot_enabled";
     const STORAGE_KEY_MAX_BETS = "nba2k26_v71_max_night_bets";

@@ -257,27 +257,28 @@ def _read_csv_safe(path: str) -> pd.DataFrame:
 
 @st.cache_data(ttl=15, show_spinner=False)
 def _fetch_github_csv(filename: str) -> pd.DataFrame:
-    """Fetch latest cloud-bot CSV directly from GitHub Raw so Streamlit Cloud never freezes on stale deploys."""
-    try:
-        import io
-        import urllib.request
+    """Fetch latest cloud-bot CSV directly from GitHub Raw (live-data branch with main fallback) so Streamlit Cloud never freezes."""
+    import io
+    import urllib.request
 
-        bucket = int(time.time() // 15)
-        url = f"https://raw.githubusercontent.com/miracgucc/nba2k26-live/main/{filename}?cb={bucket}"
-        req = urllib.request.Request(
-            url,
-            headers={
-                "Cache-Control": "no-cache",
-                "Pragma": "no-cache",
-                "User-Agent": "Mozilla/5.0",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=6) as resp:
-            raw_text = resp.read().decode("utf-8")
-        if raw_text.strip():
-            return pd.read_csv(io.StringIO(raw_text))
-    except Exception:
-        pass
+    bucket = int(time.time() // 15)
+    for br in ("live-data", "main"):
+        try:
+            url = f"https://raw.githubusercontent.com/miracgucc/nba2k26-live/{br}/{filename}?cb={bucket}"
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "Cache-Control": "no-cache",
+                    "Pragma": "no-cache",
+                    "User-Agent": "Mozilla/5.0",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=5) as resp:
+                raw_text = resp.read().decode("utf-8")
+            if raw_text.strip():
+                return pd.read_csv(io.StringIO(raw_text))
+        except Exception:
+            continue
     return pd.DataFrame()
 
 
@@ -2880,16 +2881,20 @@ def _fetch_all_prematch_rt_live_feeds() -> dict:
 
 @st.cache_data(ttl=20, show_spinner=False)
 def _fetch_github_prematch_rt_history() -> dict:
-    try:
-        import urllib.request
-        url = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/main/prematch_result_total_history.json"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"})
-        with urllib.request.urlopen(req, timeout=4) as resp:
-            if resp.status == 200:
-                d = json.loads(resp.read().decode("utf-8", errors="ignore"))
-                return d if isinstance(d, dict) else {}
-    except Exception:
-        pass
+    import urllib.request
+
+    bucket = int(time.time() // 20)
+    for br in ("live-data", "main"):
+        try:
+            url = f"https://raw.githubusercontent.com/miracgucc/nba2k26-live/{br}/prematch_result_total_history.json?cb={bucket}"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"})
+            with urllib.request.urlopen(req, timeout=4) as resp:
+                if resp.status == 200:
+                    d = json.loads(resp.read().decode("utf-8", errors="ignore"))
+                    if isinstance(d, dict) and d:
+                        return d
+        except Exception:
+            continue
     return {}
 
 
