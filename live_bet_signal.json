@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 07:31:13",
-  "timestamp": 1796185873.52,
+  "updated_at_tr": "2026-12-02 07:31:43",
+  "timestamp": 1796185903.65,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:31:12"
+      "updated_at_tr": "2026-12-02 07:31:42"
     },
     {
       "signal_id": "CB-775958020_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:31:12"
+      "updated_at_tr": "2026-12-02 07:31:42"
     }
   ],
   "recent_history": [
@@ -91,15 +91,15 @@
       "raw_game_id": "775951999",
       "date": "2026-12-02",
       "game_name": "Denver Nuggets vs New York Knicks",
-      "current_score": "76-65",
-      "score_gap": 11,
+      "current_score": "78-68",
+      "score_gap": 10,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
       "target_barem_tr": "",
       "target_t_id": 0,
       "target_odd": 0.0,
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 211-220: 2.32)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.10–2.30 Beklenti Dışı — 211-220: 2.27)",
       "actual_score": "",
       "actual_range": "",
       "result": "BEKLIYOR"
