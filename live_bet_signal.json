@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 18:13:27",
-  "timestamp": 1796224407.44,
+  "updated_at_tr": "2026-12-02 18:13:49",
+  "timestamp": 1796224429.21,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -18,7 +18,7 @@
     "home_team": "Detroit Pistons",
     "away_team": "Miami Heat",
     "quarter": 3,
-    "elapsed_mins": 35.0,
+    "elapsed_mins": 35.1,
     "in_decision_window_35m": true,
     "is_barem_open": true,
     "current_score": "74-51",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-02 18:13:26"
+    "updated_at_tr": "2026-12-02 18:13:48"
   },
   "active_signals": [
     {
@@ -54,7 +54,7 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 35.0,
+      "elapsed_mins": 35.1,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "74-51",
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 18:13:26"
+      "updated_at_tr": "2026-12-02 18:13:48"
     }
   ],
   "live_matches": [
@@ -91,7 +91,7 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 35.0,
+      "elapsed_mins": 35.1,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "74-51",
@@ -116,7 +116,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 18:13:26"
+      "updated_at_tr": "2026-12-02 18:13:48"
     },
     {
       "signal_id": "CB-776089289_35m",
@@ -151,7 +151,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 18:13:26"
+      "updated_at_tr": "2026-12-02 18:13:48"
     }
   ],
   "recent_history": [
