@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 09:50:33",
-  "timestamp": 1796194233.66,
+  "updated_at_tr": "2026-12-02 09:51:03",
+  "timestamp": 1796194263.29,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:50:32"
+      "updated_at_tr": "2026-12-02 09:51:01"
     },
     {
       "signal_id": "CB-775970067_35m",
@@ -56,11 +56,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 4,
-      "elapsed_mins": 43.7,
+      "elapsed_mins": 44.2,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "110-104",
-      "score_gap": 6,
+      "current_score": "113-106",
+      "score_gap": 7,
       "fav1_barem": "231+",
       "fav1_odd": 1.01,
       "fav2_barem": "-",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:50:32"
+      "updated_at_tr": "2026-12-02 09:51:01"
     },
     {
       "signal_id": "CB-775976504_35m",
@@ -91,7 +91,7 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
       "quarter": 2,
-      "elapsed_mins": 19.5,
+      "elapsed_mins": 19.8,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "32-43",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:50:32"
+      "updated_at_tr": "2026-12-02 09:51:01"
     }
   ],
   "recent_history": [
