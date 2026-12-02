@@ -9124,5 +9124,39 @@
       "2_under_no@160.5": 1.65,
       "2_over_no@160.5": 1.01
     }
+  },
+  "775963626": {
+    "id": "775963626",
+    "league": "nba",
+    "team1": "Milwaukee Bucks (cyber)",
+    "team2": "Los Angeles Clippers (cyber)",
+    "startTs": 1796187600,
+    "capturedAt": "2026-12-02 07:50:16",
+    "msOdds": {
+      "1": 1.456,
+      "2": 2.496
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.47,
+      "1_over_yes@190.5": 1.52,
+      "1_over_yes@200.5": 1.704,
+      "1_under_yes@210.5": 4.78,
+      "1_over_yes@210.5": 2.1,
+      "1_over_no@180.5": 2.46,
+      "1_over_no@190.5": 2.325,
+      "1_over_no@200.5": 2.048,
+      "1_under_no@210.5": 1.11,
+      "1_over_no@210.5": 1.67,
+      "2_over_yes@180.5": 2.53,
+      "2_over_yes@190.5": 2.656,
+      "2_over_yes@200.5": 3.0,
+      "2_under_yes@210.5": 6.17,
+      "2_over_yes@210.5": 4.04,
+      "2_over_no@180.5": 1.448,
+      "2_over_no@190.5": 1.41,
+      "2_over_no@200.5": 1.325,
+      "2_under_no@210.5": 1.056,
+      "2_over_no@210.5": 1.16
+    }
   }
 }
