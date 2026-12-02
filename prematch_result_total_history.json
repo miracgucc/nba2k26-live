@@ -8498,5 +8498,73 @@
       "2_over_no@150.5": 1.11,
       "2_under_no@160.5": 1.525
     }
+  },
+  "775920492": {
+    "id": "775920492",
+    "league": "nba",
+    "team1": "Detroit Pistons (cyber)",
+    "team2": "Minnesota Timberwolves (cyber)",
+    "startTs": 1796170800,
+    "capturedAt": "2026-12-02 03:10:34",
+    "msOdds": {
+      "1": 2.33,
+      "2": 1.52
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.392,
+      "1_over_yes@190.5": 2.6,
+      "1_over_yes@200.5": 3.095,
+      "1_under_yes@210.5": 5.11,
+      "1_over_yes@210.5": 4.11,
+      "1_over_no@180.5": 1.496,
+      "1_over_no@190.5": 1.425,
+      "1_over_no@200.5": 1.31,
+      "1_under_no@210.5": 1.09,
+      "1_over_no@210.5": 1.152,
+      "2_over_yes@180.5": 1.63,
+      "2_over_yes@190.5": 1.9,
+      "2_under_yes@200.5": 3.98,
+      "2_over_yes@200.5": 2.43,
+      "2_under_yes@210.5": 2.384,
+      "2_over_yes@210.5": 4.11,
+      "2_over_no@180.5": 2.16,
+      "2_over_no@190.5": 1.9,
+      "2_under_no@200.5": 1.165,
+      "2_over_no@200.5": 1.48,
+      "2_under_no@210.5": 1.5,
+      "2_over_no@210.5": 1.15
+    }
+  },
+  "775920502": {
+    "id": "775920502",
+    "league": "nba2k27",
+    "team1": "Portland Trail Blazers (cyber)",
+    "team2": "Los Angeles Lakers (cyber)",
+    "startTs": 1796170800,
+    "capturedAt": "2026-12-02 03:10:39",
+    "msOdds": {
+      "1": 1.31,
+      "2": 3.085
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.315,
+      "1_over_yes@190.5": 1.336,
+      "1_over_yes@200.5": 1.395,
+      "1_under_yes@210.5": 8.21,
+      "1_over_yes@210.5": 1.57,
+      "1_over_no@180.5": 3.056,
+      "1_over_no@190.5": 2.96,
+      "1_over_no@200.5": 2.696,
+      "1_under_no@210.5": 1.01,
+      "1_over_no@210.5": 2.28,
+      "2_over_yes@180.5": 3.09,
+      "2_over_yes@190.5": 3.11,
+      "2_over_yes@200.5": 3.2,
+      "2_over_yes@210.5": 3.44,
+      "2_over_no@180.5": 1.31,
+      "2_over_no@190.5": 1.304,
+      "2_over_no@200.5": 1.29,
+      "2_over_no@210.5": 1.256
+    }
   }
 }
