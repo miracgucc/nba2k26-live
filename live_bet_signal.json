@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 09:40:53",
-  "timestamp": 1796193653.25,
+  "updated_at_tr": "2026-12-02 09:41:14",
+  "timestamp": 1796193674.47,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 3,
-      "elapsed_mins": 35.8,
-      "in_decision_window_35m": true,
-      "is_barem_open": true,
-      "current_score": "88-96",
-      "score_gap": 8,
+      "elapsed_mins": 36.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "91-96",
+      "score_gap": 5,
       "fav1_barem": "231+",
       "fav1_odd": 1.01,
       "fav2_barem": "221-230",
@@ -38,15 +38,15 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 1.01)",
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 5 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:40:48"
+      "updated_at_tr": "2026-12-02 09:41:09"
     },
     {
       "signal_id": "CB-775976504_35m",
@@ -56,15 +56,15 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
       "quarter": 2,
-      "elapsed_mins": 13.5,
+      "elapsed_mins": 13.7,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "18-31",
-      "score_gap": 13,
+      "current_score": "18-33",
+      "score_gap": 15,
       "fav1_barem": "191-200",
-      "fav1_odd": 2.96,
+      "fav1_odd": 3.02,
       "fav2_barem": "181-190",
-      "fav2_odd": 3.82,
+      "fav2_odd": 3.6,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -74,14 +74,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 2.96)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 191-200: 3.02)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:40:48"
+      "updated_at_tr": "2026-12-02 09:41:09"
     }
   ],
   "recent_history": [
