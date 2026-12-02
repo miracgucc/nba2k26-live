@@ -10266,5 +10266,43 @@
       "2_over_no@150.5": 1.032,
       "2_under_no@160.5": 1.336
     }
+  },
+  "776071854": {
+    "id": "776071854",
+    "league": "nba",
+    "team1": "New York Knicks (cyber)",
+    "team2": "Minnesota Timberwolves (cyber)",
+    "startTs": 1796218800,
+    "capturedAt": "2026-12-02 16:30:26",
+    "msOdds": {
+      "1": 2.0,
+      "2": 1.81
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 2.09,
+      "1_over_yes@190.5": 2.39,
+      "1_under_yes@200.5": 4.88,
+      "1_over_yes@200.5": 3.17,
+      "1_under_yes@210.5": 3.104,
+      "1_over_yes@210.5": 5.04,
+      "1_over_no@180.5": 1.675,
+      "1_over_no@190.5": 1.496,
+      "1_under_no@200.5": 1.104,
+      "1_over_no@200.5": 1.296,
+      "1_under_no@210.5": 1.31,
+      "1_over_no@210.5": 1.096,
+      "2_over_yes@180.5": 1.91,
+      "2_over_yes@190.5": 2.08,
+      "2_under_yes@200.5": 5.82,
+      "2_over_yes@200.5": 2.485,
+      "2_under_yes@210.5": 3.256,
+      "2_over_yes@210.5": 3.71,
+      "2_over_no@180.5": 1.89,
+      "2_over_no@190.5": 1.68,
+      "2_under_no@200.5": 1.064,
+      "2_over_no@200.5": 1.46,
+      "2_under_no@210.5": 1.285,
+      "2_over_no@210.5": 1.19
+    }
   }
 }
