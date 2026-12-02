@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 17:49:40",
-  "timestamp": 1796222980.83,
+  "updated_at_tr": "2026-12-02 17:50:20",
+  "timestamp": 1796223020.27,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 2,
-      "elapsed_mins": 20.5,
+      "elapsed_mins": 21.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "40-33",
-      "score_gap": 7,
+      "current_score": "42-33",
+      "score_gap": 9,
       "fav1_barem": "171-180",
       "fav1_odd": 3.33,
       "fav2_barem": "181-190",
@@ -46,7 +46,42 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:49:39"
+      "updated_at_tr": "2026-12-02 17:50:19"
+    },
+    {
+      "signal_id": "CB-776089289_35m",
+      "game_id": "CB-776089289",
+      "raw_game_id": "776089289",
+      "game_name": "Los Angeles Clippers vs Houston Rockets",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "quarter": 1,
+      "elapsed_mins": 0.0,
+      "in_decision_window_35m": false,
+      "is_barem_open": false,
+      "current_score": "0-0",
+      "score_gap": 0,
+      "fav1_barem": "-",
+      "fav1_odd": 0.0,
+      "fav2_barem": "-",
+      "fav2_odd": 0.0,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_barem_en": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "min_acceptable_odd": 0.0,
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 0 Sayı Fark)",
+      "stakes": {
+        "kasa_8000": 0,
+        "kasa_10000": 0,
+        "kasa_15000": 0,
+        "kasa_20000": 0
+      },
+      "updated_at_tr": "2026-12-02 17:50:19"
     },
     {
       "signal_id": "CB-776071854_35m",
@@ -81,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:49:39"
+      "updated_at_tr": "2026-12-02 17:50:19"
     }
   ],
   "recent_history": [
