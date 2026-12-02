@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 18:07:20",
-  "timestamp": 1796224040.96,
+  "updated_at_tr": "2026-12-02 18:08:09",
+  "timestamp": 1796224089.48,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 18:07:20"
+      "updated_at_tr": "2026-12-02 18:08:08"
     },
     {
       "signal_id": "CB-776089289_35m",
@@ -81,10 +81,29 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 18:07:20"
+      "updated_at_tr": "2026-12-02 18:08:08"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-776080814_35m",
+      "game_id": "CB-776080814",
+      "raw_game_id": "776080814",
+      "date": "2026-12-02",
+      "game_name": "Detroit Pistons vs Miami Heat",
+      "current_score": "70-46",
+      "score_gap": 24,
+      "decision": "OYNA",
+      "pick_type": "1. Favori",
+      "target_barem": "171-180",
+      "target_barem_tr": "171-180",
+      "target_t_id": 1840,
+      "target_odd": 2.09,
+      "zone_badge": "💎 NBA ALTIN TEK FAVORİ: 171-180 (2.09)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-776071854_35m",
       "game_id": "CB-776071854",
@@ -406,25 +425,6 @@
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 2.57)",
       "actual_score": "119-103",
       "actual_range": "221-230",
-      "result": "PAS"
-    },
-    {
-      "signal_id": "CB-775940205_35m",
-      "game_id": "CB-775940205",
-      "raw_game_id": "775940205",
-      "date": "2026-12-02",
-      "game_name": "Houston Rockets vs Minnesota Timberwolves",
-      "current_score": "77-73",
-      "score_gap": 4,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 4 Sayı Fark)",
-      "actual_score": "106-102",
-      "actual_range": "201-210",
       "result": "PAS"
     }
   ]
