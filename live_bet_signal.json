@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 08:32:09",
-  "timestamp": 1796189529.33,
+  "updated_at_tr": "2026-12-02 08:32:42",
+  "timestamp": 1796189562.42,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 08:32:07"
+      "updated_at_tr": "2026-12-02 08:32:41"
     },
     {
       "signal_id": "CB-775963626_35m",
@@ -56,10 +56,10 @@
       "home_team": "Milwaukee Bucks",
       "away_team": "Los Angeles Clippers",
       "quarter": 2,
-      "elapsed_mins": 19.9,
+      "elapsed_mins": 20.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "41-46",
+      "current_score": "43-48",
       "score_gap": 5,
       "fav1_barem": "211-220",
       "fav1_odd": 3.16,
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 08:32:07"
+      "updated_at_tr": "2026-12-02 08:32:41"
     },
     {
       "signal_id": "CB-775958020_35m",
@@ -91,10 +91,10 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Dallas Mavericks",
       "quarter": 4,
-      "elapsed_mins": 46.2,
+      "elapsed_mins": 46.6,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "105-98",
+      "current_score": "107-100",
       "score_gap": 7,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 08:32:07"
+      "updated_at_tr": "2026-12-02 08:32:41"
     }
   ],
   "recent_history": [
