@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 12:11:33",
-  "timestamp": 1796202693.41,
+  "updated_at_tr": "2026-12-02 12:12:07",
+  "timestamp": 1796202727.66,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 12:11:32"
+      "updated_at_tr": "2026-12-02 12:12:06"
     },
     {
       "signal_id": "CB-775998371_35m",
@@ -56,15 +56,15 @@
       "home_team": "Houston Rockets",
       "away_team": "Oklahoma City Thunder",
       "quarter": 3,
-      "elapsed_mins": 31.7,
+      "elapsed_mins": 32.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "71-78",
-      "score_gap": 7,
+      "current_score": "76-78",
+      "score_gap": 2,
       "fav1_barem": "221-230",
-      "fav1_odd": 2.58,
-      "fav2_barem": "211-220",
-      "fav2_odd": 3.25,
+      "fav1_odd": 2.35,
+      "fav2_barem": "231+",
+      "fav2_odd": 2.46,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -73,18 +73,37 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 221-230: 2.58)",
+      "zone_type": "PASS_CLUTCH",
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 12:11:32"
+      "updated_at_tr": "2026-12-02 12:12:06"
     }
   ],
   "recent_history": [
+    {
+      "signal_id": "CB-775998371_35m",
+      "game_id": "CB-775998371",
+      "raw_game_id": "775998371",
+      "date": "2026-12-02",
+      "game_name": "Houston Rockets vs Oklahoma City Thunder",
+      "current_score": "76-78",
+      "score_gap": 2,
+      "decision": "PAS",
+      "pick_type": "PAS",
+      "target_barem": "",
+      "target_barem_tr": "",
+      "target_t_id": 0,
+      "target_odd": 0.0,
+      "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 2 Sayı Fark)",
+      "actual_score": "",
+      "actual_range": "",
+      "result": "BEKLIYOR"
+    },
     {
       "signal_id": "CB-775990704_35m",
       "game_id": "CB-775990704",
@@ -407,25 +426,6 @@
       "actual_score": "107-99",
       "actual_range": "201-210",
       "result": "PAS"
-    },
-    {
-      "signal_id": "CB-775879283_35m",
-      "game_id": "CB-775879283",
-      "raw_game_id": "775879283",
-      "date": "2026-12-02",
-      "game_name": "Detroit Pistons vs Miami Heat",
-      "current_score": "69-75",
-      "score_gap": 6,
-      "decision": "OYNA",
-      "pick_type": "1. Favori",
-      "target_barem": "191-200",
-      "target_barem_tr": "191-200",
-      "target_t_id": 1842,
-      "target_odd": 2.33,
-      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 191-200 (2.33)",
-      "actual_score": "95-94",
-      "actual_range": "181-190",
-      "result": "YATTI"
     }
   ]
 }
