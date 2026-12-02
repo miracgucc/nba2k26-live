@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 06:55:03",
-  "timestamp": 1796183703.29,
+  "updated_at_tr": "2026-12-02 06:55:27",
+  "timestamp": 1796183727.27,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -18,7 +18,7 @@
     "home_team": "Indiana Pacers",
     "away_team": "Detroit Pistons",
     "quarter": 3,
-    "elapsed_mins": 34.5,
+    "elapsed_mins": 34.7,
     "in_decision_window_35m": true,
     "is_barem_open": true,
     "current_score": "84-75",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-02 06:55:02"
+    "updated_at_tr": "2026-12-02 06:55:22"
   },
   "active_signals": [
     {
@@ -54,7 +54,7 @@
       "home_team": "Indiana Pacers",
       "away_team": "Detroit Pistons",
       "quarter": 3,
-      "elapsed_mins": 34.5,
+      "elapsed_mins": 34.7,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "84-75",
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 06:55:02"
+      "updated_at_tr": "2026-12-02 06:55:22"
     }
   ],
   "live_matches": [
@@ -91,7 +91,7 @@
       "home_team": "Denver Nuggets",
       "away_team": "New York Knicks",
       "quarter": 1,
-      "elapsed_mins": 10.2,
+      "elapsed_mins": 10.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "25-14",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 06:55:02"
+      "updated_at_tr": "2026-12-02 06:55:22"
     },
     {
       "signal_id": "CB-775945805_35m",
@@ -126,7 +126,7 @@
       "home_team": "Indiana Pacers",
       "away_team": "Detroit Pistons",
       "quarter": 3,
-      "elapsed_mins": 34.5,
+      "elapsed_mins": 34.7,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "84-75",
@@ -151,7 +151,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 06:55:02"
+      "updated_at_tr": "2026-12-02 06:55:22"
     }
   ],
   "recent_history": [
