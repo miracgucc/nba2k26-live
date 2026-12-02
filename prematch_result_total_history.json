@@ -9484,5 +9484,35 @@
       "2_under_no@160.5": 3.096,
       "2_over_no@160.5": 1.04
     }
+  },
+  "775989848": {
+    "id": "775989848",
+    "league": "euro",
+    "team1": "Virtus Bologna (cyber)",
+    "team2": "Fenerbahce (cyber)",
+    "startTs": 1796196900,
+    "capturedAt": "2026-12-02 10:25:17",
+    "msOdds": {
+      "1": 1.96,
+      "2": 1.845
+    },
+    "resultTotalOdds": {
+      "1_under_yes@140.5": 2.92,
+      "1_over_yes@140.5": 5.31,
+      "1_under_yes@150.5": 2.23,
+      "1_under_yes@160.5": 2.03,
+      "1_under_no@140.5": 1.344,
+      "1_over_no@140.5": 1.085,
+      "1_under_no@150.5": 1.595,
+      "1_under_no@160.5": 1.784,
+      "2_under_yes@140.5": 2.61,
+      "2_over_yes@140.5": 5.52,
+      "2_under_yes@150.5": 2.05,
+      "2_under_yes@160.5": 1.904,
+      "2_under_no@140.5": 1.42,
+      "2_over_no@140.5": 1.075,
+      "2_under_no@150.5": 1.7,
+      "2_under_no@160.5": 1.896
+    }
   }
 }
