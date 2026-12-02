@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 09:43:12",
-  "timestamp": 1796193792.9,
+  "updated_at_tr": "2026-12-02 09:43:43",
+  "timestamp": 1796193823.91,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,7 +21,7 @@
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
       "quarter": 4,
-      "elapsed_mins": 37.5,
+      "elapsed_mins": 38.0,
       "in_decision_window_35m": false,
       "is_barem_open": false,
       "current_score": "94-96",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:43:11"
+      "updated_at_tr": "2026-12-02 09:43:42"
     },
     {
       "signal_id": "CB-775976504_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:43:11"
+      "updated_at_tr": "2026-12-02 09:43:42"
     }
   ],
   "recent_history": [
