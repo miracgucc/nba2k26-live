@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 17:57:37",
-  "timestamp": 1796223457.5,
+  "updated_at_tr": "2026-12-02 17:58:21",
+  "timestamp": 1796223501.03,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,15 +21,15 @@
       "home_team": "Detroit Pistons",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 24.0,
+      "elapsed_mins": 24.7,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "52-35",
-      "score_gap": 17,
+      "current_score": "54-35",
+      "score_gap": 19,
       "fav1_barem": "171-180",
-      "fav1_odd": 2.95,
+      "fav1_odd": 2.68,
       "fav2_barem": "181-190",
-      "fav2_odd": 3.1,
+      "fav2_odd": 3.34,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,14 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 171-180: 2.95)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 171-180: 2.68)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:57:36"
+      "updated_at_tr": "2026-12-02 17:58:20"
     },
     {
       "signal_id": "CB-776089289_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 17:57:36"
+      "updated_at_tr": "2026-12-02 17:58:20"
     }
   ],
   "recent_history": [
