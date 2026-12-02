@@ -1,13 +1,13 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 09:57:55",
-  "timestamp": 1796194675.6,
+  "updated_at_tr": "2026-12-02 09:58:38",
+  "timestamp": 1796194718.89,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
-    "prev_shift": -1,
-    "prev2_shift": 0
+    "prev_shift": 1,
+    "prev2_shift": -1
   },
   "has_active_play_signal": false,
   "current_play_signal": null,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:57:54"
+      "updated_at_tr": "2026-12-02 09:58:37"
     },
     {
       "signal_id": "CB-775970067_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:57:54"
+      "updated_at_tr": "2026-12-02 09:58:37"
     },
     {
       "signal_id": "CB-775976504_35m",
@@ -91,10 +91,10 @@
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
       "quarter": 2,
-      "elapsed_mins": 23.6,
+      "elapsed_mins": 24.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "43-53",
+      "current_score": "45-55",
       "score_gap": 10,
       "fav1_barem": "191-200",
       "fav1_odd": 2.81,
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 09:57:54"
+      "updated_at_tr": "2026-12-02 09:58:37"
     }
   ],
   "recent_history": [
@@ -135,9 +135,9 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 221-230: 16.00)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "123-114",
+      "actual_range": "231+",
+      "result": "PAS"
     },
     {
       "signal_id": "CB-775963626_35m",
