@@ -1,12 +1,12 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 14:34:00",
-  "timestamp": 1796211240.68,
+  "updated_at_tr": "2026-12-02 14:34:37",
+  "timestamp": 1796211277.8,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
   "chain_state": {
-    "prev_shift": -1,
+    "prev_shift": 1,
     "prev2_shift": -1
   },
   "has_active_play_signal": false,
@@ -21,15 +21,15 @@
       "home_team": "Golden State Warriors",
       "away_team": "Houston Rockets",
       "quarter": 2,
-      "elapsed_mins": 22.0,
+      "elapsed_mins": 22.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "48-48",
-      "score_gap": 0,
+      "current_score": "48-49",
+      "score_gap": 1,
       "fav1_barem": "231+",
-      "fav1_odd": 2.42,
+      "fav1_odd": 2.54,
       "fav2_barem": "221-230",
-      "fav2_odd": 3.48,
+      "fav2_odd": 3.5,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -39,49 +39,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (2.30–2.50 Riskli Kırılım — 231+: 2.42)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 231+: 2.54)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 14:33:59"
-    },
-    {
-      "signal_id": "CB-776025055_35m",
-      "game_id": "CB-776025055",
-      "raw_game_id": "776025055",
-      "game_name": "Los Angeles Lakers vs Denver Nuggets",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Denver Nuggets",
-      "quarter": 4,
-      "elapsed_mins": 48.0,
-      "in_decision_window_35m": false,
-      "is_barem_open": false,
-      "current_score": "94-107",
-      "score_gap": 13,
-      "fav1_barem": "201-210",
-      "fav1_odd": 0.0,
-      "fav2_barem": "-",
-      "fav2_odd": 0.0,
-      "decision": "PAS",
-      "pick_type": "PAS",
-      "target_barem": "",
-      "target_barem_tr": "",
-      "target_barem_en": "",
-      "target_t_id": 0,
-      "target_odd": 0.0,
-      "min_acceptable_odd": 0.0,
-      "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⏳ Oran Bekleniyor",
-      "stakes": {
-        "kasa_8000": 0,
-        "kasa_10000": 0,
-        "kasa_15000": 0,
-        "kasa_20000": 0
-      },
-      "updated_at_tr": "2026-12-02 14:33:59"
+      "updated_at_tr": "2026-12-02 14:34:36"
     },
     {
       "signal_id": "CB-776044361_35m",
@@ -116,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 14:33:59"
+      "updated_at_tr": "2026-12-02 14:34:36"
     }
   ],
   "recent_history": [
@@ -135,9 +100,9 @@
       "target_t_id": 0,
       "target_odd": 0.0,
       "zone_badge": "⛔ BAHİS ALMA / PAS GEÇ (Skor Çok Yakın: 3 Sayı Fark)",
-      "actual_score": "",
-      "actual_range": "",
-      "result": "BEKLIYOR"
+      "actual_score": "94-107",
+      "actual_range": "201-210",
+      "result": "PAS"
     },
     {
       "signal_id": "CB-776015060_35m",
