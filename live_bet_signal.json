@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 05:39:11",
-  "timestamp": 1796179151.46,
+  "updated_at_tr": "2026-12-02 05:39:30",
+  "timestamp": 1796179170.7,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -18,32 +18,32 @@
     "home_team": "New York Knicks",
     "away_team": "Miami Heat",
     "quarter": 3,
-    "elapsed_mins": 35.6,
+    "elapsed_mins": 35.7,
     "in_decision_window_35m": true,
     "is_barem_open": true,
     "current_score": "81-70",
     "score_gap": 11,
     "fav1_barem": "201-210",
-    "fav1_odd": 2.3,
+    "fav1_odd": 2.39,
     "fav2_barem": "211-220",
-    "fav2_odd": 3.64,
+    "fav2_odd": 3.18,
     "decision": "OYNA",
     "pick_type": "1. Favori",
     "target_barem": "201-210",
     "target_barem_tr": "201-210",
     "target_barem_en": "201-210",
     "target_t_id": 1843,
-    "target_odd": 2.3,
-    "min_acceptable_odd": 2.15,
+    "target_odd": 2.39,
+    "min_acceptable_odd": 2.24,
     "zone_type": "GOLDEN",
-    "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.30)",
+    "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.39)",
     "stakes": {
       "kasa_8000": 400,
       "kasa_10000": 500,
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-02 05:39:06"
+    "updated_at_tr": "2026-12-02 05:39:29"
   },
   "active_signals": [
     {
@@ -54,32 +54,32 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 35.6,
+      "elapsed_mins": 35.7,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "81-70",
       "score_gap": 11,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.3,
+      "fav1_odd": 2.39,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.64,
+      "fav2_odd": 3.18,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "201-210",
       "target_barem_tr": "201-210",
       "target_barem_en": "201-210",
       "target_t_id": 1843,
-      "target_odd": 2.3,
-      "min_acceptable_odd": 2.15,
+      "target_odd": 2.39,
+      "min_acceptable_odd": 2.24,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.30)",
+      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.39)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 05:39:06"
+      "updated_at_tr": "2026-12-02 05:39:29"
     }
   ],
   "live_matches": [
@@ -91,7 +91,7 @@
       "home_team": "Houston Rockets",
       "away_team": "Minnesota Timberwolves",
       "quarter": 1,
-      "elapsed_mins": 11.7,
+      "elapsed_mins": 12.0,
       "in_decision_window_35m": false,
       "is_barem_open": true,
       "current_score": "39-25",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 05:39:06"
+      "updated_at_tr": "2026-12-02 05:39:29"
     },
     {
       "signal_id": "CB-775933054_35m",
@@ -126,32 +126,32 @@
       "home_team": "New York Knicks",
       "away_team": "Miami Heat",
       "quarter": 3,
-      "elapsed_mins": 35.6,
+      "elapsed_mins": 35.7,
       "in_decision_window_35m": true,
       "is_barem_open": true,
       "current_score": "81-70",
       "score_gap": 11,
       "fav1_barem": "201-210",
-      "fav1_odd": 2.3,
+      "fav1_odd": 2.39,
       "fav2_barem": "211-220",
-      "fav2_odd": 3.64,
+      "fav2_odd": 3.18,
       "decision": "OYNA",
       "pick_type": "1. Favori",
       "target_barem": "201-210",
       "target_barem_tr": "201-210",
       "target_barem_en": "201-210",
       "target_t_id": 1843,
-      "target_odd": 2.3,
-      "min_acceptable_odd": 2.15,
+      "target_odd": 2.39,
+      "min_acceptable_odd": 2.24,
       "zone_type": "GOLDEN",
-      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.30)",
+      "zone_badge": "💎 NBA 2.30–2.50 SEÇİCİ 1. FAVORİ (6–15 İdeal Fark (%50.0 / +8.917 TL)): 201-210 (2.39)",
       "stakes": {
         "kasa_8000": 400,
         "kasa_10000": 500,
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 05:39:06"
+      "updated_at_tr": "2026-12-02 05:39:29"
     }
   ],
   "recent_history": [
