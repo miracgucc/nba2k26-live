@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 05:36:52",
-  "timestamp": 1796179012.73,
+  "updated_at_tr": "2026-12-02 05:37:27",
+  "timestamp": 1796179047.29,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -43,7 +43,7 @@
       "kasa_15000": 750,
       "kasa_20000": 1000
     },
-    "updated_at_tr": "2026-12-02 05:36:51"
+    "updated_at_tr": "2026-12-02 05:37:26"
   },
   "active_signals": [
     {
@@ -79,7 +79,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 05:36:51"
+      "updated_at_tr": "2026-12-02 05:37:26"
     }
   ],
   "live_matches": [
@@ -91,15 +91,15 @@
       "home_team": "Houston Rockets",
       "away_team": "Minnesota Timberwolves",
       "quarter": 1,
-      "elapsed_mins": 9.7,
+      "elapsed_mins": 10.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "29-23",
-      "score_gap": 6,
+      "current_score": "32-23",
+      "score_gap": 9,
       "fav1_barem": "211-220",
-      "fav1_odd": 3.62,
-      "fav2_barem": "221-230",
-      "fav2_odd": 3.93,
+      "fav1_odd": 3.61,
+      "fav2_barem": "201-210",
+      "fav2_odd": 4.13,
       "decision": "PAS",
       "pick_type": "PAS",
       "target_barem": "",
@@ -109,14 +109,14 @@
       "target_odd": 0.0,
       "min_acceptable_odd": 0.0,
       "zone_type": "PASS_SELECTIVE",
-      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.62)",
+      "zone_badge": "⛔ SEÇİCİ PAS GEÇ (Net Üstünlük Yok — 211-220: 3.61)",
       "stakes": {
         "kasa_8000": 0,
         "kasa_10000": 0,
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 05:36:51"
+      "updated_at_tr": "2026-12-02 05:37:26"
     },
     {
       "signal_id": "CB-775933054_35m",
@@ -151,7 +151,7 @@
         "kasa_15000": 750,
         "kasa_20000": 1000
       },
-      "updated_at_tr": "2026-12-02 05:36:51"
+      "updated_at_tr": "2026-12-02 05:37:26"
     }
   ],
   "recent_history": [
