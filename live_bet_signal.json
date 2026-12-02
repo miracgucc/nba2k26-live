@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 16:54:52",
-  "timestamp": 1796219692.57,
+  "updated_at_tr": "2026-12-02 16:55:15",
+  "timestamp": 1796219715.8,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -20,11 +20,11 @@
       "game_name": "Atlanta Hawks vs Houston Rockets",
       "home_team": "Atlanta Hawks",
       "away_team": "Houston Rockets",
-      "quarter": 3,
-      "elapsed_mins": 35.3,
+      "quarter": 4,
+      "elapsed_mins": 36.5,
       "in_decision_window_35m": false,
       "is_barem_open": false,
-      "current_score": "77-79",
+      "current_score": "80-82",
       "score_gap": 2,
       "fav1_barem": "211-220",
       "fav1_odd": 0.0,
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 16:54:51"
+      "updated_at_tr": "2026-12-02 16:55:14"
     },
     {
       "signal_id": "CB-776071854_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 16:54:51"
+      "updated_at_tr": "2026-12-02 16:55:14"
     }
   ],
   "recent_history": [
