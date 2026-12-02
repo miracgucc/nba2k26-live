@@ -9932,5 +9932,73 @@
       "2_under_no@160.5": 2.11,
       "2_over_no@160.5": 1.075
     }
+  },
+  "776034196": {
+    "id": "776034196",
+    "league": "nba",
+    "team1": "Golden State Warriors (cyber)",
+    "team2": "Houston Rockets (cyber)",
+    "startTs": 1796209200,
+    "capturedAt": "2026-12-02 13:50:58",
+    "msOdds": {
+      "1": 1.952,
+      "2": 1.85
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 1.955,
+      "1_over_yes@190.5": 1.968,
+      "1_over_yes@200.5": 1.995,
+      "1_over_yes@210.5": 2.07,
+      "1_over_no@180.5": 1.848,
+      "1_over_no@190.5": 1.84,
+      "1_over_no@200.5": 1.81,
+      "1_over_no@210.5": 1.69,
+      "2_over_yes@180.5": 1.85,
+      "2_over_yes@190.5": 1.86,
+      "2_over_yes@200.5": 1.915,
+      "2_over_yes@210.5": 2.04,
+      "2_over_no@180.5": 1.95,
+      "2_over_no@190.5": 1.94,
+      "2_over_no@200.5": 1.885,
+      "2_over_no@210.5": 1.71
+    }
+  },
+  "776034203": {
+    "id": "776034203",
+    "league": "nba2k27",
+    "team1": "Miami Heat (cyber)",
+    "team2": "Boston Celtics (cyber)",
+    "startTs": 1796209200,
+    "capturedAt": "2026-12-02 13:51:02",
+    "msOdds": {
+      "1": 2.99,
+      "2": 1.33
+    },
+    "resultTotalOdds": {
+      "1_over_yes@180.5": 3.38,
+      "1_over_yes@190.5": 4.03,
+      "1_under_yes@200.5": 6.03,
+      "1_over_yes@200.5": 5.67,
+      "1_under_yes@210.5": 4.02,
+      "1_over_no@180.5": 1.264,
+      "1_over_no@190.5": 1.16,
+      "1_under_no@200.5": 1.06,
+      "1_over_no@200.5": 1.07,
+      "1_under_no@210.5": 1.16,
+      "2_over_yes@180.5": 1.48,
+      "2_under_yes@190.5": 5.44,
+      "2_over_yes@190.5": 1.805,
+      "2_under_yes@200.5": 2.9,
+      "2_over_yes@200.5": 2.456,
+      "2_under_yes@210.5": 2.005,
+      "2_over_yes@210.5": 4.13,
+      "2_over_no@180.5": 2.44,
+      "2_under_no@190.5": 1.08,
+      "2_over_no@190.5": 2.008,
+      "2_under_no@200.5": 1.35,
+      "2_over_no@200.5": 1.47,
+      "2_under_no@210.5": 1.808,
+      "2_over_no@210.5": 1.15
+    }
   }
 }
