@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 11:53:07",
-  "timestamp": 1796201587.03,
+  "updated_at_tr": "2026-12-02 11:53:29",
+  "timestamp": 1796201609.34,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 11:53:05"
+      "updated_at_tr": "2026-12-02 11:53:28"
     },
     {
       "signal_id": "CB-775990704_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 11:53:05"
+      "updated_at_tr": "2026-12-02 11:53:28"
     },
     {
       "signal_id": "CB-775998371_35m",
@@ -94,8 +94,8 @@
       "elapsed_mins": 21.4,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "42-50",
-      "score_gap": 8,
+      "current_score": "42-52",
+      "score_gap": 10,
       "fav1_barem": "211-220",
       "fav1_odd": 2.98,
       "fav2_barem": "221-230",
@@ -116,7 +116,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 11:53:05"
+      "updated_at_tr": "2026-12-02 11:53:28"
     }
   ],
   "recent_history": [
