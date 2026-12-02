@@ -1,7 +1,7 @@
 {
   "engine_version": "v7.1-selective-calibrated",
-  "updated_at_tr": "2026-12-02 07:01:11",
-  "timestamp": 1796184071.99,
+  "updated_at_tr": "2026-12-02 07:01:41",
+  "timestamp": 1796184101.78,
   "active_domain": "https://fswin-best.icu",
   "active_melbet_domain": "https://melbet-56831.pro",
   "active_melbet_nba2k26_url": "https://melbet-56831.pro/tr/live/basketball/2935701-nba-2k26-cyber-league",
@@ -21,11 +21,11 @@
       "home_team": "Denver Nuggets",
       "away_team": "New York Knicks",
       "quarter": 2,
-      "elapsed_mins": 15.2,
+      "elapsed_mins": 15.3,
       "in_decision_window_35m": false,
       "is_barem_open": true,
-      "current_score": "28-19",
-      "score_gap": 9,
+      "current_score": "28-22",
+      "score_gap": 6,
       "fav1_barem": "191-200",
       "fav1_odd": 3.53,
       "fav2_barem": "201-210",
@@ -46,7 +46,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:01:10"
+      "updated_at_tr": "2026-12-02 07:01:40"
     },
     {
       "signal_id": "CB-775945805_35m",
@@ -81,7 +81,7 @@
         "kasa_15000": 0,
         "kasa_20000": 0
       },
-      "updated_at_tr": "2026-12-02 07:01:10"
+      "updated_at_tr": "2026-12-02 07:01:40"
     }
   ],
   "recent_history": [
