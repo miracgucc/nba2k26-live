@@ -114,7 +114,8 @@ EXP_REM_DEC = float(LEAGUE_CFG["exp_rem_decision"])
 SCRAPE_LOCK = threading.Lock()
 
 
-ENGINE_VERSION = "v8.9-sym-shield-twin-odds"
+ENGINE_VERSION = "v8.9-stopped"
+AUTO_SCRAPER_ENABLED = False
 
 
 @st.cache_resource
@@ -170,8 +171,8 @@ class BackgroundEngineState:
         self.version = ENGINE_VERSION
         self.is_running = False
         self.last_run_ts = 0.0
-        self.last_run_str = "Hazırlanıyor"
-        self.next_poll_sec = 60
+        self.last_run_str = "Durduruldu"
+        self.next_poll_sec = 0
         self.last_error = ""
         self.scan_count = 0
 
@@ -203,7 +204,7 @@ def get_background_engine(version: str = ENGINE_VERSION) -> BackgroundEngineStat
             while time.time() < sleep_target and state.version == ENGINE_VERSION:
                 time.sleep(1.0)
 
-    if os.environ.get("AGY_APPTEST") != "1":
+    if AUTO_SCRAPER_ENABLED and os.environ.get("AGY_APPTEST") != "1":
         t = threading.Thread(target=_worker, daemon=True, name=f"NBA2K26_LiveEngine_{version}")
         t.start()
     return state
@@ -924,7 +925,7 @@ with ctrl_c5:
     st.button(theme_btn_label, on_click=toggle_ui_theme, use_container_width=True)
 
 with ctrl_c6:
-    auto_ui_refresh = st.toggle("⏱️ Oto-Yenile (45sn)", value=True)
+    auto_ui_refresh = st.toggle("⏱️ Oto-Yenile (45sn)", value=False)
 
 
 @st.cache_data(ttl=60, show_spinner=False)
