@@ -55,12 +55,31 @@ from update_all_checkpoints import auto_settle_checkpoints
 TR_TZ = timezone(timedelta(hours=3))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+SITE_PUBLIC_CLOSED = True
+
 st.set_page_config(
-    page_title="NBA 2K26 CyberLeague & Euro Pro",
-    page_icon="🏀",
-    layout="wide",
+    page_title="Erişime Kapalı" if SITE_PUBLIC_CLOSED else "NBA 2K26 CyberLeague & Euro Pro",
+    page_icon="🔒" if SITE_PUBLIC_CLOSED else "🏀",
+    layout="centered" if SITE_PUBLIC_CLOSED else "wide",
     initial_sidebar_state="collapsed",
 )
+
+if SITE_PUBLIC_CLOSED:
+    st.markdown(
+        """
+        <div style="max-width:460px; margin:14vh auto; padding:2.2rem 1.8rem; text-align:center;
+                    background:#111827; color:#f9fafb; border:1px solid #374151; border-radius:16px;
+                    box-shadow:0 10px 30px rgba(0,0,0,0.35); font-family:system-ui,-apple-system,sans-serif;">
+            <div style="font-size:2.6rem; margin-bottom:0.6rem;">🔒</div>
+            <div style="font-size:1.22rem; font-weight:800; margin-bottom:0.45rem;">Erişime Kapatılmıştır</div>
+            <div style="font-size:0.9rem; color:#9ca3af; line-height:1.5;">
+                Bu uygulama dış erişime kapatılmıştır ve artık aktif değildir.
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+    st.stop()
 
 if "ui_theme" not in st.session_state:
     st.session_state.ui_theme = "soft_light"
