@@ -55,7 +55,7 @@ from update_all_checkpoints import auto_settle_checkpoints
 TR_TZ = timezone(timedelta(hours=3))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-SITE_PUBLIC_CLOSED = True
+SITE_PUBLIC_CLOSED = os.environ.get("HOME", "").startswith("/home/")
 
 st.set_page_config(
     page_title="Erişime Kapalı" if SITE_PUBLIC_CLOSED else "NBA 2K26 CyberLeague & Euro Pro",
@@ -1973,9 +1973,9 @@ def _get_locked_decisions_file_path() -> str:
     try:
         rt_dir = os.path.join(tempfile.gettempdir(), "nba2k26_locks")
         os.makedirs(rt_dir, exist_ok=True)
-        return os.path.join(rt_dir, "runtime_locked_decisions_v85.json")
+        return os.path.join(rt_dir, "runtime_locked_decisions_v20261220.json")
     except Exception:
-        return os.path.join(BASE_DIR, "runtime_locked_decisions_v85.json")
+        return os.path.join(BASE_DIR, "runtime_locked_decisions_v20261220.json")
 
 
 @st.cache_resource
@@ -2508,12 +2508,12 @@ def render_v81_live_trial_bankroll():
         period_mode = st.radio(
             "📅 v8.1 Takip Başlangıç Noktası:",
             [
-                "🚀 02.12.2026 Saat 00:00'dan İtibaren Sıfırdan Canlı Kasa (2 Aralık – Bugün)",
-                "🏆 Tüm Geçmiş Canlı Veri Arşivi (12 Kasım – Bugün)",
+                "🚀 20.12.2026 Saat 00:00'dan İtibaren Sıfırdan Canlı Kasa",
+                "🏆 Tüm Canlı Veri Arşivi",
             ],
             index=0,
             horizontal=False,
-            key="v81_trial_period_mode_dec02",
+            key="v81_trial_period_mode_dec20",
         )
     with c_p2:
         filter_mode = st.radio(
@@ -2573,9 +2573,9 @@ def render_v81_live_trial_bankroll():
         item["dec"] = base_d
         item["reason"] = base_r
 
-    if "02.12.2026" in period_mode:
-        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-12-02"]
-        live_decided_view = [lm.copy() for lm in live_decided if lm["day"] >= "2026-12-02"]
+    if "20.12.2026" in period_mode:
+        sub_eval = [m.copy() for m in all_eval if m["day"] >= "2026-12-20"]
+        live_decided_view = [lm.copy() for lm in live_decided if lm["day"] >= "2026-12-20"]
     else:
         sub_eval = [m.copy() for m in all_eval]
         live_decided_view = [lm.copy() for lm in live_decided]
@@ -2594,7 +2594,7 @@ def render_v81_live_trial_bankroll():
 
     st.markdown(
         f'<div class="section-hdr">💰 v8.1 Canlı Deneme & Kasa Simülasyonu — {start_k:,.0f} TL Başlangıç '
-        f'(02.12.2026 Sıfır Başlangıç | {_mode_tag} | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
+        f'(20.12.2026 Sıfır Başlangıç | {_mode_tag} | 1.Fav: {base_s1:g} TL | 2.Fav: {base_s2:g} TL | 🛡️ Sigorta: +{base_ins:g} TL)</div>',
         unsafe_allow_html=True,
     )
 
@@ -2840,9 +2840,9 @@ def render_v81_live_trial_bankroll():
 
     if not sub_eval:
         st.info(
-            f"🚀 **02.12.2026 Saat 00:00 İtibarıyla `{start_k:,.0f} TL` Sıfır Kasa Başlangıcı Hazır!** "
+            f"🚀 **20.12.2026 Saat 00:00 İtibarıyla `{start_k:,.0f} TL` Sıfır Kasa Başlangıcı Hazır!** "
             f"(1. Favori: `{base_s1:g} TL` | 2. Favori: `{base_s2:g} TL` | 🛡️ Sigorta: `+{base_ins:g} TL`) — "
-            "02.12.2026 00:00'dan itibaren başlayan ilk maçlarla birlikte canlı kararlar, günlük özet ve kasa tablosu otomatik olarak dolacaktır."
+            "Yeni maçlarla birlikte canlı kararlar, günlük özet ve kasa tablosu sıfırdan dolacaktır."
         )
     elif view_list:
         st.markdown(f"##### 🏀🇪🇺 v8.1 Maç Maç Canlı Takip Tablosu (`{len(view_list)}` Maç Gösteriliyor)")
