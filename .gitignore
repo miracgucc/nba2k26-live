@@ -33,3 +33,6 @@ verify_*.py
 runtime_*.csv
 runtime_*.json
 *.tmp
+
+*match_log_timestamps.json
+!tests/test_court.py

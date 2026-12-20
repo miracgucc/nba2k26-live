@@ -83,6 +83,13 @@ LIVE_STATE_FILE = _NBA_PATHS["state_file"]
 CSV_HEADERS = get_csv_headers("nba")
 
 
+MATCHES_CSV_HEADER_LINE = (
+    "game_id,date,home_team,away_team,home_q1,away_q1,home_q2,away_q2,"
+    "home_q3,away_q3,home_q4,away_q4,ot_home,ot_away,home_total,away_total,"
+    "winner,total_score,margin,is_ot,top_scorer,top_scorer_points\n"
+)
+
+
 def init_csv(league: str = "nba"):
     paths = _get_scraper_paths(league)
     csv_path = paths["csv_path"]
@@ -98,6 +105,18 @@ def init_csv(league: str = "nba"):
         with open(csv_path, mode="w", newline="", encoding="utf-8") as f:
             writer = csv.writer(f)
             writer.writerow(headers)
+
+    matches_path = paths["matches_path"]
+    if (not os.path.exists(matches_path) or os.path.getsize(matches_path) == 0) and not _IS_GH_ACTIONS:
+        if os.path.exists(paths["seed_matches"]) and os.path.getsize(paths["seed_matches"]) > 0:
+            try:
+                import shutil
+                shutil.copyfile(paths["seed_matches"], matches_path)
+            except Exception:
+                pass
+    if not os.path.exists(matches_path) or os.path.getsize(matches_path) == 0:
+        with open(matches_path, mode="w", encoding="utf-8") as f:
+            f.write(MATCHES_CSV_HEADER_LINE)
 
 
 def _extract_minute_num(check_time_str: str) -> int:
@@ -481,7 +500,7 @@ try {
             pass
 
 
-def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
+def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, health=None) -> list:
     """
     Fetch ALL simultaneous live CyberLeague / Cyber Euro League games and their exact Barem (G=3319 / GS=1322)
     odds directly via 1xBet's LiveFeed JSON API (`Get1x2_VZip` + `GetGameZip`) in ~0.3s.
@@ -503,7 +522,11 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
         resp = conn.getresponse()
         body = resp.read().decode("utf-8", errors="ignore")
         if resp.status == 200 and body:
-            raw_list = json.loads(body).get("Value", []) or []
+            payload = json.loads(body)
+            if isinstance(payload.get("Value"), list) and payload.get("Success") is not False:
+                raw_list = payload["Value"]
+                if health is not None:
+                    health["ok"] = True
     except Exception:
         try:
             conn.close()
@@ -516,7 +539,11 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba") -> list:
             resp = conn.getresponse()
             body = resp.read().decode("utf-8", errors="ignore")
             if resp.status == 200 and body:
-                raw_list = json.loads(body).get("Value", []) or []
+                payload = json.loads(body)
+                if isinstance(payload.get("Value"), list) and payload.get("Success") is not False:
+                    raw_list = payload["Value"]
+                    if health is not None:
+                        health["ok"] = True
         except Exception:
             pass
 
@@ -815,6 +842,9 @@ def get_required_interval(elapsed_mins: float, close_min: float = 36.0) -> int:
 _LAST_MERGE_SIG = {}
 
 
+_LAST_REMOTE_CLOUD_PULL = {}
+
+
 def merge_cloud_backups(league: str = "nba"):
     """
     Merge the 24/7 GitHub Actions cloud backup CSVs into the local league CSVs.
@@ -825,6 +855,27 @@ def merge_cloud_backups(league: str = "nba"):
     cloud_sym = paths["cloud_csv"]
     cloud_m = paths["cloud_matches"]
     matches_path = paths["matches_path"]
+    remote_sym = os.path.join(BASE_DIR, "runtime_remote_" + os.path.basename(cloud_sym))
+    remote_m = os.path.join(BASE_DIR, "runtime_remote_" + os.path.basename(cloud_m))
+
+    if not _IS_GH_ACTIONS and (time.time() - _LAST_REMOTE_CLOUD_PULL.get(league, 0.0) >= 45.0):
+        _LAST_REMOTE_CLOUD_PULL[league] = time.time()
+        bucket = int(time.time() // 30)
+        for tracked_src, remote_dst in ((cloud_sym, remote_sym), (cloud_m, remote_m)):
+            fname = os.path.basename(tracked_src)
+            try:
+                url = f"https://raw.githubusercontent.com/miracgucc/nba2k26-live/live-data/{fname}?cb={bucket}"
+                req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"})
+                with urllib.request.urlopen(req, timeout=3) as resp:
+                    raw_bytes = resp.read()
+                if raw_bytes and raw_bytes.count(b"\n") >= 1:
+                    with _FILE_LOCK:
+                        tmp_dl = f"{remote_dst}.{threading.get_ident()}.tmp"
+                        with open(tmp_dl, "wb") as wf:
+                            wf.write(raw_bytes)
+                        os.replace(tmp_dl, remote_dst)
+            except Exception:
+                pass
 
     def _sig(p):
         try:
@@ -833,26 +884,31 @@ def merge_cloud_backups(league: str = "nba"):
         except Exception:
             return None
 
-    cur_sig = (_sig(cloud_sym), _sig(cloud_m))
+    cur_sig = (_sig(cloud_sym), _sig(cloud_m), _sig(remote_sym), _sig(remote_m))
     with _FILE_LOCK:
         if _LAST_MERGE_SIG.get(league) == cur_sig:
             return
-        if os.path.exists(cloud_sym) and os.path.getsize(cloud_sym) > 0:
+        for sym_src in (cloud_sym, remote_sym):
+            if os.path.exists(sym_src) and os.path.getsize(sym_src) > 0:
+                try:
+                    with open(sym_src, "r", encoding="utf-8") as f:
+                        c_rows = list(csv.DictReader(f))
+                    if c_rows:
+                        _upsert_symmetry_log_rows_unlocked(c_rows, league=league, from_cloud_merge=True)
+                except Exception:
+                    pass
+        m_frames = []
+        for m_src in (cloud_m, remote_m, matches_path):
+            if os.path.exists(m_src) and os.path.getsize(m_src) > 0:
+                try:
+                    df_part = pd.read_csv(m_src)
+                    if not df_part.empty:
+                        m_frames.append(df_part)
+                except Exception:
+                    pass
+        if m_frames:
             try:
-                with open(cloud_sym, "r", encoding="utf-8") as f:
-                    c_rows = list(csv.DictReader(f))
-                if c_rows:
-                    _upsert_symmetry_log_rows_unlocked(c_rows, league=league, from_cloud_merge=True)
-            except Exception:
-                pass
-        if os.path.exists(cloud_m) and os.path.getsize(cloud_m) > 0:
-            try:
-                df_c = pd.read_csv(cloud_m)
-                if os.path.exists(matches_path) and os.path.getsize(matches_path) > 0:
-                    df_l = pd.read_csv(matches_path)
-                    df_merged = pd.concat([df_c, df_l], ignore_index=True)
-                else:
-                    df_merged = df_c.copy()
+                df_merged = pd.concat(m_frames, ignore_index=True)
                 if "game_id" in df_merged.columns and "total_score" in df_merged.columns:
                     df_merged["game_id"] = df_merged["game_id"].astype(str).str.strip()
                     df_merged = df_merged[df_merged["game_id"].str.startswith("CB-")].copy()
@@ -865,7 +921,7 @@ def merge_cloud_backups(league: str = "nba"):
                         df_merged.sort_values("date")
                         .drop_duplicates(subset=["game_id"], keep="last")
                     )
-                tmp_m = matches_path + ".tmp"
+                tmp_m = f"{matches_path}.{threading.get_ident()}.tmp"
                 df_merged.to_csv(tmp_m, index=False, encoding="utf-8")
                 os.replace(tmp_m, matches_path)
             except Exception:
@@ -888,7 +944,8 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     merge_cloud_backups(league)
     start_ts = time.time()
 
-    api_games = fetch_all_live_games_via_api(domain, league=league)
+    health = {}
+    api_games = fetch_all_live_games_via_api(domain, league=league, health=health)
     if api_games:
         print(f"[{tag}] Found {len(api_games)} active {cfg['short_name']} matches via LiveFeed API.")
     else:
@@ -907,6 +964,9 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             d = extract_ssr_match_data(match_url)
             if "error" not in d:
                 api_games.append(d)
+
+    if not api_games and not health.get("ok"):
+        raise ConnectionError("Canlı liste doğrulanamadı. Son kayıt korundu.")
 
     matches_path = paths["matches_path"]
     if not os.path.exists(matches_path) and os.path.exists(paths["seed_matches"]) and not _IS_GH_ACTIONS:
@@ -1178,6 +1238,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     live_poll_speed = min(20, recommended_poll_speed)
 
     state_payload = {
+        "scan_started": start_ts,
         "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "timestamp": time.time(),
         "league": cfg["key"],
@@ -1186,7 +1247,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
         "duration_sec": round(time.time() - start_ts, 2),
         "live_matches": live_cards,
     }
-    tmp_state = paths["state_file"] + ".tmp"
+    tmp_state = f"{paths['state_file']}.{threading.get_ident()}.tmp"
     with open(tmp_state, "w", encoding="utf-8") as f:
         json.dump(state_payload, f, ensure_ascii=False, indent=2)
     os.replace(tmp_state, paths["state_file"])

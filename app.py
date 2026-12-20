@@ -1,7 +1,7 @@
-import importlib
 import json
 import os
 import re
+import sys
 import tempfile
 import threading
 import time
@@ -12,10 +12,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-import period_predictor as _pp_mod
-import run_live_auto_scraper as _rlas_mod
-importlib.reload(_pp_mod)
-importlib.reload(_rlas_mod)
+
 
 from period_predictor import (
     analyze_archive_4500_symmetry,
@@ -55,13 +52,13 @@ from update_all_checkpoints import auto_settle_checkpoints
 TR_TZ = timezone(timedelta(hours=3))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-SITE_PUBLIC_CLOSED = os.environ.get("HOME", "").startswith("/home/")
+SITE_PUBLIC_CLOSED = False
 
 st.set_page_config(
     page_title="Erişime Kapalı" if SITE_PUBLIC_CLOSED else "NBA 2K26 CyberLeague & Euro Pro",
     page_icon="🔒" if SITE_PUBLIC_CLOSED else "🏀",
     layout="centered" if SITE_PUBLIC_CLOSED else "wide",
-    initial_sidebar_state="collapsed",
+    initial_sidebar_state="collapsed" if SITE_PUBLIC_CLOSED else "auto",
 )
 
 if SITE_PUBLIC_CLOSED:
@@ -79,6 +76,120 @@ if SITE_PUBLIC_CLOSED:
         """,
         unsafe_allow_html=True,
     )
+    st.stop()
+
+# ─────────────────────────────────────────────────────────────────────────────
+# SINGLETON BACKGROUND DAEMON THREAD (24/7 ZERO-CRASH AUTO SCRAPER)
+# ─────────────────────────────────────────────────────────────────────────────
+SCRAPE_LOCK = threading.Lock()
+ENGINE_VERSION = "v9.0-court-live"
+AUTO_SCRAPER_ENABLED = True
+
+
+@st.cache_resource
+def _ensure_clean_git_tracked_files(v: str = "v9.0.0"):
+    """Keep git-tracked seed CSV/JSON files clean on Streamlit Cloud and init runtime CSVs."""
+    try:
+        import subprocess
+        home_dir = os.environ.get("HOME", "")
+        if os.environ.get("GITHUB_ACTIONS") != "true" and (
+            home_dir.startswith("/home/appuser") or home_dir.startswith("/home/adminuser")
+        ):
+            subprocess.run(
+                [
+                    "git",
+                    "checkout",
+                    "--",
+                    "symmetry_analysis_log.csv",
+                    "matches_data.csv",
+                    "cloud_symmetry_backup.csv",
+                    "cloud_matches_backup.csv",
+                    "live_matches_state.json",
+                    "nba2k27_symmetry_log.csv",
+                    "nba2k27_matches_data.csv",
+                    "cloud_nba2k27_symmetry_backup.csv",
+                    "cloud_nba2k27_matches_backup.csv",
+                    "nba2k27_live_matches_state.json",
+                    "euro_symmetry_log.csv",
+                    "euro_matches_data.csv",
+                    "cloud_euro_symmetry_backup.csv",
+                    "cloud_euro_matches_backup.csv",
+                    "euro_live_matches_state.json",
+                    "live_bet_signal.json",
+                    "prematch_result_total_history.json",
+                ],
+                cwd=BASE_DIR,
+                timeout=3,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+    except Exception:
+        pass
+    for _lk in ("nba", "nba2k27", "euro"):
+        try:
+            init_csv(_lk)
+        except Exception:
+            pass
+
+
+_ensure_clean_git_tracked_files()
+
+
+class BackgroundEngineState:
+    def __init__(self):
+        self.version = ENGINE_VERSION
+        self.is_running = False
+        self.last_run_ts = 0.0
+        self.last_run_str = "Hazırlanıyor"
+        self.next_poll_sec = 60
+        self.last_error = ""
+        self.scan_count = 0
+
+
+@st.cache_resource
+def get_background_engine(version: str = ENGINE_VERSION) -> BackgroundEngineState:
+    state = BackgroundEngineState()
+
+    def _worker():
+        # Wait 4s on cold boot so the initial Streamlit UI renders immediately without CPU contention
+        time.sleep(4.0)
+        while state.version == ENGINE_VERSION:
+            try:
+                with SCRAPE_LOCK:
+                    state.is_running = True
+                    poll_sec = run_auto_scraper(force_manual=False)
+                    state.last_run_ts = time.time()
+                    state.last_run_str = datetime.now(TR_TZ).strftime("%H:%M:%S")
+                    state.next_poll_sec = max(6, min(300, int(poll_sec or 45)))
+                    state.scan_count += 1
+                    state.last_error = ""
+            except Exception as e:
+                state.last_error = str(e)
+                state.next_poll_sec = 45
+            finally:
+                state.is_running = False
+
+            sleep_target = time.time() + state.next_poll_sec
+            while time.time() < sleep_target and state.version == ENGINE_VERSION:
+                time.sleep(1.0)
+
+    is_test_env = (
+        os.environ.get("AGY_APPTEST") == "1"
+        or "unittest" in sys.modules
+        or "streamlit.testing.v1.app_test" in sys.modules
+    )
+    if AUTO_SCRAPER_ENABLED and not is_test_env:
+        t = threading.Thread(target=_worker, daemon=True, name=f"NBA2K26_LiveEngine_{version}")
+        t.start()
+    return state
+
+
+bg_engine = get_background_engine(ENGINE_VERSION)
+
+from court_ui import render_court
+
+if st.sidebar.radio("Çalışma alanı", ["Maç merkezi", "Klasik panel"]) == "Maç merkezi":
+    render_court()
     st.stop()
 
 if "ui_theme" not in st.session_state:
@@ -126,110 +237,6 @@ HALFTIME_MIN = int(LEAGUE_CFG["halftime_min"])
 EARLY_Q2_MIN = int(LEAGUE_CFG["early_q2_min"])
 EXP_REM_CLOSE = int(LEAGUE_CFG["exp_rem_close"])
 EXP_REM_DEC = float(LEAGUE_CFG["exp_rem_decision"])
-
-# ─────────────────────────────────────────────────────────────────────────────
-# SINGLETON BACKGROUND DAEMON THREAD (24/7 ZERO-CRASH AUTO SCRAPER)
-# ─────────────────────────────────────────────────────────────────────────────
-SCRAPE_LOCK = threading.Lock()
-
-
-ENGINE_VERSION = "v8.9-stopped"
-AUTO_SCRAPER_ENABLED = False
-
-
-@st.cache_resource
-def _ensure_clean_git_tracked_files(v: str = "v8.1.3"):
-    """Keep git-tracked seed CSV/JSON files clean on Streamlit Cloud so git pull never blocks."""
-    try:
-        import subprocess
-        home_dir = os.environ.get("HOME", "")
-        if os.environ.get("GITHUB_ACTIONS") != "true" and (
-            home_dir.startswith("/home/appuser") or home_dir.startswith("/home/adminuser")
-        ):
-            subprocess.run(
-                [
-                    "git",
-                    "checkout",
-                    "--",
-                    "symmetry_analysis_log.csv",
-                    "matches_data.csv",
-                    "cloud_symmetry_backup.csv",
-                    "cloud_matches_backup.csv",
-                    "live_matches_state.json",
-                    "nba2k27_symmetry_log.csv",
-                    "nba2k27_matches_data.csv",
-                    "cloud_nba2k27_symmetry_backup.csv",
-                    "cloud_nba2k27_matches_backup.csv",
-                    "nba2k27_live_matches_state.json",
-                    "euro_symmetry_log.csv",
-                    "euro_matches_data.csv",
-                    "cloud_euro_symmetry_backup.csv",
-                    "cloud_euro_matches_backup.csv",
-                    "euro_live_matches_state.json",
-                    "live_bet_signal.json",
-                    "prematch_result_total_history.json",
-                    "app.py",
-                    "period_predictor.py",
-                    "run_live_auto_scraper.py",
-                    "pull_today_results.py",
-                ],
-                cwd=BASE_DIR,
-                timeout=3,
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-            )
-    except Exception:
-        pass
-
-
-_ensure_clean_git_tracked_files()
-
-
-class BackgroundEngineState:
-    def __init__(self):
-        self.version = ENGINE_VERSION
-        self.is_running = False
-        self.last_run_ts = 0.0
-        self.last_run_str = "Durduruldu"
-        self.next_poll_sec = 0
-        self.last_error = ""
-        self.scan_count = 0
-
-
-@st.cache_resource
-def get_background_engine(version: str = ENGINE_VERSION) -> BackgroundEngineState:
-    state = BackgroundEngineState()
-
-    def _worker():
-        # Wait 6s on cold boot so the initial Streamlit UI renders immediately without CPU contention
-        time.sleep(6.0)
-        while state.version == ENGINE_VERSION:
-            try:
-                with SCRAPE_LOCK:
-                    state.is_running = True
-                    poll_sec = run_auto_scraper(force_manual=False)
-                    state.last_run_ts = time.time()
-                    state.last_run_str = datetime.now(TR_TZ).strftime("%H:%M:%S")
-                    state.next_poll_sec = max(6, min(300, int(poll_sec or 45)))
-                    state.scan_count += 1
-                    state.last_error = ""
-            except Exception as e:
-                state.last_error = str(e)
-                state.next_poll_sec = 45
-            finally:
-                state.is_running = False
-
-            sleep_target = time.time() + state.next_poll_sec
-            while time.time() < sleep_target and state.version == ENGINE_VERSION:
-                time.sleep(1.0)
-
-    if AUTO_SCRAPER_ENABLED and os.environ.get("AGY_APPTEST") != "1":
-        t = threading.Thread(target=_worker, daemon=True, name=f"NBA2K26_LiveEngine_{version}")
-        t.start()
-    return state
-
-
-bg_engine = get_background_engine(ENGINE_VERSION)
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -944,7 +951,7 @@ with ctrl_c5:
     st.button(theme_btn_label, on_click=toggle_ui_theme, use_container_width=True)
 
 with ctrl_c6:
-    auto_ui_refresh = st.toggle("⏱️ Oto-Yenile (45sn)", value=False)
+    auto_ui_refresh = st.toggle("⏱️ Oto-Yenile (45sn)", value=True)
 
 
 @st.cache_data(ttl=60, show_spinner=False)
