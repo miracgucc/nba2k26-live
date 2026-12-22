@@ -10,10 +10,11 @@ on:
       - 'cloud_nba2k27_matches_backup.csv'
       - 'cloud_euro_symmetry_backup.csv'
       - 'cloud_euro_matches_backup.csv'
+      - 'app.py'
+      - '*.css'
+      - '*.html'
       - 'cloud_status.json'
       - 'prematch_result_total_history.json'
-  schedule:
-    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -27,7 +28,7 @@ permissions:
 jobs:
   cloud-keep-alive:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 135
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -42,95 +43,14 @@ jobs:
       - name: Install Dependencies
         run: pip install pandas numpy requests
 
-      - name: Run Continuous 10-Minute Live Scraper Loop (Pushes to live-data branch)
+      - name: Collect and publish three leagues
         run: |
-          git config --global user.name "NBA2K26-CloudBot"
-          git config --global user.email "bot@nba2k26.local"
-          python -c "
-          import shutil, os, json, time, tempfile, subprocess, run_live_auto_scraper
-          start_loop = time.time()
-          last_git_push_ts = 0.0
-          last_tree_sha = ''
-          cycle = 0
-          data_files_all = [
-              'cloud_symmetry_backup.csv',
-              'cloud_matches_backup.csv',
-              'cloud_nba2k27_symmetry_backup.csv',
-              'cloud_nba2k27_matches_backup.csv',
-              'cloud_euro_symmetry_backup.csv',
-              'cloud_euro_matches_backup.csv',
-              'observations',
-              'prematch_result_total_history.json',
-          ]
-          subprocess.run(['git','fetch','--depth','1','origin','live-data'],check=True,timeout=90)
-          previous = subprocess.check_output(['git','rev-parse','FETCH_HEAD']).decode().strip()
-          files = subprocess.check_output(['git','ls-tree','--name-only',previous]).decode().splitlines()
-          if not all(f in files for f in data_files_all if f.endswith('.csv')):
-              raise RuntimeError('Missing historical CSV, refusing to publish')
-          present = [f for f in data_files_all if f in files]
-          subprocess.run(['git','checkout',previous,'--']+present,check=True,timeout=90)
+          git config user.name "CyberLeague collector"
+          git config user.email "bot@nba2k26.local"
+          python -u cloud_collector.py
 
-          for src_f, dst_f in [
-              ('cloud_symmetry_backup.csv', 'symmetry_analysis_log.csv'),
-              ('cloud_matches_backup.csv', 'matches_data.csv'),
-              ('cloud_nba2k27_symmetry_backup.csv', 'nba2k27_symmetry_log.csv'),
-              ('cloud_nba2k27_matches_backup.csv', 'nba2k27_matches_data.csv'),
-              ('cloud_euro_symmetry_backup.csv', 'euro_symmetry_log.csv'),
-              ('cloud_euro_matches_backup.csv', 'euro_matches_data.csv'),
-          ]:
-              if os.path.exists(src_f):
-                  shutil.copyfile(src_f, dst_f)
-
-          while time.time() - start_loop < 560:
-              cycle += 1
-              try:
-                  poll_sec = run_live_auto_scraper.run_single_cycle()
-              except Exception as e:
-                  print('Cycle error:', e)
-                  poll_sec = 15
-              for src_f, dst_f in [
-                  ('symmetry_analysis_log.csv', 'cloud_symmetry_backup.csv'),
-                  ('matches_data.csv', 'cloud_matches_backup.csv'),
-                  ('nba2k27_symmetry_log.csv', 'cloud_nba2k27_symmetry_backup.csv'),
-                  ('nba2k27_matches_data.csv', 'cloud_nba2k27_matches_backup.csv'),
-                  ('euro_symmetry_log.csv', 'cloud_euro_symmetry_backup.csv'),
-                  ('euro_matches_data.csv', 'cloud_euro_matches_backup.csv'),
-              ]:
-                  if os.path.exists(src_f):
-                      shutil.copyfile(src_f, dst_f)
-              is_urgent_close = int(poll_sec or 15) <= 5
-              if (not is_urgent_close) or (time.time() - last_git_push_ts >= 14.0):
-                  try:
-                      idx_path = os.path.join(tempfile.gettempdir(), 'nba2k26_live_data.idx')
-                      if os.path.exists(idx_path):
-                          os.remove(idx_path)
-                      env_idx = os.environ.copy()
-                      env_idx['GIT_INDEX_FILE'] = idx_path
-                      add_files = [f for f in data_files_all if os.path.exists(f)]
-                      subprocess.run(['git', 'add', '-f'] + add_files, env=env_idx, timeout=10, check=True)
-                      tree_sha = subprocess.check_output(['git', 'write-tree'], env=env_idx, timeout=5).decode().strip()
-                      if tree_sha and tree_sha != last_tree_sha:
-                          cmt_sha = subprocess.check_output(['git', 'commit-tree', tree_sha, '-m', 'Cloud 24/7 live odds sync'], env=env_idx, timeout=5).decode().strip()
-                          subprocess.run(['git', 'push', '--force-with-lease=refs/heads/live-data:'+previous, 'origin', f'{cmt_sha}:refs/heads/live-data'], timeout=15, check=True)
-                          previous = cmt_sha
-                          last_tree_sha = tree_sha
-                          last_git_push_ts = time.time()
-                          print(f'[Cycle {cycle}] Pushed updated CSVs to live-data branch!')
-                  except Exception as e:
-                      print('Git live-data sync warning:', e)
-              wait_s = min(15, max(4, int(poll_sec or 15)))
-              if time.time() - start_loop + wait_s >= 560:
-                  break
-              time.sleep(wait_s)
-          "
-
-      - name: Self-Chain Next 10-Minute Cloud Worker Immediately
-        if: always()
+      - name: Start next collector
+        if: success()
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          curl -s -X POST \
-            -H "Accept: application/vnd.github+json" \
-            -H "Authorization: Bearer $GH_TOKEN" \
-            https://api.github.com/repos/${{ github.repository }}/actions/workflows/keep_alive_scraper.yml/dispatches \
-            -d '{"ref":"main"}' || true
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run keep_alive_scraper.yml --ref main

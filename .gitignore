@@ -39,3 +39,5 @@ runtime_*.json
 
 observations/
 !tests/test_collection.py
+
+!check_health.py

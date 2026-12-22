@@ -1,4 +1,12 @@
 import os
+import threading
+from collections import defaultdict
+
+_locks = defaultdict(threading.RLock)
+
+def league_lock(league):
+    return _locks[league]
+
 import shutil
 import pandas as pd
 from league_config import get_league_config, get_range_from_score
@@ -36,6 +44,11 @@ CSV_PATH, MATCHES_CSV = _resolve_league_paths("nba")
 
 
 def auto_settle_checkpoints(league: str = "nba") -> int:
+    with league_lock(league):
+        return _settle(league)
+
+
+def _settle(league):
     """Settle PENDING checkpoints in a league's symmetry log CSV using its completed matches CSV."""
     csv_path, matches_csv = _resolve_league_paths(league)
     cfg = get_league_config(league)
@@ -104,7 +117,8 @@ def auto_settle_checkpoints(league: str = "nba") -> int:
             print(f"[{cfg['key'].upper()}] Settled: {row.get('game_name')} ({row.get('check_time')}) -> Final: {actual_score_str} ({actual_range})")
 
     if settled_count > 0:
-        df_logs.to_csv(csv_path, index=False)
+        df_logs.to_csv(csv_path + ".settle.tmp", index=False)
+        os.replace(csv_path + ".settle.tmp", csv_path)
 
     return settled_count
 

@@ -37,3 +37,59 @@ class CollectionTests(unittest.TestCase):
                     rows = csv.DictReader(f)
                     self.assertEqual(rows.fieldnames,get_csv_headers(league))
                     self.assertEqual(len(list(rows)),1)
+
+    def test_slow_league_does_not_block_others(self):
+        import cloud_collector as cloud
+        import threading
+        blocked, release = threading.Event(), threading.Event()
+        seen = {k:threading.Event() for k in ("nba","nba2k27")}
+        def scan(domain, league, background):
+            if league == "euro":
+                blocked.set()
+                release.wait(5)
+            elif blocked.wait(2):
+                seen[league].set()
+            return 3
+        with patch.object(cloud,"stop",threading.Event()), patch.object(
+            cloud,"pull_today_results"), patch.object(scraper,"_scrape_single_league",scan):
+            workers = cloud.start_workers("offline")
+            try:
+                self.assertTrue(all(event.wait(3) for event in seen.values()))
+            finally:
+                cloud.stop.set()
+                release.set()
+                for w in workers:
+                    w.join(2)
+
+    def test_coverage(self):
+        from cloud_collector import coverage
+        for cfg in LEAGUE_CONFIGS.values():
+            minute = cfg["decision_min"]
+            self.assertEqual(scraper.get_required_interval(minute+0.5,cfg["close_min"]),3)
+            games = [dict(game_id=g,date="2026-12-22") for g in "abc"]
+            rows = [dict(game_id=g,check_time=f"Q3 - Minute {minute}",
+                         **{c:2 for c in cfg["barem_odd_cols"].values()}) for g in "abd"]
+            rows[1]["check_time"] = f"Q3 - Minute {minute-1}"
+            report = coverage(cfg,games,rows)
+            day = report["days"]["2026-12-22"]
+            self.assertEqual(day["covered"],1)
+            self.assertEqual(day["missed_games"],["c"])
+            self.assertEqual(day["missing_close"],["b"])
+            self.assertEqual(report["awaiting_result"],["d"])
+
+    def test_monitor(self):
+        from check_health import stale
+        report = {"generated":1000,"started":950,"workers":{}}
+        self.assertFalse(stale(report,1001))
+        self.assertIn("publisher",stale(report,1200))
+        report["generated"] = 1200
+        self.assertEqual(set(stale(report,1200)),set(LEAGUE_CONFIGS))
+        self.assertIn("euro_results",stale(report,1700))
+
+    def test_backfill_schedule(self):
+        import cloud_collector as cloud
+        with patch.object(cloud,"pull_today_results") as pull:
+            refresh = cloud.results("euro")
+            refresh()
+            refresh()
+            self.assertEqual([call.kwargs["days_back"] for call in pull.call_args_list],[7,1])

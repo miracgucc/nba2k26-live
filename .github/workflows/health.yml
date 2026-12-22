@@ -1,0 +1,25 @@
+name: Collector health check
+on:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published data and restart stale collector
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --depth=1 origin live-data
+          git show FETCH_HEAD:observations/quality.json > health.json
+          if ! python check_health.py health.json; then
+            gh workflow run keep_alive_scraper.yml --ref main
+            echo "::error::Collector stale. Restart requested."
+            exit 1
+          fi

@@ -9,6 +9,8 @@ import tempfile
 import time
 import urllib.request
 import threading
+from concurrent.futures import ThreadPoolExecutor
+from update_all_checkpoints import league_lock
 from datetime import datetime, timedelta, timezone
 
 _FILE_LOCK = threading.RLock()
@@ -117,7 +119,7 @@ def _extract_minute_num(check_time_str: str) -> int:
 
 def upsert_symmetry_log_row(new_row: dict, league: str = "nba"):
     """Thread-safe wrapper: serialises all read-modify-write cycles on a league's symmetry log CSV."""
-    with _FILE_LOCK:
+    with league_lock(league):
         _upsert_symmetry_log_rows_unlocked([new_row], league=league)
 
 
@@ -547,6 +549,8 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
         item_li = str(item.get("LI") or "").strip()
         if item_li and item_li != target_champ:
             continue
+        if health is not None:
+            health["targets"] = True
         detail_path = (
             f"/service-api/LiveFeed/GetGameZip?id={gid}&lng=en&isSubGames=true"
             f"&GroupEvents=true&allEventsGroupSubGames=true&countevents=500&grMode=4&marketType=1"
@@ -804,20 +808,11 @@ def fetch_active_match_urls(domain: str, league: str = "nba") -> list:
 
 
 def get_required_interval(elapsed_mins: float, close_min: float = 36.0) -> int:
-    """
-    Adaptive polling schedule relative to league Barem close minute (36.0 NBA / 30.0 Euro):
-    - close_min - 1 to close_min: 10s (Barem closing decision window!)
-    - close_min - 2 to close_min - 1: 30s
-    - close_min - 4 to close_min - 2: 60s
-    - close_min - 6 to close_min - 4: 120s
-    - close_min - 12 to close_min - 6: 180s
-    - earlier: 300s
-    - close_min+: 60s (Waiting for final score, no CSV logging)
-    """
+    """Seconds between checkpoints, accelerated in the last 90 seconds of Q3."""
     if elapsed_mins >= close_min:
         return 60
     elif elapsed_mins >= close_min - 1.5:
-        return 4
+        return 3
     elif elapsed_mins >= close_min - 2.2:
         return 10
     elif elapsed_mins >= close_min - 4.0:
@@ -920,7 +915,7 @@ def merge_cloud_backups(league: str = "nba"):
         _LAST_MERGE_SIG[league] = cur_sig
 
 
-def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool = False) -> int:
+def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool = False, *, background=False) -> int:
     cfg = get_league_config(league)
     paths = _get_scraper_paths(league)
     tag = cfg["key"].upper()
@@ -930,13 +925,14 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     pace_ppm = float(cfg.get("pace_pts_per_min", 4.4))
     barem_ranges = cfg["barem_ranges"]
     init_csv(league)
-    merge_cloud_backups(league)
+    if not background:
+        merge_cloud_backups(league)
     start_ts = time.time()
 
     health = {}
     api_games = fetch_all_live_games_via_api(domain, league=league, health=health)
     source = "api" if api_games else "ssr" if not health.get("ok") else "api_empty"
-    if api_games:
+    if api_games or (health.get("ok") and not health.get("targets")):
         print(f"[{tag}] Found {len(api_games)} active {cfg['short_name']} matches via LiveFeed API.")
     else:
         try:
@@ -956,7 +952,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
                 source = "ssr"
                 api_games.append(d)
 
-    if not api_games and not health.get("ok"):
+    if not api_games and (not health.get("ok") or health.get("targets")):
         raise ConnectionError("Canlı liste doğrulanamadı. Son kayıt korundu.")
 
     matches_path = paths["matches_path"]
@@ -1151,7 +1147,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             print(f"  [{tag} THROTTLED] {team1} vs {team2} ({check_time}): next log in {rem_wait}s.")
 
     record_scan(BASE_DIR, league, source, start_ts, live_cards)
-    live_poll_speed = min(20, recommended_poll_speed)
+    live_poll_speed = min(12, recommended_poll_speed)
 
     state_payload = {
         "scan_started": start_ts,
@@ -1168,6 +1164,8 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
         json.dump(state_payload, f, ensure_ascii=False, indent=2)
     os.replace(tmp_state, paths["state_file"])
 
+    if background:
+        return live_poll_speed
     try:
         now_settle = time.time()
         last_settle = _LAST_SETTLE_TS.get(league, 0.0)
@@ -1186,12 +1184,14 @@ def run_auto_scraper(force_manual=False, league: str = "all"):
     domain = discover_active_domain()
     print(f"[v2.1 Multi-League Engine] Active 1xBet/Mirror domain: {domain}")
     leagues = ("nba", "nba2k27", "euro") if str(league or "all").lower() == "all" else (str(league).lower(),)
-    poll_speeds = []
-    for lg in leagues:
+    def scan(lg):
         try:
-            poll_speeds.append(_scrape_single_league(domain, league=lg, force_manual=force_manual))
+            return _scrape_single_league(domain, league=lg, force_manual=force_manual)
         except Exception as e:
             print(f"[{lg.upper()}] Scrape cycle error: {e}")
+            return 5
+    with ThreadPoolExecutor(max_workers=len(leagues)) as pool:
+        poll_speeds = list(pool.map(scan, leagues))
     return min(poll_speeds) if poll_speeds else 20
 
 

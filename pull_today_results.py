@@ -196,6 +196,7 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
     ctx = ssl._create_unverified_context()
     days_back = max(1, min(400, int(days_back)))
 
+    received = 0
     all_raw_games = []
     conn, host_hdr = _open_keepalive_results_conn(ctx)
 
@@ -218,8 +219,9 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
                 body = resp.read().decode("utf-8", errors="ignore")
                 if resp.status == 200 and body:
                     data = json.loads(body)
-                    items = data.get("items", [])
+                    items = data.get("items")
                     if isinstance(items, list):
+                        received += 1
                         all_raw_games.extend(items)
                     break
             except Exception:
@@ -234,6 +236,8 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
     except Exception:
         pass
 
+    if not received:
+        raise ConnectionError(f"{league} result feed unavailable")
     if not all_raw_games:
         _settle_for_league(league)
         return 0

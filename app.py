@@ -10,6 +10,7 @@ import pandas as pd
 import requests
 import streamlit as st
 
+from check_health import stale
 from league_config import LEAGUE_CONFIGS
 
 st.set_page_config(page_title="CyberLeague • Veri merkezi", layout="wide")
@@ -79,6 +80,50 @@ def card(g):
 <span class="info-strip-val">{periods}</span></div><div class="{grid}">{boxes}</div></div>""",unsafe_allow_html=True)
 
 
+def health_panel():
+    try:
+        report = json.loads(load_file("observations/quality.json"))
+        quality = report["leagues"][league]
+    except (requests.RequestException, ValueError, KeyError):
+        st.warning("Veri kalitesi raporu alınamadı.")
+        return
+    now = time.time()
+    labels = {"publisher":"GitHub yayını"}
+    for lg, title in names.items():
+        labels[lg] = title
+        labels[lg+"_results"] = title+" sonuçları"
+    errors = stale(report, now)
+    if errors:
+        st.error("Geciken akışlar · "+" · ".join(labels[k] for k in errors))
+    workers = report["workers"]
+    def age(key):
+        item = workers.get(key,{})
+        if item.get("error"):
+            return "Yeniden deneniyor"
+        return f"{max(0,int(now-item['ok']))} sn önce" if item.get("ok") else "Bekleniyor"
+    st.caption(f"Son başarılı tarama {age(league)} · Sonuç kontrolü {age(league+'_results')} · "
+               f"Sonuç bekleyen {len(quality['awaiting_result'])} maç")
+    with st.expander("Günlük veri kalitesi ve eksik kayıtlar"):
+        daily = []
+        for day,d in sorted(quality["days"].items(),reverse=True):
+            daily.append({"Tarih":day,"Biten":d["total"],"Kullanılabilir":d["covered"],
+                          "Hiç kayıt yok":len(d["missed_games"]),
+                          "Kapanış eksik":len(d["missing_close"]),
+                          "Son 3 dakikada boşluk":len(d["missing_minutes"])})
+        st.dataframe(pd.DataFrame(daily),hide_index=True)
+        st.caption("Son üç dakikadaki eksikler, dakika CSV’sine göre hesaplanır. Kapalı marketler de eksik görünebilir.")
+        if daily:
+            day = st.selectbox("İncelenecek gün", [d["Tarih"] for d in daily],key=league+"_day")
+            d = quality["days"][day]
+            st.write("Hiç kayıt yok · "+(", ".join(d["missed_games"]) or "Yok"))
+            st.write("Kapanış eksik · "+(", ".join(d["missing_close"]) or "Yok"))
+            if d["missing_minutes"]:
+                st.dataframe(pd.DataFrame([{"Maç":gid,"Eksik dakikalar":", ".join(map(str,mins))}
+                                           for gid,mins in d["missing_minutes"].items()]),hide_index=True)
+        if quality["awaiting_result"]:
+            st.write("Sonuç bekleyenler · "+", ".join(quality["awaiting_result"]))
+
+
 @st.fragment(run_every=30)
 def dashboard():
     frames = {}
@@ -116,6 +161,7 @@ def dashboard():
         else:
             col.metric(label,value)
     st.caption(f"Kullanılabilir maçlar · Q3 {cfg['decision_min']}. dakika kaydı, en az iki geçerli oran ve maç sonucu bulunan tekil maçlar.")
+    health_panel()
     if page=="Canlı takip":
         visible = [g for g in games if search in (g["team_home"]+" "+g["team_away"]).casefold() and (not only or g["odds"])]
         if not visible and scan:
