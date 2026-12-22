@@ -1,7 +1,7 @@
 import os
 import shutil
 import pandas as pd
-from period_predictor import get_league_config, get_range_from_score
+from league_config import get_league_config, get_range_from_score
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 _IS_GH_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"

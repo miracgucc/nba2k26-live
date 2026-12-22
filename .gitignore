@@ -36,3 +36,6 @@ runtime_*.json
 
 *match_log_timestamps.json
 !tests/test_court.py
+
+observations/
+!tests/test_collection.py

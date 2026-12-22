@@ -17,19 +17,10 @@ if "_LAST_SETTLE_TS" not in globals():
 
 TR_TZ = timezone(timedelta(hours=3))
 
-import numpy as np
+from observations_store import record_scan
+from league_config import get_csv_headers, get_league_config
 import pandas as pd
 
-from period_predictor import (
-    BAREM_RANGES,
-    analyze_barem_symmetry,
-    analyze_smart_35m_decision,
-    build_q3_q4_streak_signal,
-    get_csv_headers,
-    get_league_config,
-    get_range_from_score,
-    predict_live_inplay,
-)
 from pull_today_results import (
     _open_keepalive_results_conn,
     discover_active_domain,
@@ -938,14 +929,13 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     close_min = float(cfg["close_min"])
     pace_ppm = float(cfg.get("pace_pts_per_min", 4.4))
     barem_ranges = cfg["barem_ranges"]
-    default_cluster = cfg["cluster_ranges"][len(cfg["cluster_ranges"]) // 2][0]
-
     init_csv(league)
     merge_cloud_backups(league)
     start_ts = time.time()
 
     health = {}
     api_games = fetch_all_live_games_via_api(domain, league=league, health=health)
+    source = "api" if api_games else "ssr" if not health.get("ok") else "api_empty"
     if api_games:
         print(f"[{tag}] Found {len(api_games)} active {cfg['short_name']} matches via LiveFeed API.")
     else:
@@ -963,6 +953,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
         for match_url in match_urls:
             d = extract_ssr_match_data(match_url)
             if "error" not in d:
+                source = "ssr"
                 api_games.append(d)
 
     if not api_games and not health.get("ok"):
@@ -975,14 +966,6 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             shutil.copyfile(paths["seed_matches"], matches_path)
         except Exception:
             pass
-    if os.path.exists(matches_path) and os.path.getsize(matches_path) > 0:
-        try:
-            df_matches = pd.read_csv(matches_path)
-        except Exception:
-            df_matches = pd.DataFrame()
-    else:
-        df_matches = pd.DataFrame()
-
     ts_file = paths["ts_file"]
     log_timestamps = {}
     if os.path.exists(ts_file):
@@ -1021,15 +1004,6 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
                     "completed_quarters": [],
                     "live_q_score": "0-0",
                     "odds": {},
-                    "barem_probs": {},
-                    "predicted_total": round(cfg["prior_q"] * 4.0, 1),
-                    "predicted_home_final": round(cfg["prior_q"] * 2.0, 1),
-                    "predicted_away_final": round(cfg["prior_q"] * 2.0, 1),
-                    "best_cluster_name": default_cluster,
-                    "best_cluster_prob": 0.0,
-                    "value_range": "-",
-                    "highest_prob_range": "-",
-                    "dutch_odd": 0.0,
                     "is_barem_open": False,
                     "updated_at": datetime.now(TR_TZ).strftime("%H:%M:%S"),
                 }
@@ -1107,40 +1081,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
 
         full_odds = {b[0]: odds_dict.get(b[0], 99.0) for b in barem_ranges}
 
-        res_pred = predict_live_inplay(
-            df=df_matches,
-            team_home=team1,
-            team_away=team2,
-            current_quarter=min(4, current_quarter),
-            home_live_score=home_live_score,
-            away_live_score=away_live_score,
-            remaining_mins=remaining_mins,
-            completed_quarters=completed_quarters[:3],
-            quarter_length=q_len,
-            league=league,
-        )
-        barem_probs = res_pred.get("barem_probs", {})
-        _cur_h_sc = sum(int(q[0]) for q in completed_quarters[:3]) + int(home_live_score)
-        _cur_a_sc = sum(int(q[1]) for q in completed_quarters[:3]) + int(away_live_score)
-        sym_info = analyze_barem_symmetry(
-            full_odds,
-            barem_probs,
-            league=league,
-            proj_tot=float(res_pred.get("predicted_total", 0.0) or 0.0),
-            score_gap=abs(_cur_h_sc - _cur_a_sc),
-        )
-        is_barem_open = (
-            any(v < 90.0 for v in full_odds.values()) or bool(sym_info.get("is_locked_fav", False))
-        ) and total_match_elapsed < close_min
-
-        if len(completed_quarters) >= 3:
-            q3_total_for_signal = completed_quarters[2][0] + completed_quarters[2][1]
-        elif current_quarter == 3:
-            el_q3 = max(1.0, q_len - remaining_mins)
-            q3_total_for_signal = int(round(((home_live_score + away_live_score) / el_q3) * q_len))
-        else:
-            q3_total_for_signal = int(round(cfg["prior_q"]))
-        q3_q4_sig = build_q3_q4_streak_signal(df_matches, team1, team2, q3_score=q3_total_for_signal, league=league)
+        is_barem_open = bool(odds_dict) and total_match_elapsed < close_min
 
         req_interval = get_required_interval(total_match_elapsed, close_min=close_min)
         recommended_poll_speed = min(recommended_poll_speed, req_interval)
@@ -1160,26 +1101,14 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
                 "status": "BAREM_OPEN" if is_barem_open else "WAITING_FINAL",
                 "completed_quarters": completed_quarters,
                 "live_q_score": f"{home_live_score}-{away_live_score}",
-                "odds": full_odds,
-                "barem_probs": barem_probs,
-                "clusters": res_pred.get("clusters", {}),
-                "predicted_total": res_pred.get("predicted_total", 0.0),
-                "predicted_home_final": res_pred.get("predicted_home_final", 0.0),
-                "predicted_away_final": res_pred.get("predicted_away_final", 0.0),
-                "best_cluster_name": sym_info.get("best_cluster_name") or res_pred.get("best_cluster_name", ""),
-                "best_cluster_prob": sym_info.get("best_cluster_prob") or res_pred.get("best_cluster_prob", 0.0),
-                "h2h_sample_size": res_pred.get("sample_size", 0),
-                "q3_q4_signal": q3_q4_sig,
-                "value_range": sym_info["value_range"],
-                "highest_prob_range": sym_info["highest_prob_range"],
-                "bookie_fav_1": sym_info["bookie_fav_1"],
-                "bookie_fav_1_odd": sym_info["bookie_fav_1_odd"],
-                "bookie_fav_2": sym_info["bookie_fav_2"],
-                "bookie_fav_2_odd": sym_info["bookie_fav_2_odd"],
-                "symmetry_gap": sym_info["symmetry_gap"],
-                "is_symmetric_trap": sym_info["is_symmetric_trap"],
-                "dutch_odd": sym_info["dutch_odd"],
-                "best_ev_pct": sym_info["best_ev_pct"],
+                "odds": odds_dict,
+                "clock_raw_sec": data.get("timeInSeconds"),
+                "elapsed_sec": round(total_match_elapsed * 60),
+                "clock_source": "estimated" if time_in_seconds <= 0 else (
+                    "game" if time_in_seconds > q_secs else "quarter"),
+                "locked_count": sum(bool(o.get("isLocked")) for o in data.get("outcomes", [])),
+                "score_raw": [data.get("score1"), data.get("score2")],
+                "score_matches_periods": (ps_cum_h, ps_cum_a) == (total_home, total_away),
                 "is_barem_open": is_barem_open,
                 "updated_at": datetime.now(TR_TZ).strftime("%H:%M:%S"),
             }
@@ -1208,19 +1137,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             }
             for b_name, col_name in cfg["barem_odd_cols"].items():
                 row[col_name] = full_odds[b_name]
-            for b_name, col_name in cfg["barem_prob_cols"].items():
-                row[col_name] = barem_probs.get(b_name, 0.0)
-            row.update(
-                {
-                    "highest_prob_range": sym_info["highest_prob_range"],
-                    "value_range": sym_info["value_range"],
-                    "best_cluster_name": res_pred.get("best_cluster_name", ""),
-                    "best_cluster_prob": res_pred.get("best_cluster_prob", 0.0),
-                    "actual_score": "",
-                    "actual_range": "",
-                    "status": "PENDING",
-                }
-            )
+            row["status"] = "PENDING"
             upsert_symmetry_log_row(row, league=league)
             log_timestamps[game_id_str] = now_ts
             with open(ts_file, "w", encoding="utf-8") as f:
@@ -1228,13 +1145,12 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
 
             print(
                 f"  [{tag} LOGGED] {team1} vs {team2} | {check_time} | Score: {total_home}-{total_away} | "
-                f"Fav: {sym_info['highest_prob_range']} ({sym_info['bookie_fav_1_odd']}) | "
-                f"Value: {sym_info['value_range']} | Cluster: {res_pred.get('best_cluster_name')} ({res_pred.get('best_cluster_prob')}%)"
             )
         else:
             rem_wait = int(req_interval - elapsed_since_last)
             print(f"  [{tag} THROTTLED] {team1} vs {team2} ({check_time}): next log in {rem_wait}s.")
 
+    record_scan(BASE_DIR, league, source, start_ts, live_cards)
     live_poll_speed = min(20, recommended_poll_speed)
 
     state_payload = {
@@ -1262,276 +1178,8 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     except Exception as e:
         print(f"[{tag}] Auto-settle warning: {e}")
 
-    if cfg["key"] == "nba" and os.environ.get("GITHUB_ACTIONS") == "true":
-        try:
-            _update_live_bet_signal_file(live_cards, paths, domain)
-        except Exception as e:
-            print(f"[{tag}] Live bet signal update warning: {e}")
-
     print(f"[{tag} POLL_SPEED] {live_poll_speed} (Completed in {round(time.time() - start_ts, 2)}s)")
     return live_poll_speed
-
-
-_BAREM_META_2K26 = {
-    "160_or_less": {"tr": "160 veya daha az", "en": "160 or less", "t_id": 1838},
-    "161-170": {"tr": "161-170", "en": "161-170", "t_id": 1839},
-    "171-180": {"tr": "171-180", "en": "171-180", "t_id": 1840},
-    "181-190": {"tr": "181-190", "en": "181-190", "t_id": 1841},
-    "191-200": {"tr": "191-200", "en": "191-200", "t_id": 1842},
-    "201-210": {"tr": "201-210", "en": "201-210", "t_id": 1843},
-    "211-220": {"tr": "211-220", "en": "211-220", "t_id": 1844},
-    "221-230": {"tr": "221-230", "en": "221-230", "t_id": 1845},
-    "231+": {"tr": "231 veya daha fazla", "en": "231 or more", "t_id": 1846},
-}
-
-
-def discover_active_melbet_domain() -> str:
-    """Query Melbet's permanent master edge IP (178.253.29.189 / 91.186.206.142) to get the latest unblocked TR domain."""
-    import socket
-    ctx = ssl._create_unverified_context()
-    for ip, host in [("178.253.29.189", "melbet.com"), ("91.186.206.142", "melbet.org")]:
-        try:
-            with socket.create_connection((ip, 443), timeout=4) as s:
-                with ctx.wrap_socket(s, server_hostname=host) as ss:
-                    ss.sendall(
-                        f"GET /tr/live/basketball HTTP/1.1\r\nHost: {host}\r\nUser-Agent: Mozilla/5.0\r\nConnection: close\r\n\r\n".encode()
-                    )
-                    head = ss.recv(2048).decode("utf-8", errors="ignore")
-                    m = re.search(r"Location:\s*(https?://[^/\r\n]+)", head, re.IGNORECASE)
-                    if m:
-                        return m.group(1).strip()
-        except Exception:
-            pass
-    return "https://melbet-56831.pro"
-
-
-def _send_telegram_alert_if_configured(sig: dict):
-    """Send a Telegram push notification when a new 35m OYNA signal triggers (if configured)."""
-    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    cfg_file = os.path.join(BASE_DIR, "telegram_config.json")
-    if (not token or not chat_id) and os.path.exists(cfg_file):
-        try:
-            with open(cfg_file, "r", encoding="utf-8") as f:
-                tcfg = json.load(f)
-                token = token or str(tcfg.get("bot_token", "")).strip()
-                chat_id = chat_id or str(tcfg.get("chat_id", "")).strip()
-        except Exception:
-            pass
-    if not token or not chat_id:
-        return
-    sent_file = os.path.join(BASE_DIR, "sent_telegram_signals.json")
-    sent_ids = []
-    if os.path.exists(sent_file):
-        try:
-            with open(sent_file, "r", encoding="utf-8") as f:
-                sent_ids = json.load(f)
-        except Exception:
-            sent_ids = []
-    sid = sig.get("signal_id", "")
-    if not sid or sid in sent_ids:
-        return
-    msg = (
-        f"🚨 *NBA 2K26 GECE OTO-PİLOT — OYNA SİNYALİ!*\n\n"
-        f"🏀 *Maç:* {sig.get('game_name')}\n"
-        f"⏱ *Dakika:* {sig.get('elapsed_mins')} dk | *Skor:* `{sig.get('current_score')}` (Fark: {sig.get('score_gap')})\n"
-        f"🎯 *Seçilen Barem:* `{sig.get('target_barem_tr')}` ({sig.get('pick_type')})\n"
-        f"📈 *Canlı Oran:* *{sig.get('target_odd'):.2f}*\n"
-        f"💰 *Önerilen Tutar:*\n"
-        f"  • 8.000 TL Kasa: `{sig.get('stakes', {}).get('kasa_8000', 400)} TL`\n"
-        f"  • 10.000 TL Kasa: `{sig.get('stakes', {}).get('kasa_10000', 500)} TL`\n"
-        f"  • 20.000 TL Kasa: `{sig.get('stakes', {}).get('kasa_20000', 1000)} TL`\n"
-        f"📌 *Kural:* {sig.get('zone_badge')}"
-    )
-    try:
-        url = f"https://api.telegram.org/bot{token}/sendMessage"
-        payload = json.dumps({"chat_id": chat_id, "text": msg, "parse_mode": "Markdown"}).encode("utf-8")
-        req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
-        urllib.request.urlopen(req, timeout=6)
-        sent_ids.append(sid)
-        with open(sent_file, "w", encoding="utf-8") as f:
-            json.dump(sent_ids[-100:], f)
-    except Exception as e:
-        print(f"[TELEGRAM] Notification warning: {e}")
-
-
-def _update_live_bet_signal_file(live_cards: list, paths: dict, domain: str):
-    """Build live_bet_signal.json for mobile 1xBet/Melbet night auto-pilot (works 24/7 while PC is off)."""
-    cfg = get_league_config("nba")
-    barems = [b[0] for b in cfg["barem_ranges"]]
-    odd_cols = cfg["barem_odd_cols"]
-    csv_path = paths["csv_path"]
-    df_log = pd.read_csv(csv_path) if (os.path.exists(csv_path) and os.path.getsize(csv_path) > 0) else pd.DataFrame()
-
-    chain_hist = []
-    recent_history = []
-    if not df_log.empty and "status" in df_log.columns:
-        df_c = df_log.copy()
-        df_c["_min"] = df_c["check_time"].astype(str).str.extract(r"Minute\s+(\d+)", expand=False).astype(float).fillna(0.0)
-        df_c["_gid_num"] = df_c["game_id"].astype(str).str.extract(r"(\d+)", expand=False).astype(float).fillna(0.0)
-        df_cl = df_c[df_c["_min"] >= 32].sort_values(["_gid_num", "_min"]).groupby("game_id", as_index=False).last().sort_values(["_gid_num", "_min"]).tail(25).reset_index(drop=True)
-        for _, r in df_cl.iterrows():
-            gid = str(r.get("game_id", "")).strip()
-            act_b = str(r.get("actual_range", "")).strip()
-            om = {b: float(r.get(odd_cols[b], 99) or 99) for b in barems}
-            valid_om = sorted([(b, v) for b, v in om.items() if 1.001 < v < 85.0], key=lambda x: x[1])
-            f1 = valid_om[0][0] if valid_om else str(r.get("highest_prob_range", "")).strip()
-            o1 = valid_om[0][1] if valid_om else 99.0
-            f2 = valid_om[1][0] if len(valid_om) >= 2 else "-"
-            o2 = valid_om[1][1] if len(valid_om) >= 2 else 99.0
-            try:
-                p1, p2 = str(r.get("current_score", "0-0")).split("-")
-                cur_tot = int(p1.strip()) + int(p2.strip())
-                gap = abs(int(p1.strip()) - int(p2.strip()))
-            except Exception:
-                cur_tot, gap = 0, 0
-            g_this = df_c[(df_c["game_id"] == gid) & (df_c["_min"] <= r["_min"])].sort_values("_min")
-            sm = analyze_smart_35m_decision(
-                fav1_barem=f1,
-                fav1_odd=o1,
-                fav2_barem=f2,
-                fav2_odd=o2,
-                game_id=gid,
-                df_log=g_this,
-                recent_chain=chain_hist[-10:],
-                score_gap=gap,
-                cur_tot=cur_tot,
-                elapsed_mins=float(r["_min"]) + 0.5,
-                odds_map=om,
-                league="nba",
-                proj_tot=208.2,
-            )
-            is_pass = str(sm.get("zone_type", "")).startswith("PASS_")
-            p_bs = sm.get("primary_barems") or [f1]
-            tb = p_bs[0] if p_bs else f1
-            is_f2 = (tb == f2)
-            to = o2 if is_f2 else o1
-            meta = _BAREM_META_2K26.get(tb, {"tr": tb, "en": tb, "t_id": 0})
-            st_done = str(r.get("status", "")) == "COMPLETED" and act_b in barems
-            recent_history.append({
-                "signal_id": f"{gid}_35m",
-                "game_id": gid,
-                "raw_game_id": gid.replace("CB-", ""),
-                "date": str(r.get("date", ""))[:10],
-                "game_name": str(r.get("game_name", "")).replace(" (cyber)", ""),
-                "current_score": str(r.get("current_score", "")),
-                "score_gap": gap,
-                "decision": "PAS" if is_pass else "OYNA",
-                "pick_type": "PAS" if is_pass else ("2. Favori" if is_f2 else "1. Favori"),
-                "target_barem": "" if is_pass else tb,
-                "target_barem_tr": "" if is_pass else meta["tr"],
-                "target_t_id": 0 if is_pass else meta["t_id"],
-                "target_odd": 0.0 if is_pass else round(float(to), 2),
-                "zone_badge": sm.get("zone_badge", ""),
-                "actual_score": str(r.get("actual_score", "")) if st_done else "",
-                "actual_range": act_b if st_done else "",
-                "result": ("PAS" if is_pass else ("TUTTU" if act_b == tb else "YATTI")) if st_done else "BEKLIYOR",
-            })
-            if st_done and f1 in barems:
-                chain_hist.append({"raw_shift": barems.index(act_b) - barems.index(f1)})
-
-    prev_sh = chain_hist[-1]["raw_shift"] if chain_hist else 0
-    prev2_sh = chain_hist[-2]["raw_shift"] if len(chain_hist) >= 2 else 0
-
-    active_signals = []
-    live_matches_35m = []
-    for lc in live_cards:
-        gid = str(lc.get("game_id", "")).strip()
-        el = float(lc.get("elapsed_mins", 0.0) or 0.0)
-        om = lc.get("odds", {}) or {}
-        f1 = str(lc.get("bookie_fav_1") or lc.get("highest_prob_range") or "-")
-        o1 = float(lc.get("bookie_fav_1_odd", 99.0) or 99.0)
-        f2 = str(lc.get("bookie_fav_2") or "-")
-        o2 = float(lc.get("bookie_fav_2_odd", 99.0) or 99.0)
-        h_sc = int(lc.get("home_score", 0) or 0)
-        a_sc = int(lc.get("away_score", 0) or 0)
-        gap = abs(h_sc - a_sc)
-        g_this = df_log[df_log["game_id"] == gid] if (not df_log.empty and "game_id" in df_log.columns) else pd.DataFrame()
-        sm = analyze_smart_35m_decision(
-            fav1_barem=f1,
-            fav1_odd=o1,
-            fav2_barem=f2,
-            fav2_odd=o2,
-            game_id=gid,
-            df_log=g_this,
-            recent_chain=chain_hist[-10:],
-            score_gap=gap,
-            cur_tot=h_sc + a_sc,
-            elapsed_mins=el,
-            odds_map=om,
-            league="nba",
-            proj_tot=float(lc.get("predicted_total", 208.2) or 208.2),
-        )
-        is_pass = str(sm.get("zone_type", "")).startswith("PASS_")
-        p_bs = sm.get("primary_barems") or [f1]
-        tb = p_bs[0] if p_bs else f1
-        is_f2 = (tb == f2)
-        to = o2 if is_f2 else o1
-        meta = _BAREM_META_2K26.get(tb, {"tr": tb, "en": tb, "t_id": 0})
-        in_window = (33.0 <= el <= 35.9) and bool(lc.get("is_barem_open", False))
-        sig_item = {
-            "signal_id": f"{gid}_35m",
-            "game_id": gid,
-            "raw_game_id": gid.replace("CB-", ""),
-            "game_name": f"{lc.get('team_home', '')} vs {lc.get('team_away', '')}".replace(" (cyber)", ""),
-            "home_team": str(lc.get("team_home", "")).replace(" (cyber)", "").strip(),
-            "away_team": str(lc.get("team_away", "")).replace(" (cyber)", "").strip(),
-            "quarter": int(lc.get("quarter", 1) or 1),
-            "elapsed_mins": round(el, 1),
-            "in_decision_window_35m": in_window,
-            "is_barem_open": bool(lc.get("is_barem_open", False)),
-            "current_score": f"{h_sc}-{a_sc}",
-            "score_gap": gap,
-            "fav1_barem": f1,
-            "fav1_odd": round(o1, 2) if o1 < 85 else 0.0,
-            "fav2_barem": f2,
-            "fav2_odd": round(o2, 2) if o2 < 85 else 0.0,
-            "decision": "PAS" if is_pass else "OYNA",
-            "pick_type": "PAS" if is_pass else ("2. Favori" if is_f2 else "1. Favori"),
-            "target_barem": "" if is_pass else tb,
-            "target_barem_tr": "" if is_pass else meta["tr"],
-            "target_barem_en": "" if is_pass else meta["en"],
-            "target_t_id": 0 if is_pass else meta["t_id"],
-            "target_odd": 0.0 if is_pass else round(float(to), 2),
-            "min_acceptable_odd": 0.0 if is_pass else round(max(1.50, float(to) - 0.15), 2),
-            "zone_type": sm.get("zone_type", ""),
-            "zone_badge": sm.get("zone_badge", ""),
-            "stakes": {
-                "kasa_8000": 0 if is_pass else (320 if is_f2 else 400),
-                "kasa_10000": 0 if is_pass else (400 if is_f2 else 500),
-                "kasa_15000": 0 if is_pass else (600 if is_f2 else 750),
-                "kasa_20000": 0 if is_pass else (800 if is_f2 else 1000),
-            },
-            "updated_at_tr": datetime.now(TR_TZ).strftime("%Y-%m-%d %H:%M:%S"),
-        }
-        live_matches_35m.append(sig_item)
-        if in_window and not is_pass and 1.50 <= to < 85.0:
-            active_signals.append(sig_item)
-            _send_telegram_alert_if_configured(sig_item)
-
-    melbet_dom = discover_active_melbet_domain()
-    payload = {
-        "engine_version": "v7.1-selective-calibrated",
-        "updated_at_tr": datetime.now(TR_TZ).strftime("%Y-%m-%d %H:%M:%S"),
-        "timestamp": round(time.time(), 2),
-        "active_domain": domain,
-        "active_melbet_domain": melbet_dom,
-        "active_melbet_nba2k26_url": f"{melbet_dom}/tr/live/basketball/2935701-nba-2k26-cyber-league",
-        "chain_state": {
-            "prev_shift": prev_sh,
-            "prev2_shift": prev2_sh,
-        },
-        "has_active_play_signal": len(active_signals) > 0,
-        "current_play_signal": active_signals[0] if active_signals else None,
-        "active_signals": active_signals,
-        "live_matches": live_matches_35m,
-        "recent_history": recent_history[-18:][::-1],
-    }
-    sig_path = os.path.join(BASE_DIR, "live_bet_signal.json")
-    tmp_sig = sig_path + ".tmp"
-    with open(tmp_sig, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-    os.replace(tmp_sig, sig_path)
 
 
 def run_auto_scraper(force_manual=False, league: str = "all"):
