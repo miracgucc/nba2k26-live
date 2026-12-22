@@ -3,6 +3,7 @@ from html import escape
 import io
 import json
 import time
+import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -14,13 +15,24 @@ from check_health import stale
 from league_config import LEAGUE_CONFIGS
 
 st.set_page_config(page_title="CyberLeague • Veri merkezi", layout="wide")
-ROOT = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/live-data/"
+ROOT = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/"
 TR = timezone(timedelta(hours=3))
 
 
-@st.cache_data(ttl=30, max_entries=18)
-def load_file(name):
-    response = requests.get(ROOT + name, params={"t": int(time.time() // 30)}, timeout=6)
+@st.cache_data(ttl=25)
+def revision():
+    try:
+        ref = subprocess.check_output(
+            ["git","ls-remote","https://github.com/miracgucc/nba2k26-live.git","refs/heads/live-data"],
+            timeout=6,stderr=subprocess.DEVNULL,text=True)
+        return ref.split()[0]
+    except (OSError, subprocess.SubprocessError, IndexError):
+        return "live-data"
+
+
+@st.cache_data(ttl=40, max_entries=36)
+def load_file(name, rev):
+    response = requests.get(ROOT + rev + "/" + name, timeout=8)
     response.raise_for_status()
     return response.content
 
@@ -49,6 +61,7 @@ a,b,c = st.columns([2,1,1])
 search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold()
 only = b.toggle("Açık oranlar", disabled=page!="Canlı takip")
 if c.button("🔄 Verileri yenile"):
+    revision.clear()
     load_file.clear()
 
 
@@ -80,9 +93,9 @@ def card(g):
 <span class="info-strip-val">{periods}</span></div><div class="{grid}">{boxes}</div></div>""",unsafe_allow_html=True)
 
 
-def health_panel():
+def health_panel(rev):
     try:
-        report = json.loads(load_file("observations/quality.json"))
+        report = json.loads(load_file("observations/quality.json",rev))
         quality = report["leagues"][league]
     except (requests.RequestException, ValueError, KeyError):
         st.warning("Veri kalitesi raporu alınamadı.")
@@ -130,16 +143,19 @@ def health_panel():
 
 @st.fragment(run_every=30)
 def dashboard():
+    rev = revision()
+    if rev == "live-data":
+        st.caption("GitHub önbelleği nedeniyle sayaçlar gecikebilir.")
     frames = {}
     for key in ["matches","log"]:
         try:
-            frames[key] = pd.read_csv(io.BytesIO(load_file(cfg["files"][key+"_cloud"])))
+            frames[key] = pd.read_csv(io.BytesIO(load_file(cfg["files"][key+"_cloud"],rev)))
         except (requests.RequestException,ValueError):
             st.warning("Arşiv dosyası alınamadı.")
     scan = None
     status = "Tarama alınamadı"
     try:
-        scan = json.loads(load_file(f"observations/{league}/latest.json"))
+        scan = json.loads(load_file(f"observations/{league}/latest.json",rev))
         stamp = datetime.fromisoformat(scan["observed_utc"])
         status = f"Son tarama {stamp.astimezone(TR):%d.%m %H:%M:%S} TSİ · {scan['scan_ms']} ms"
         if (datetime.now(timezone.utc)-stamp).total_seconds()>120:
@@ -165,7 +181,7 @@ def dashboard():
         else:
             col.metric(label,value)
     st.caption(f"Kullanılabilir maçlar · Q3 {cfg['decision_min']}. dakika kaydı, en az iki geçerli oran ve maç sonucu bulunan tekil maçlar.")
-    health_panel()
+    health_panel(rev)
     if page=="Canlı takip":
         visible = [g for g in games if search in (g["team_home"]+" "+g["team_away"]).casefold() and (not only or g["odds"])]
         if not visible and scan:
