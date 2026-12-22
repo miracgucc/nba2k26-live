@@ -1,0 +1,284 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
+:root {
+    
+        --bg-app: #f3f5f8;
+        --bg-card: #ffffff;
+        --bg-subcard: #f8fafc;
+        --border-subtle: #e2e8f0;
+        --border-focus: #cbd5e1;
+        --text-primary: #1e293b;
+        --text-secondary: #475569;
+        --text-muted: #64748b;
+        --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04);
+        --pill-bg: #ecfdf5;
+        --pill-border: #a7f3d0;
+        --pill-text: #047857;
+        --score-bg: #eff6ff;
+        --score-border: #bfdbfe;
+        --score-text: #1d4ed8;
+        
+}
+
+.stApp {
+    background-color: var(--bg-app) !important;
+    color: var(--text-primary) !important;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.block-container,
+.stMainBlockContainer,
+[data-testid="stMainBlockContainer"] {
+    padding-top: 3.5rem !important;
+    padding-bottom: 2.5rem !important;
+    max-width: 1460px !important;
+}
+
+/* Command Header */
+.cmd-header {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 1.05rem 1.4rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    box-shadow: var(--shadow-card);
+}
+
+.cmd-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.cmd-sub {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 0.18rem;
+    font-weight: 500;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--pill-bg);
+    border: 1px solid var(--pill-border);
+    color: var(--pill-text);
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.79rem;
+    font-weight: 600;
+}
+
+/* Executive KPI Cards */
+.kpi-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 0.95rem 1.15rem;
+    box-shadow: var(--shadow-card);
+}
+
+.kpi-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    font-weight: 700;
+}
+
+.kpi-val {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0.22rem 0;
+}
+
+.kpi-sub {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* Live Match Card */
+.match-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 1.2rem 1.35rem;
+    margin-bottom: 1.1rem;
+    box-shadow: var(--shadow-card);
+}
+
+.match-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 0.8rem;
+    margin-bottom: 0.9rem;
+}
+
+.teams-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.score-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.25rem;
+    font-weight: 800;
+    background: var(--score-bg);
+    border: 1px solid var(--score-border);
+    color: var(--score-text);
+    padding: 0.28rem 0.85rem;
+    border-radius: 9px;
+}
+
+.info-strip {
+    background: var(--bg-subcard);
+    border: 1px solid var(--border-subtle);
+    padding: 0.6rem 0.9rem;
+    border-radius: 10px;
+}
+
+.info-strip-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.info-strip-val {
+    font-size: 0.91rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-top: 0.15rem;
+}
+
+/* 9-Column / 6-Column Barem Grids */
+.barem-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 0.45rem;
+    margin-top: 0.8rem;
+}
+
+.barem-grid-6 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+}
+
+@media (max-width: 1100px) {
+    .barem-grid, .barem-grid-6 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.barem-box {
+    background: var(--bg-subcard);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 0.55rem 0.35rem;
+    text-align: center;
+    transition: all 0.15s ease;
+}
+
+.barem-box.fav1 {
+    background: var(--fav1-bg);
+    border: 1.5px solid var(--fav1-border);
+}
+
+.barem-box.fav2 {
+    background: var(--fav2-bg);
+    border: 1.5px solid var(--fav2-border);
+}
+
+.barem-box.val-pick {
+    background: var(--val-bg);
+    border: 1.5px solid var(--val-border);
+}
+
+.b-name {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    margin-bottom: 0.2rem;
+}
+
+.b-odd {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--text-primary);
+}
+
+.b-prob {
+    font-size: 0.71rem;
+    color: var(--text-muted);
+    margin-top: 0.15rem;
+    font-weight: 600;
+}
+
+.b-tag {
+    display: inline-block;
+    font-size: 0.62rem;
+    font-weight: 700;
+    padding: 0.12rem 0.42rem;
+    border-radius: 5px;
+    margin-top: 0.22rem;
+}
+
+.section-hdr {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin: 1.35rem 0 0.7rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+/* Soft Button Styling */
+div.stButton > button {
+    border-radius: 9px !important;
+    font-weight: 600 !important;
+    font-size: 0.84rem !important;
+    padding: 0.45rem 0.85rem !important;
+}
+
+
+
+body:has(.night) .stApp {
+        --bg-app: #181c24;
+        --bg-card: #212631;
+        --bg-subcard: #282e3b;
+        --border-subtle: #323949;
+        --border-focus: #434c5e;
+        --text-primary: #e5e9f0;
+        --text-secondary: #d8dee9;
+        --text-muted: #9aa5b8;
+        --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.18);
+        --pill-bg: rgba(16, 185, 129, 0.12);
+        --pill-border: rgba(16, 185, 129, 0.35);
+        --pill-text: #6ee7b7;
+        --score-bg: rgba(59, 130, 246, 0.15);
+        --score-border: rgba(59, 130, 246, 0.35);
+        --score-text: #93c5fd;
+        }
+.match-top{flex-wrap:wrap}
