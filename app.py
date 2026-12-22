@@ -105,11 +105,15 @@ def health_panel():
                f"Sonuç bekleyen {len(quality['awaiting_result'])} maç")
     with st.expander("Günlük veri kalitesi ve eksik kayıtlar"):
         daily = []
+        show_old = st.checkbox("20 Aralık öncesi sonuç arşivini göster",key=league+"_archive")
+        st.caption("Canlı dakika arşivi 20 Aralık 2026’da başladı. Daha eski sonuçlar tarama kaybı sayılmaz.")
         for day,d in sorted(quality["days"].items(),reverse=True):
+            if day < "2026-12-20" and not show_old:
+                continue
             daily.append({"Tarih":day,"Biten":d["total"],"Kullanılabilir":d["covered"],
-                          "Hiç kayıt yok":len(d["missed_games"]),
+                          "Hiç kayıt yok":len(d["missed_games"]) if day >= "2026-12-20" else None,
                           "Kapanış eksik":len(d["missing_close"]),
-                          "Son 3 dakikada boşluk":len(d["missing_minutes"])})
+                          "Son 3 dakikada boşluk":len(d["missing_minutes"]) if day >= "2026-12-20" else None})
         st.dataframe(pd.DataFrame(daily),hide_index=True)
         st.caption("Son üç dakikadaki eksikler, dakika CSV’sine göre hesaplanır. Kapalı marketler de eksik görünebilir.")
         if daily:
