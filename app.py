@@ -14,7 +14,7 @@ import streamlit as st
 from check_health import stale
 from league_config import LEAGUE_CONFIGS
 
-st.set_page_config(page_title="CyberLeague • Veri merkezi", layout="wide")
+st.set_page_config(page_title="CyberLeague | Basketbol", page_icon="🏀", initial_sidebar_state="collapsed", layout="wide")
 ROOT = "https://raw.githubusercontent.com/miracgucc/nba2k26-live/"
 TR = timezone(timedelta(hours=3))
 
@@ -38,29 +38,25 @@ def load_file(name, rev):
 
 
 BASE = Path(__file__).parent
-names = {"nba": "NBA 2K26", "nba2k27": "NBA 2K27", "euro": "Euro Pro"}
-classic = st.sidebar.radio("Çalışma alanı", ["Maç merkezi", "Klasik panel"]) == "Klasik panel"
+names = {"nba":"NBA 2K26","nba2k27":"NBA 2K27","euro":"EuroLeague"}
 css = (BASE / "classic.css").read_text(encoding="utf8")
 st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
-if classic:
-    if st.sidebar.toggle("Koyu tema"):
-        st.markdown('<span class="night"></span>', unsafe_allow_html=True)
-    for col, key in zip(st.columns(3), names):
-        if col.button(("🇪🇺 " if key == "euro" else "🏀 ") + names[key],
-                      type="primary" if st.session_state.get("active","nba")==key else "secondary",
-                      use_container_width=True):
-            st.session_state.active = key
-            st.rerun()
-    league = st.session_state.get("active","nba")
-else:
-    st.markdown((BASE / "court_header.html").read_text(encoding="utf8"), unsafe_allow_html=True)
-    league = st.radio("Lig", list(names), format_func=names.get, horizontal=True, label_visibility="collapsed")
+st.markdown("""<div class="mast"><div class="emblem"></div><div><div class="brand">Cyber<span>League</span></div>
+<div class="tagline">BASKETBOL &nbsp; / &nbsp; VERİ PANELİ</div></div><div class="court"><i></i></div>
+<div class="zone">Türkiye saati<br><strong>UTC +3</strong></div></div>""",unsafe_allow_html=True)
+with st.container(key="leagues"):
+    league = st.radio("Lig", list(names),format_func=names.get,horizontal=True,label_visibility="collapsed")
 cfg = LEAGUE_CONFIGS[league]
-page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler"], horizontal=True, label_visibility="collapsed")
-a,b,c = st.columns([2,1,1])
-search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold()
-only = b.toggle("Açık oranlar", disabled=page!="Canlı takip")
-if c.button("🔄 Verileri yenile"):
+with st.container(key="sections"):
+    page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler"],horizontal=True,label_visibility="collapsed")
+with st.container(key="tools"):
+    a,b,c,e = st.columns([4,2,1.8,1.6],vertical_alignment="center")
+    search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold()
+    only = b.toggle("Açık oranlar") if page=="Canlı takip" else False
+    if c.toggle("Koyu tema",key="night"):
+        st.markdown('<span id="night-mode"></span>',unsafe_allow_html=True)
+    refresh=e.button("Yenile")
+if refresh:
     revision.clear()
     load_file.clear()
 
@@ -74,23 +70,55 @@ def eligible(matches, logs):
 
 
 def card(g):
-    teams = escape(g["team_home"]+" vs "+g["team_away"])
-    secs = g.get("elapsed_sec",0)
-    clock = f"{secs//60:02}:{secs%60:02}"
-    if g.get("clock_source")=="estimated":
-        clock += " (tahmini)"
-    quarters = [f"{h}-{a}" for h,a in g["completed_quarters"]] + [g["live_q_score"]]
-    periods = " · ".join(f"Q{i} {escape(score)}" for i,score in enumerate(quarters,1))
-    boxes = ""
+    pre=g["status"]=="PRE_GAME"
+    secs=g.get("elapsed_sec",0)
+    clock=f"{secs//60:02}:{secs%60:02}" + (" • tahmini" if g.get("clock_source")=="estimated" else "")
+    periods=[] if pre else list(g["completed_quarters"])+[g["live_q_score"].split("-")]
+    width=max(4,len(periods))
+    header="".join(f"<span>{'Q'+str(i+1) if i<4 else 'UZ'}</span>" for i in range(width))
+    lines=""
+    for i,side in enumerate(("home","away")):
+        team=g["team_"+side].replace(" (cyber)","")
+        initials="".join(word[0] for word in team.split()[:3]).upper()
+        scores="".join(f'<span>{escape(str(periods[j][i])) if j<len(periods) else "·"}</span>' for j in range(width))
+        total="—" if pre else int(g[side+"_score"])
+        lines+=f'<div class="team"><b>{escape(initials)}</b>{escape(team)}</div>{scores}<strong>{total}</strong>'
+    boxes=""
     for label in cfg["barem_odd_cols"]:
-        value = g["odds"].get(label)
-        price = f"{value:.2f}" if value else "—"
-        boxes += f'<div class="barem-box"><div class="b-name">{escape(label)}</div><div class="b-odd">{price}</div></div>'
-    grid = "barem-grid-6" if league=="euro" else "barem-grid"
-    st.markdown(f"""<div class="match-card"><div class="match-top">
-<div class="teams-title">{teams}</div><div class="score-badge">{g['home_score']} – {g['away_score']}</div></div>
-<div class="info-strip"><span class="info-strip-label">{clock} · {len(g['odds'])} açık oran</span>
-<span class="info-strip-val">{periods}</span></div><div class="{grid}">{boxes}</div></div>""",unsafe_allow_html=True)
+        value=g["odds"].get(label)
+        price=f"{value:.2f}".replace(".",",") if value else "—"
+        label=label.replace("160 Or Less","≤ 160").replace("131'den Az","≤ 130").replace("170'den Fazla","171+")
+        boxes+=f'<div class="{"priced" if value else "empty"}"><small>{escape(label)}</small><b>{price}</b></div>'
+    state="Başlamadı" if pre else f"Q{int(g['quarter'])} &nbsp; / &nbsp; {clock}"
+    grid="six" if league=="euro" else "nine"
+    market=f'<div class="prices {grid}">{boxes}</div>' if g["odds"] else ""
+    st.markdown(f"""<article class="game"><div class="gamehead"><b class="{"waiting" if pre else "playing"}">{state}</b><span>{len(g["odds"])} açık oran &nbsp; · &nbsp; {escape(g["game_id"])}</span></div>
+<div class="board" style="--periods:{width}"><div class="teamslabel">TAKIM</div>{header}<span>SKOR</span>{lines}</div>{market}</article>""",unsafe_allow_html=True)
+
+
+def archive(df,key,limit):
+    data=df.copy()
+    if key=="matches":
+        data=data.sort_values("date",ascending=False)
+        for side in ("home","away"):
+            data[side+"_team"]=data[side+"_team"].str.replace(" (cyber)","",regex=False)
+        result=pd.DataFrame({"Tarih":data.date,"Ev sahibi":data.home_team,"Skor":data.home_total.astype(str)+" – "+data.away_total.astype(str),
+                             "Deplasman":data.away_team,"Toplam":data.total_score})
+        for i in range(1,5):
+            result[f"Q{i}"]=data[f"home_q{i}"].astype(str)+" – "+data[f"away_q{i}"].astype(str)
+        result["Uzatma"]=data.is_ot.map({0:"—",1:"Var"})
+    else:
+        data["minute"]=data.check_time.str.extract(r"Minute (\d+)",expand=False).astype(float)
+        data=data.sort_values(["date","game_id","minute"],ascending=False)
+        result=pd.DataFrame({"Tarih":data.date,"Maç":data.game_name.str.replace(" (cyber)","",regex=False).str.replace(" vs "," – ",regex=False),
+                             "Süre":data.check_time.str.replace(" - Minute "," · ",regex=False),"Skor":data.current_score})
+        for label,col in cfg["barem_odd_cols"].items():
+            result[label.replace("160 Or Less","≤ 160")]=data[col].replace(99,float("nan"))
+        result["Sonuç"]=data.actual_score
+    result["Maç kodu"]=data.game_id
+    if limit!="Tümü":
+        result=result.head(limit)
+    st.dataframe(result,hide_index=True,height=min(540,40+36*len(result)))
 
 
 def health_panel(rev):
@@ -179,31 +207,24 @@ def dashboard():
     except (requests.RequestException, ValueError, KeyError):
         st.warning(status)
         scan = None
-    if classic:
-        st.markdown(f"""<div class="cmd-header"><div><div class="cmd-title">🏀 {cfg['short_name']}</div>
-<div class="cmd-sub">Canlı Barem • 4 × {int(cfg['quarter_length'])} Dk • Maç Arşivi</div></div>
-<div class="status-pill">{status}</div></div>""",unsafe_allow_html=True)
-    else:
-        st.caption(status)
+    fresh=scan is not None and (datetime.now(timezone.utc)-stamp).total_seconds()<=120
+    st.markdown(f'<div class="headline"><div>{names[league]} <span>/ {page}</span></div><small class="{"fresh" if fresh else "late"}">{status}</small></div>',unsafe_allow_html=True)
     games = scan["games"] if scan else []
     count = eligible(frames["matches"],frames["log"]) if len(frames)==2 else None
     stats = [("Canlı maç",sum(g["status"]!="PRE_GAME" for g in games) if scan else "—"),
              ("Arşiv",len(frames["matches"]) if "matches" in frames else "—"),
              ("Dakika kaydı",len(frames["log"]) if "log" in frames else "—"),
              ("Kullanılabilir maç",f"{count} / 1.000" if count is not None else "—")]
-    for col,(label,value) in zip(st.columns(4),stats):
-        if classic:
-            col.markdown(f'<div class="kpi-card"><div class="kpi-label">{label}</div><div class="kpi-val">{value}</div></div>',unsafe_allow_html=True)
-        else:
-            col.metric(label,value)
-    st.caption(f"Kullanılabilir maçlar · Q3 {cfg['decision_min']}. dakika kaydı, en az iki geçerli oran ve maç sonucu bulunan tekil maçlar.")
-    health_panel(rev)
+    tiles="".join(f'<div><small>{label}</small><b>{value}</b></div>' for label,value in stats)
+    st.markdown(f'<div class="tiles">{tiles}</div>',unsafe_allow_html=True)
+    st.caption(f"Kullanılabilir maçlar için Q3’te {cfg['decision_min']}. dakika kaydı, en az iki geçerli oran ve kesin sonuç aranır.")
     if page=="Canlı takip":
         visible = [g for g in games if search in (g["team_home"]+" "+g["team_away"]).casefold() and (not only or g["odds"])]
         if not visible and scan:
             st.info("Filtreye uyan maç yok." if games else "Bu taramada aktif maç bulunmadı.")
-        for g in visible:
+        for g in sorted(visible,key=lambda item:item["status"]=="PRE_GAME"):
             card(g)
+        health_panel(rev)
         return
     key = "matches" if page=="Maç sonuçları" else "log"
     if key in frames:
@@ -213,8 +234,11 @@ def dashboard():
             teams = df.game_name if key=="log" else df.home_team+" "+df.away_team
             df = df[teams.str.casefold().str.contains(search,regex=False,na=False)]
         limit = st.radio("Son kayıtlar",[10,25,50,"Tümü"],horizontal=True)
-        st.dataframe(df.iloc[::-1].head(len(df) if limit=="Tümü" else limit),hide_index=True)
-        st.download_button("CSV indir",df.to_csv(index=False).encode("utf-8-sig"),cfg["files"][key+"_cloud"],"text/csv")
-
+        if df.empty:
+            st.info("Eşleşen kayıt bulunamadı.")
+        else:
+            archive(df,key,limit)
+        st.download_button("Tüm eşleşmeleri indir · CSV",df.to_csv(index=False).encode("utf-8-sig"),cfg["files"][key+"_cloud"],"text/csv")
+    health_panel(rev)
 
 dashboard()
