@@ -1,0 +1,11 @@
+{
+ "start_tr":"2026-12-27 00:00",
+ "end_exclusive_tr":"2027-01-10 00:00",
+ "discovery":"fd7ff7a4f",
+ "minutes":"c30cdcf79",
+ "timezone":"Europe/Istanbul",
+ "design":"Üç lig ayrı. Sabit 14 günlük aralığa başlangıç saatiyle giren tüm maçlar ayrılır. 26 Aralık keşif sonrası maçları ara dönemdir. Sonuçlar test bitene ve gecikmiş sonuçlar kontrol edilene kadar araştırma raporuna girmez.",
+ "primary":"Her ligde Q3 dakika 35 (Euro 29) kapanışında en az iki geçerli oran (1,001 < oran < 85) ve tekil birinci favori. Birinci favorisi kapalı 10 sayılık aralık olanlarda final isabeti ve Wilson %95 aralığı. Uzatma dahil. Eksik ve uç aralık sayıları ayrıca raporlanır.",
+ "secondary":["Aynı maçlarda ikinci favoriyle karşılaştır, eşit fiyatları ayır.","Q4−Q3 ortalamasının işareti NBA 2K26 için eksi, NBA 2K27 ve Euro için artı mı? Çeyrek toplamı tutarsızsa hariç tut.","0–5 fark grubunda ortalama final toplamı 16+ grubundan NBA 2K27 ve Euro için yüksek mi?","Son iki dakikanın ilk gözleminde favorinin değişme oranı ve sonuç dağılımı."],
+ "guard":"Test süresince analiz parametrelerini değiştirme. Eksik kapanışlara önceki dakikadan fiyat taşıma. Bu test bir seçim modelinin performansını ölçmez."
+}

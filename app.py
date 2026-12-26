@@ -56,7 +56,7 @@ else:
     st.markdown((BASE / "court_header.html").read_text(encoding="utf8"), unsafe_allow_html=True)
     league = st.radio("Lig", list(names), format_func=names.get, horizontal=True, label_visibility="collapsed")
 cfg = LEAGUE_CONFIGS[league]
-page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları"], horizontal=True, label_visibility="collapsed")
+page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler"], horizontal=True, label_visibility="collapsed")
 a,b,c = st.columns([2,1,1])
 search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold()
 only = b.toggle("Açık oranlar", disabled=page!="Canlı takip")
@@ -158,6 +158,10 @@ def dashboard():
     rev = revision()
     if rev == "live-data":
         st.caption("GitHub önbelleği nedeniyle sayaçlar gecikebilir.")
+    if page=="Analizler":
+        from analysis_ui import render
+        render(league,rev,load_file,search)
+        return
     frames = {}
     for key in ["matches","log"]:
         try:
