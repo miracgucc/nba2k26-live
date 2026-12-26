@@ -1,5 +1,7 @@
 """Independent polling loops and a single publisher for the live-data branch."""
 import csv
+from collections import Counter,defaultdict
+from archive_repair import repair,usable
 import json
 import os
 import shutil
@@ -58,48 +60,81 @@ def start_workers(domain):
     return workers
 
 
-def coverage(cfg, matches, rows):
-    days = {}
-    seen, valid, complete = set(), set(), set()
-    minutes = {}
+def coverage(cfg, matches, rows, games=None, fixes=None):
+    games, fixes = games or {}, fixes or {}
+    days, complete = {}, set()
+    seen, minutes, scores = set(), defaultdict(set), defaultdict(list)
+    counts = Counter((r["game_id"],r["check_time"]) for r in rows)
+    n = cfg["decision_min"]
     for r in rows:
         gid = r["game_id"]
         seen.add(gid)
-        minutes.setdefault(gid,set()).add(scraper._extract_minute_num(r["check_time"]))
-        if r["check_time"] == f"Q3 - Minute {cfg['decision_min']}":
-            def usable(col):
-                try:
-                    return 1.001 < float(r[col]) < 85
-                except (ValueError,TypeError):
-                    return False
-            if sum(map(usable,cfg["barem_odd_cols"].values())) >= 2:
-                valid.add(gid)
-    for m in matches:
-        gid = m["game_id"]
+        m = scraper._extract_minute_num(r["check_time"])
+        if r.get("current_score"):
+            scores[gid].append((m,r["current_score"]))
+        if r["check_time"] == f"Q3 - Minute {m}" and sum(usable(r.get(c)) for c in cfg["barem_odd_cols"].values())>=2:
+            minutes[gid].add(m)
+    duplicates = {gid for (gid,t),num in counts.items() if num>1}
+    for match in matches:
+        gid = match["game_id"]
+        if gid in complete:
+            continue
         complete.add(gid)
-        d = days.setdefault(m["date"][:10],dict(total=0,covered=0,missed_games=[],missing_close=[],missing_minutes={}))
+        day = match["date"][:10]
+        d = days.setdefault(day,dict(total=0,covered=0,missed_games=[],missing_close=[],missing_minutes={},details=[],scanned=0))
         d["total"] += 1
-        if gid in valid:
+        info = games.get(gid,{})
+        gaps = sorted(set(range(n-2,n+1))-minutes[gid])
+        bad = False
+        prev = (0,0)
+        for _,score in sorted(scores[gid]):
+            try:
+                h,a = map(int,score.split("-"))
+                bad |= h<prev[0] or a<prev[1] or h>float(match["home_total"]) or a>float(match["away_total"])
+                prev = (h,a)
+            except (ValueError,KeyError,TypeError):
+                bad = True
+        if day < "2026-12-20":
+            reason = "Arşiv öncesi"
+        elif gid in duplicates or bad or info.get("bad_score") and n not in minutes[gid]:
+            reason = "Mükerrer kayıt" if gid in duplicates else "Skor kontrolü gerekli"
+        elif n in minutes[gid]:
             d["covered"] += 1
-        elif gid in seen:
-            d["missing_close"].append(gid)
+            reason = "Ara dakika eksik" if gaps else "Onarıldı" if gid in fixes else "Eksiksiz"
+        elif not info and day <= "2026-12-22":
+            reason = "Ham kayıt yok · neden belirsiz"
+        elif not info.get("scanned"):
+            reason = "Kapanış taraması yok"
+        elif info.get("last",0)>=60*(n-2) and info.get("closed") is not None:
+            reason = "Oranlar erken kesildi"
         else:
-            d["missed_games"].append(gid)
-        gaps = sorted(set(range(cfg["decision_min"]-2,cfg["decision_min"]+1))-minutes.get(gid,set()))
-        if gaps:
-            d["missing_minutes"][gid] = gaps
+            reason = "Yeterli oran yok"
+        if day >= "2026-12-20":
+            if gid not in seen:
+                d["missed_games"].append(gid)
+            elif n not in minutes[gid]:
+                d["missing_close"].append(gid)
+            if gaps:
+                d["missing_minutes"][gid] = gaps
+        d["scanned"] += int(bool(info.get("scanned")))
+        d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),
+            closed=info.get("closed"),fixed=sorted(map(int,fixes.get(gid,{})))))
     return {"days":days,"awaiting_result":sorted(seen-complete)}
 
 
 def snapshot():
     report = {"started":started,"generated":time.time(),"workers":status.copy(),"leagues":{}}
-    for seed, cloud in PAIRS.items():
-        shutil.copyfile(seed, cloud)
     for lg,cfg in LEAGUE_CONFIGS.items():
-        def read(kind):
-            with open(cfg["files"][kind+"_cloud"],encoding="utf-8-sig") as f:
-                return list(csv.DictReader(f))
-        report["leagues"][lg] = coverage(cfg,read("matches"),read("log"))
+        files = cfg["files"]
+        folder = ROOT/lg
+        folder.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(files["matches_seed"],files["matches_cloud"])
+        with open(files["matches_cloud"],encoding="utf-8-sig") as f:
+            matches = list(csv.DictReader(f))
+        games, fixes = repair(folder,cfg,matches,files["log_seed"])
+        shutil.copyfile(files["log_seed"],files["log_cloud"])
+        with open(files["log_cloud"],encoding="utf-8-sig") as f:
+            report["leagues"][lg] = coverage(cfg,matches,list(csv.DictReader(f)),games,fixes)
     ROOT.mkdir(exist_ok=True)
     (ROOT/"quality.json").write_text(json.dumps(report),encoding="utf8")
 
@@ -160,4 +195,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

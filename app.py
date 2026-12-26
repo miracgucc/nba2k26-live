@@ -123,20 +123,32 @@ def health_panel(rev):
         for day,d in sorted(quality["days"].items(),reverse=True):
             if day < "2026-12-20" and not show_old:
                 continue
-            daily.append({"Tarih":day,"Biten":d["total"],"Kullanılabilir":d["covered"],
-                          "Hiç kayıt yok":len(d["missed_games"]) if day >= "2026-12-20" else None,
-                          "Kapanış eksik":len(d["missing_close"]),
-                          "Son 3 dakikada boşluk":len(d["missing_minutes"]) if day >= "2026-12-20" else None})
+            current = day >= "2026-12-20"
+            total = d["total"]
+            daily.append({"Tarih":day,"Biten":total,"Kullanılabilir":d["covered"] if current else None,
+                          "Kullanılabilir %":round(100*d["covered"]/total,1) if current else None,
+                          "Kapanış taraması %":round(100*d["scanned"]/total,1) if day>"2026-12-22" and "scanned" in d else None,
+                          "Onarılan dakika":sum(len(x["fixed"]) for x in d.get("details",[])) if current else None})
         st.dataframe(pd.DataFrame(daily),hide_index=True)
-        st.caption("Son üç dakikadaki eksikler, dakika CSV’sine göre hesaplanır. Kapalı marketler de eksik görünebilir.")
+        st.caption("Tarama yüzdesi son 34 saniyede saatli gözlem bulunan maçları gösterir. Ham arşiv 22 Aralık içinde başladığından önceki ve kısmi günler için hesaplanmaz. Kullanılabilirlik için en az iki geçerli kapanış oranı gerekir.")
         if daily:
             day = st.selectbox("İncelenecek gün", [d["Tarih"] for d in daily],key=league+"_day")
             d = quality["days"][day]
-            st.write("Hiç kayıt yok · "+(", ".join(d["missed_games"]) or "Yok"))
-            st.write("Kapanış eksik · "+(", ".join(d["missing_close"]) or "Yok"))
-            if d["missing_minutes"]:
-                st.dataframe(pd.DataFrame([{"Maç":gid,"Eksik dakikalar":", ".join(map(str,mins))}
-                                           for gid,mins in d["missing_minutes"].items()]),hide_index=True)
+            def clock(sec):
+                return "—" if sec is None else f"{sec//60:02}:{sec%60:02}"
+            def mins(items):
+                return ", ".join(map(str,items)) or "—"
+            if d.get("details"):
+                summary = pd.DataFrame([{"Maç":x["id"],"Durum":x["reason"],
+                    "Son geçerli oran saati":clock(x["last"]),"İlk yetersiz gözlem":clock(x["closed"]),
+                    "Eksik kritik dakikalar":mins(x["gaps"]) if day>="2026-12-20" else "—",
+                    "Onarılan dakikalar":mins(x["fixed"])} for x in d["details"]])
+                st.dataframe(summary,hide_index=True)
+                st.caption("Saatler maç süresidir. İlk yetersiz gözlem, son geçerli orandan sonraki ilk yetersiz taramadır. Kesin kapanış anı bilinmez. Erken oranlar kapanış yerine kullanılmaz.")
+                st.download_button("Günlük raporu indir",summary.to_csv(index=False).encode("utf-8-sig"),
+                                   f"{league}-{day}.csv","text/csv",key=league+"_quality")
+            else:
+                st.caption("Ayrıntılı rapor henüz yayımlanmadı.")
         if quality["awaiting_result"]:
             st.write("Sonuç bekleyenler · "+", ".join(quality["awaiting_result"]))
 

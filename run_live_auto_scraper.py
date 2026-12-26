@@ -1052,11 +1052,6 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
         remaining_mins = max(0.0, min(q_len, q_len - quarter_elapsed))
         dec_min_int = int(cfg["decision_min"])
         eff_min_int = int(total_match_elapsed)
-        # Wait until the final ~35 seconds of Q3 (>= 35.42m NBA / >= 29.42m Euro, i.e., 35:25+ / 29:25+)
-        # before stamping and locking the closing decision minute (Minute 35 / Minute 29),
-        # so we never lock too early at 35:01 / 29:01 AND never miss the closing window before Q4!
-        if eff_min_int == dec_min_int and total_match_elapsed < (close_min - 0.58):
-            eff_min_int = dec_min_int - 1
         check_time = f"Q{current_quarter} - Minute {eff_min_int}"
 
         odds_dict = {}
@@ -1118,12 +1113,22 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             )
             continue
 
+        # Keep the real minute. Early last-minute prices remain in the raw index only.
+        if background:
+            if time_in_seconds <= 0 or not live_cards[-1]["score_matches_periods"]:
+                continue
+            if sum(1.001 < v < 85 for v in full_odds.values()) < 2:
+                continue
+        if eff_min_int == dec_min_int and total_match_elapsed < close_min-0.58:
+            continue
         now_ts = time.time()
+        if background and log_timestamps.get(game_id_str) == check_time:
+            continue
         last_game_ts = log_timestamps.get(game_id_str, 0)
-        elapsed_since_last = now_ts - last_game_ts
+        elapsed_since_last = 0 if background else now_ts - last_game_ts
         is_closing_lock_moment = (eff_min_int == dec_min_int)
 
-        if force_manual or is_closing_lock_moment or (elapsed_since_last >= req_interval - 2):
+        if background or force_manual or is_closing_lock_moment or (elapsed_since_last >= req_interval - 2):
             row = {
                 "game_id": game_id_str,
                 "game_name": f"{team1} vs {team2}",
@@ -1134,8 +1139,12 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             for b_name, col_name in cfg["barem_odd_cols"].items():
                 row[col_name] = full_odds[b_name]
             row["status"] = "PENDING"
-            upsert_symmetry_log_row(row, league=league)
-            log_timestamps[game_id_str] = now_ts
+            if background:
+                from archive_repair import add_live
+                add_live(paths["csv_path"],cfg,row)
+            else:
+                upsert_symmetry_log_row(row, league=league)
+            log_timestamps[game_id_str] = check_time if background else now_ts
             with open(ts_file, "w", encoding="utf-8") as f:
                 json.dump(log_timestamps, f)
 

@@ -93,3 +93,45 @@ class CollectionTests(unittest.TestCase):
             refresh()
             refresh()
             self.assertEqual([call.kwargs["days_back"] for call in pull.call_args_list],[7,1])
+
+    def test_repair_replay(self):
+        from archive_repair import repair
+        from observations_store import record_scan
+        import time
+        for league,cfg in LEAGUE_CONFIGS.items():
+            with tempfile.TemporaryDirectory() as root:
+                folder = Path(root)/"observations"/league
+                path = Path(root)/"minutes.csv"
+                with path.open("w",newline="") as f:
+                    csv.writer(f).writerow(get_csv_headers(league))
+                n = cfg["decision_min"]
+                match = dict(game_id="a",home_team="A",away_team="B",date="2026-12-24",
+                             home_total="90",away_total="99",total_score="189")
+                game = dict(league=league,game_id="a",quarter=3,clock_source="game",
+                            elapsed_sec=n*60+20,home_score=62,away_score=63,score_matches_periods=True,
+                            odds={b:2 for b in list(cfg["barem_odd_cols"])[:2]})
+                def scan():
+                    record_scan(root,league,"api",time.time(),[game])
+                    return repair(folder,cfg,[match],path)
+                games, fixes = scan()
+                self.assertFalse(fixes)
+                game["elapsed_sec"] += 10
+                game["clock_source"] = "estimated"
+                self.assertFalse(scan()[1])
+                game["clock_source"] = "game"
+                game["score_matches_periods"] = False
+                self.assertFalse(scan()[1])
+                game["score_matches_periods"] = True
+                games, fixes = scan()
+                self.assertEqual(fixes["a"][str(n)]["sec"],n*60+30)
+                data = path.read_bytes()
+                game["elapsed_sec"] += 5
+                games,_ = scan()
+                self.assertEqual(path.read_bytes(),data)
+                points = games["a"]["minutes"][str(n)]
+                self.assertEqual(points["first"]["sec"],n*60+20)
+                self.assertEqual(points["last"]["sec"],n*60+35)
+                with path.open() as f:
+                    rows = list(csv.DictReader(f))
+                self.assertEqual(len(rows),1)
+                self.assertEqual(rows[0]["actual_score"],"90-99")
