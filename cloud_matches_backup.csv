@@ -1,0 +1,411 @@
+game_id,date,home_team,away_team,home_q1,away_q1,home_q2,away_q2,home_q3,away_q3,home_q4,away_q4,ot_home,ot_away,home_total,away_total,winner,total_score,margin,is_ot,top_scorer,top_scorer_points
+CB-779726991,2026-12-15 08:40,Los Angeles Clippers (cyber),New York Knicks (cyber),21,31,27,18,31,32,33,36,0,0,112,117,New York Knicks (cyber),229,-5,0,Towns Cyber,23
+CB-779732750,2026-12-15 09:20,Denver Nuggets (cyber),Indiana Pacers (cyber),29,22,35,23,27,34,29,23,0,0,120,102,Denver Nuggets (cyber),222,18,0,Murray Cyber,33
+CB-779739015,2026-12-15 10:00,Atlanta Hawks (cyber),Houston Rockets (cyber),17,19,27,30,33,25,30,40,0,0,107,114,Houston Rockets (cyber),221,-7,0,VanVleet Cyber,24
+CB-779745663,2026-12-15 10:40,Miami Heat (cyber),Detroit Pistons (cyber),24,31,26,23,28,29,30,30,0,0,108,113,Detroit Pistons (cyber),221,-5,0,Cade Cyber,18
+CB-779752327,2026-12-15 11:20,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),30,33,30,34,24,20,17,28,0,0,101,115,Minnesota Timberwolves (cyber),216,-14,0,Conley Cyber,21
+CB-779759461,2026-12-15 12:00,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),26,23,34,35,22,26,27,32,0,0,109,116,Atlanta Hawks (cyber),225,-7,0,Capela Cyber,35
+CB-779766899,2026-12-15 12:40,Detroit Pistons (cyber),Denver Nuggets (cyber),24,33,29,22,33,36,12,31,0,0,98,122,Denver Nuggets (cyber),220,-24,0,Jokic Cyber,31
+CB-779774611,2026-12-15 13:20,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),12,27,28,17,23,29,31,32,0,0,94,105,Minnesota Timberwolves (cyber),199,-11,0,Conley Cyber,30
+CB-779782002,2026-12-15 14:00,Golden State Warriors (cyber),Dallas Mavericks (cyber),38,34,31,26,36,27,29,36,0,0,134,123,Golden State Warriors (cyber),257,11,0,Green Cyber,24
+CB-779790225,2026-12-15 14:40,Denver Nuggets (cyber),Detroit Pistons (cyber),32,22,32,23,34,14,21,14,0,0,119,73,Denver Nuggets (cyber),192,46,0,Porter Cyber,31
+CB-779798853,2026-12-15 15:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),31,15,32,34,23,34,25,41,0,0,111,124,Los Angeles Clippers (cyber),235,-13,0,Kawhi Cyber,19
+CB-779807044,2026-12-15 16:00,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),19,36,16,31,39,25,44,30,0,0,118,122,Oklahoma City Thunder (cyber),240,-4,0,SGA Cyber,26
+CB-779816011,2026-12-15 16:40,Denver Nuggets (cyber),Los Angeles Lakers (cyber),35,30,17,31,25,21,36,25,0,0,113,107,Denver Nuggets (cyber),220,6,0,Murray Cyber,21
+CB-779824283,2026-12-15 17:20,Atlanta Hawks (cyber),Dallas Mavericks (cyber),19,36,35,20,20,21,28,38,0,0,102,115,Dallas Mavericks (cyber),217,-13,0,Luka Cyber,30
+CB-779832242,2026-12-15 18:00,Detroit Pistons (cyber),New York Knicks (cyber),23,24,32,28,37,17,34,20,0,0,126,89,Detroit Pistons (cyber),215,37,0,Duren Cyber,36
+CB-779841150,2026-12-15 18:40,Indiana Pacers (cyber),Los Angeles Lakers (cyber),19,31,23,30,22,28,24,18,0,0,88,107,Los Angeles Lakers (cyber),195,-19,0,AD Cyber,25
+CB-779849479,2026-12-15 19:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),23,31,19,36,41,34,26,29,0,0,109,130,Los Angeles Clippers (cyber),239,-21,0,Harden Cyber,32
+CB-779858207,2026-12-15 20:00,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),7,22,29,21,31,30,32,31,0,0,99,104,Denver Nuggets (cyber),203,-5,0,Jokic Cyber,23
+CB-779867984,2026-12-15 20:40,Atlanta Hawks (cyber),Dallas Mavericks (cyber),22,39,31,27,32,30,22,34,0,0,107,130,Dallas Mavericks (cyber),237,-23,0,Kyrie Cyber,18
+CB-779877304,2026-12-15 21:20,Houston Rockets (cyber),Minnesota Timberwolves (cyber),28,30,29,21,14,29,18,21,0,0,89,101,Minnesota Timberwolves (cyber),190,-12,0,Edwards Cyber,26
+CB-779885504,2026-12-15 22:00,New York Knicks (cyber),Denver Nuggets (cyber),25,36,28,30,41,10,18,20,0,0,112,96,New York Knicks (cyber),208,16,0,Anunoby Cyber,34
+CB-779895858,2026-12-15 22:40,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),39,26,34,27,38,22,24,19,0,0,135,94,Oklahoma City Thunder (cyber),229,41,0,SGA Cyber,34
+CB-779907975,2026-12-15 23:20,Houston Rockets (cyber),Minnesota Timberwolves (cyber),34,22,25,24,34,17,17,26,0,0,110,89,Houston Rockets (cyber),199,21,0,Sengun Cyber,25
+CB-779916041,2026-12-16 00:00,Los Angeles Clippers (cyber),New York Knicks (cyber),30,17,14,37,25,26,37,17,0,0,106,97,Los Angeles Clippers (cyber),203,9,0,Zubac Cyber,24
+CB-779922643,2026-12-16 00:40,Los Angeles Lakers (cyber),Denver Nuggets (cyber),30,28,27,35,19,21,29,29,0,0,105,113,Denver Nuggets (cyber),218,-8,0,Porter Cyber,30
+CB-779929335,2026-12-16 01:20,Houston Rockets (cyber),Golden State Warriors (cyber),29,18,27,32,32,36,26,34,0,0,114,120,Golden State Warriors (cyber),234,-6,0,Steph Cyber,30
+CB-779935369,2026-12-16 02:00,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),40,21,29,27,27,20,30,34,0,0,126,102,Cleveland Cavaliers (cyber),228,24,0,Allen Cyber,27
+CB-779941106,2026-12-16 02:40,New York Knicks (cyber),Los Angeles Clippers (cyber),29,20,27,24,15,31,31,22,0,0,102,97,New York Knicks (cyber),199,5,0,Anunoby Cyber,21
+CB-779947894,2026-12-16 03:20,Atlanta Hawks (cyber),Houston Rockets (cyber),19,32,29,22,24,26,30,22,5,14,107,116,Houston Rockets (cyber),223,-9,1,VanVleet Cyber,20
+CB-779954048,2026-12-16 04:00,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),35,15,25,31,27,21,28,28,0,0,115,95,Oklahoma City Thunder (cyber),210,20,0,Chet Cyber,28
+CB-779960181,2026-12-16 04:40,Golden State Warriors (cyber),New York Knicks (cyber),20,31,19,29,35,20,34,39,0,0,108,119,New York Knicks (cyber),227,-11,0,Towns Cyber,22
+CB-779966219,2026-12-16 05:20,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),27,15,26,33,29,34,32,24,0,0,114,106,Los Angeles Clippers (cyber),220,8,0,Zubac Cyber,24
+CB-779971491,2026-12-16 06:00,Denver Nuggets (cyber),Los Angeles Lakers (cyber),32,30,19,20,21,22,35,16,0,0,107,88,Denver Nuggets (cyber),195,19,0,Porter Cyber,19
+CB-779977350,2026-12-16 06:40,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),28,20,29,25,43,17,18,17,0,0,118,79,Oklahoma City Thunder (cyber),197,39,0,Jalen Cyber,25
+CB-779982893,2026-12-16 07:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),15,23,32,33,32,29,28,24,0,0,107,109,Los Angeles Clippers (cyber),216,-2,0,Harden Cyber,19
+CB-779988045,2026-12-16 08:00,Detroit Pistons (cyber),Denver Nuggets (cyber),35,25,21,28,29,25,29,29,0,0,114,107,Detroit Pistons (cyber),221,7,0,Cade Cyber,23
+CB-779993708,2026-12-16 08:40,New York Knicks (cyber),Boston Celtics (cyber),26,34,30,39,28,28,25,28,0,0,109,129,Boston Celtics (cyber),238,-20,0,Brown Cyber,37
+CB-779999731,2026-12-16 09:20,Houston Rockets (cyber),Golden State Warriors (cyber),32,23,22,39,24,33,30,38,0,0,108,133,Golden State Warriors (cyber),241,-25,0,Steph Cyber,18
+CB-780006281,2026-12-16 10:00,Miami Heat (cyber),Los Angeles Clippers (cyber),25,33,26,27,27,26,25,29,0,0,103,115,Los Angeles Clippers (cyber),218,-12,0,Zubac Cyber,30
+CB-780012921,2026-12-16 10:40,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),32,32,30,31,23,17,24,21,0,0,109,101,Oklahoma City Thunder (cyber),210,8,0,Jalen Cyber,32
+CB-780019597,2026-12-16 11:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),21,32,24,38,22,33,31,20,0,0,98,123,Minnesota Timberwolves (cyber),221,-25,0,Conley Cyber,33
+CB-780026852,2026-12-16 12:00,Los Angeles Lakers (cyber),Indiana Pacers (cyber),25,25,30,28,24,26,32,19,0,0,111,98,Los Angeles Lakers (cyber),209,13,0,LeBron Cyber,22
+CB-780034497,2026-12-16 12:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),21,31,31,32,28,31,30,28,0,0,110,122,Oklahoma City Thunder (cyber),232,-12,0,Jalen Cyber,34
+CB-780042593,2026-12-16 13:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),18,22,37,22,25,37,27,33,0,0,107,114,Minnesota Timberwolves (cyber),221,-7,0,Conley Cyber,23
+CB-780050906,2026-12-16 14:00,New York Knicks (cyber),Indiana Pacers (cyber),28,27,20,23,17,26,23,24,0,0,88,100,Indiana Pacers (cyber),188,-12,0,Haliburton Cyber,18
+CB-780059576,2026-12-16 14:40,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),30,13,22,23,25,35,36,18,0,0,113,89,Los Angeles Clippers (cyber),202,24,0,Zubac Cyber,22
+CB-780068410,2026-12-16 15:20,Houston Rockets (cyber),Golden State Warriors (cyber),28,25,24,28,30,23,37,25,0,0,119,101,Houston Rockets (cyber),220,18,0,Green Cyber,33
+CB-780076829,2026-12-16 16:00,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),24,26,26,33,29,36,26,39,0,0,105,134,Minnesota Timberwolves (cyber),239,-29,0,Conley Cyber,37
+CB-780085359,2026-12-16 16:40,Indiana Pacers (cyber),Los Angeles Lakers (cyber),22,17,13,18,33,20,31,16,0,0,99,71,Indiana Pacers (cyber),170,28,0,Siakam Cyber,23
+CB-780093053,2026-12-16 17:20,New York Knicks (cyber),Boston Celtics (cyber),32,30,35,21,28,24,25,24,0,0,120,99,New York Knicks (cyber),219,21,0,Towns Cyber,32
+CB-780100768,2026-12-16 18:00,Atlanta Hawks (cyber),Oklahoma City Thunder (cyber),15,24,27,35,28,36,19,26,0,0,89,121,Oklahoma City Thunder (cyber),210,-32,0,Chet Cyber,31
+CB-780109519,2026-12-16 18:40,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),23,19,18,28,19,34,27,39,0,0,87,120,Minnesota Timberwolves (cyber),207,-33,0,Edwards Cyber,33
+CB-780118864,2026-12-16 19:20,Indiana Pacers (cyber),Los Angeles Lakers (cyber),24,19,26,26,28,26,22,22,0,0,100,93,Indiana Pacers (cyber),193,7,0,Haliburton Cyber,31
+CB-780127479,2026-12-16 20:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),34,15,25,23,36,24,19,29,0,0,114,91,Oklahoma City Thunder (cyber),205,23,0,Jalen Cyber,30
+CB-780138854,2026-12-16 20:40,New York Knicks (cyber),Denver Nuggets (cyber),29,17,24,17,23,34,24,28,0,0,100,96,New York Knicks (cyber),196,4,0,Towns Cyber,28
+CB-780148958,2026-12-16 21:20,Los Angeles Lakers (cyber),Indiana Pacers (cyber),26,22,23,18,31,27,25,28,0,0,105,95,Los Angeles Lakers (cyber),200,10,0,AD Cyber,30
+CB-780158473,2026-12-16 22:00,Miami Heat (cyber),Detroit Pistons (cyber),43,16,16,20,26,21,12,16,0,0,97,73,Miami Heat (cyber),170,24,0,Herro Cyber,22
+CB-780170560,2026-12-16 22:40,Houston Rockets (cyber),Golden State Warriors (cyber),29,18,24,27,36,34,27,39,0,0,116,118,Golden State Warriors (cyber),234,-2,0,Green Cyber,37
+CB-780182035,2026-12-16 23:20,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),24,23,32,20,32,28,23,31,0,0,111,102,Milwaukee Bucks (cyber),213,9,0,Middleton Cyber,38
+CB-780190072,2026-12-17 00:00,New York Knicks (cyber),Minnesota Timberwolves (cyber),33,19,21,24,24,24,29,18,0,0,107,85,New York Knicks (cyber),192,22,0,Brunson Cyber,34
+CB-780197392,2026-12-17 00:40,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),32,30,12,36,14,20,28,19,0,0,86,105,Oklahoma City Thunder (cyber),191,-19,0,Chet Cyber,26
+CB-780203956,2026-12-17 01:20,Detroit Pistons (cyber),Denver Nuggets (cyber),16,28,25,29,29,20,34,20,0,0,104,97,Detroit Pistons (cyber),201,7,0,Duren Cyber,25
+CB-780209583,2026-12-17 02:00,Golden State Warriors (cyber),Houston Rockets (cyber),28,21,40,25,22,34,40,28,0,0,130,108,Golden State Warriors (cyber),238,22,0,Kuminga Cyber,37
+CB-780215285,2026-12-17 02:40,Oklahoma City Thunder (cyber),Miami Heat (cyber),36,21,33,17,27,25,29,23,0,0,125,86,Oklahoma City Thunder (cyber),211,39,0,Jalen Cyber,21
+CB-780222833,2026-12-17 03:20,Minnesota Timberwolves (cyber),Atlanta Hawks (cyber),30,27,28,26,28,24,41,27,0,0,127,104,Minnesota Timberwolves (cyber),231,23,0,Gobert Cyber,37
+CB-780229315,2026-12-17 04:00,New York Knicks (cyber),Los Angeles Clippers (cyber),20,28,21,24,24,23,23,32,0,0,88,107,Los Angeles Clippers (cyber),195,-19,0,Harden Cyber,32
+CB-780235339,2026-12-17 04:40,Houston Rockets (cyber),Golden State Warriors (cyber),29,40,39,29,28,26,24,9,0,0,120,104,Houston Rockets (cyber),224,16,0,VanVleet Cyber,30
+CB-780241579,2026-12-17 05:20,Denver Nuggets (cyber),Los Angeles Lakers (cyber),33,28,19,30,33,28,32,24,0,0,117,110,Denver Nuggets (cyber),227,7,0,Murray Cyber,29
+CB-780247304,2026-12-17 06:00,Indiana Pacers (cyber),Atlanta Hawks (cyber),25,16,29,26,30,34,29,30,0,0,113,106,Indiana Pacers (cyber),219,7,0,Turner Cyber,25
+CB-780253370,2026-12-17 06:40,Detroit Pistons (cyber),New York Knicks (cyber),28,26,23,25,34,23,26,17,0,0,111,91,Detroit Pistons (cyber),202,20,0,Duren Cyber,33
+CB-780258830,2026-12-17 07:20,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),28,32,28,23,34,32,22,36,0,0,112,123,Oklahoma City Thunder (cyber),235,-11,0,SGA Cyber,22
+CB-780264087,2026-12-17 08:00,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),19,30,23,22,32,31,28,28,0,0,102,111,Minnesota Timberwolves (cyber),213,-9,0,Edwards Cyber,33
+CB-780269670,2026-12-17 08:40,Indiana Pacers (cyber),Atlanta Hawks (cyber),13,25,19,27,24,30,31,29,0,0,87,111,Atlanta Hawks (cyber),198,-24,0,Capela Cyber,36
+CB-780275825,2026-12-17 09:20,Houston Rockets (cyber),Golden State Warriors (cyber),31,35,30,28,27,37,24,37,0,0,112,137,Golden State Warriors (cyber),249,-25,0,Green Cyber,36
+CB-780282527,2026-12-17 10:00,Denver Nuggets (cyber),New York Knicks (cyber),24,16,15,34,21,26,21,33,0,0,81,109,New York Knicks (cyber),190,-28,0,Towns Cyber,24
+CB-780289787,2026-12-17 10:40,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),30,21,30,23,31,27,18,33,0,0,109,104,Cleveland Cavaliers (cyber),213,5,0,Garland Cyber,22
+CB-780297279,2026-12-17 11:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),25,28,16,22,29,28,33,27,0,0,103,105,Minnesota Timberwolves (cyber),208,-2,0,Edwards Cyber,27
+CB-780304651,2026-12-17 12:00,Los Angeles Clippers (cyber),Denver Nuggets (cyber),36,20,19,37,29,10,25,37,0,0,109,104,Los Angeles Clippers (cyber),213,5,0,Zubac Cyber,25
+CB-780312765,2026-12-17 12:40,Atlanta Hawks (cyber),Dallas Mavericks (cyber),21,27,30,25,28,18,27,34,0,0,106,104,Atlanta Hawks (cyber),210,2,0,Young Cyber,24
+CB-780319974,2026-12-17 13:20,Detroit Pistons (cyber),New York Knicks (cyber),23,30,17,26,33,37,29,35,0,0,102,128,New York Knicks (cyber),230,-26,0,Brunson Cyber,27
+CB-780326516,2026-12-17 14:00,Minnesota Timberwolves (cyber),Oklahoma City Thunder (cyber),31,19,35,26,20,39,35,40,0,0,121,124,Oklahoma City Thunder (cyber),245,-3,0,Jalen Cyber,37
+CB-780334204,2026-12-17 14:40,Los Angeles Lakers (cyber),Indiana Pacers (cyber),22,25,26,28,25,31,21,26,0,0,94,110,Indiana Pacers (cyber),204,-16,0,Turner Cyber,37
+CB-780341905,2026-12-17 15:20,Los Angeles Clippers (cyber),Houston Rockets (cyber),12,20,30,14,27,25,28,28,0,0,97,87,Los Angeles Clippers (cyber),184,10,0,Kawhi Cyber,33
+CB-780349528,2026-12-17 16:00,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),20,26,17,25,21,24,25,19,0,0,83,94,Atlanta Hawks (cyber),177,-11,0,Johnson Cyber,33
+CB-780357635,2026-12-17 16:40,Denver Nuggets (cyber),Detroit Pistons (cyber),27,20,35,26,20,21,24,30,0,0,106,97,Denver Nuggets (cyber),203,9,0,Porter Cyber,25
+CB-780365881,2026-12-17 17:20,Miami Heat (cyber),Los Angeles Clippers (cyber),18,33,9,37,23,22,19,18,0,0,69,110,Los Angeles Clippers (cyber),179,-41,0,Zubac Cyber,38
+CB-780373406,2026-12-17 18:00,Minnesota Timberwolves (cyber),Atlanta Hawks (cyber),27,26,30,32,36,25,22,24,0,0,115,107,Minnesota Timberwolves (cyber),222,8,0,Gobert Cyber,30
+CB-780381225,2026-12-17 18:40,Indiana Pacers (cyber),Los Angeles Lakers (cyber),30,23,24,19,25,19,25,23,0,0,104,84,Indiana Pacers (cyber),188,20,0,Haliburton Cyber,18
+CB-780390290,2026-12-17 19:20,Houston Rockets (cyber),Golden State Warriors (cyber),33,34,37,32,32,19,32,38,0,0,134,123,Houston Rockets (cyber),257,11,0,VanVleet Cyber,20
+CB-780399068,2026-12-17 20:00,Denver Nuggets (cyber),New York Knicks (cyber),37,27,30,22,28,33,26,36,0,0,121,118,Denver Nuggets (cyber),239,3,0,Porter Cyber,27
+CB-780407074,2026-12-17 20:40,Miami Heat (cyber),Indiana Pacers (cyber),26,28,27,27,21,28,26,26,0,0,100,109,Indiana Pacers (cyber),209,-9,0,Siakam Cyber,22
+CB-780415899,2026-12-17 21:20,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),27,24,24,37,31,22,21,26,0,0,103,109,Los Angeles Clippers (cyber),212,-6,0,Zubac Cyber,32
+CB-780424363,2026-12-17 22:00,Golden State Warriors (cyber),New York Knicks (cyber),16,28,32,26,31,19,23,21,0,0,102,94,Golden State Warriors (cyber),196,8,0,Steph Cyber,21
+CB-780433477,2026-12-17 22:40,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),23,27,34,19,37,14,15,28,0,0,109,88,Oklahoma City Thunder (cyber),197,21,0,Chet Cyber,28
+CB-780443676,2026-12-17 23:20,Los Angeles Clippers (cyber),Detroit Pistons (cyber),23,22,21,20,23,26,30,22,0,0,97,90,Los Angeles Clippers (cyber),187,7,0,Harden Cyber,18
+CB-780450723,2026-12-18 00:00,Atlanta Hawks (cyber),Dallas Mavericks (cyber),23,34,26,22,26,21,31,21,0,0,106,98,Atlanta Hawks (cyber),204,8,0,Capela Cyber,21
+CB-780457788,2026-12-18 00:40,Denver Nuggets (cyber),Los Angeles Lakers (cyber),23,33,27,18,22,32,21,18,0,0,93,101,Los Angeles Lakers (cyber),194,-8,0,Reaves Cyber,22
+CB-780463756,2026-12-18 01:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),25,24,30,20,9,32,22,24,0,0,86,100,Los Angeles Clippers (cyber),186,-14,0,Zubac Cyber,21
+CB-780469555,2026-12-18 02:00,New York Knicks (cyber),Indiana Pacers (cyber),29,21,35,30,29,28,35,35,0,0,128,114,New York Knicks (cyber),242,14,0,Towns Cyber,38
+CB-780475351,2026-12-18 02:40,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),24,20,19,35,27,24,23,31,0,0,93,110,Oklahoma City Thunder (cyber),203,-17,0,Jalen Cyber,38
+CB-780482185,2026-12-18 03:20,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),27,14,28,28,20,25,17,28,0,0,92,95,Minnesota Timberwolves (cyber),187,-3,0,Edwards Cyber,34
+CB-780488348,2026-12-18 04:00,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),36,32,26,31,25,23,30,35,0,0,117,121,Los Angeles Clippers (cyber),238,-4,0,Harden Cyber,26
+CB-780494125,2026-12-18 04:40,Miami Heat (cyber),Detroit Pistons (cyber),21,13,14,22,21,23,31,24,0,0,87,82,Miami Heat (cyber),169,5,0,Adebayo Cyber,19
+CB-780499907,2026-12-18 05:20,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),26,16,22,25,33,23,30,24,0,0,111,88,Atlanta Hawks (cyber),199,23,0,Capela Cyber,26
+CB-780505095,2026-12-18 06:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),26,33,32,20,30,25,31,24,0,0,119,102,Oklahoma City Thunder (cyber),221,17,0,SGA Cyber,38
+CB-780510520,2026-12-18 06:40,Los Angeles Clippers (cyber),Detroit Pistons (cyber),24,24,21,24,20,31,27,16,0,0,92,95,Detroit Pistons (cyber),187,-3,0,Cade Cyber,26
+CB-780515897,2026-12-18 07:20,Denver Nuggets (cyber),New York Knicks (cyber),28,30,28,20,44,26,34,39,0,0,134,115,Denver Nuggets (cyber),249,19,0,Murray Cyber,28
+CB-780521175,2026-12-18 08:00,Indiana Pacers (cyber),Atlanta Hawks (cyber),24,32,33,27,28,20,26,32,16,9,127,120,Indiana Pacers (cyber),247,7,1,Haliburton Cyber,37
+CB-780526887,2026-12-18 08:40,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),24,24,26,24,25,45,29,25,0,0,104,118,Oklahoma City Thunder (cyber),222,-14,0,SGA Cyber,37
+CB-780532870,2026-12-18 09:20,Denver Nuggets (cyber),Los Angeles Lakers (cyber),25,28,27,26,25,24,33,32,21,14,131,124,Denver Nuggets (cyber),255,7,1,Jokic Cyber,38
+CB-780539367,2026-12-18 10:00,New York Knicks (cyber),Minnesota Timberwolves (cyber),21,26,30,29,28,27,35,24,0,0,114,106,New York Knicks (cyber),220,8,0,Anunoby Cyber,34
+CB-780546383,2026-12-18 10:40,Miami Heat (cyber),Detroit Pistons (cyber),27,27,16,25,28,37,22,26,0,0,93,115,Detroit Pistons (cyber),208,-22,0,Cade Cyber,36
+CB-780554625,2026-12-18 11:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),20,30,30,20,28,23,33,22,0,0,111,95,Houston Rockets (cyber),206,16,0,Sengun Cyber,29
+CB-780563642,2026-12-18 12:00,Indiana Pacers (cyber),Los Angeles Lakers (cyber),21,26,27,35,37,21,26,22,0,0,111,104,Indiana Pacers (cyber),215,7,0,Siakam Cyber,19
+CB-780571404,2026-12-18 12:40,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),28,30,19,15,34,31,33,26,0,0,114,102,Golden State Warriors (cyber),216,12,0,Kuminga Cyber,27
+CB-780578678,2026-12-18 13:20,New York Knicks (cyber),Minnesota Timberwolves (cyber),30,35,31,26,31,25,28,16,0,0,120,102,New York Knicks (cyber),222,18,0,Brunson Cyber,32
+CB-780586216,2026-12-18 14:00,Denver Nuggets (cyber),Indiana Pacers (cyber),26,16,34,29,24,16,24,22,0,0,108,83,Denver Nuggets (cyber),191,25,0,Porter Cyber,34
+CB-780595002,2026-12-18 14:40,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),26,27,27,29,28,22,28,12,0,0,109,90,Los Angeles Clippers (cyber),199,19,0,Zubac Cyber,23
+CB-780604440,2026-12-18 15:20,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),29,28,16,26,26,30,21,32,0,0,92,116,Oklahoma City Thunder (cyber),208,-24,0,Chet Cyber,29
+CB-780612883,2026-12-18 16:00,Golden State Warriors (cyber),Dallas Mavericks (cyber),34,26,31,20,33,39,29,21,0,0,127,106,Golden State Warriors (cyber),233,21,0,Kuminga Cyber,34
+CB-780621771,2026-12-18 16:40,Indiana Pacers (cyber),Detroit Pistons (cyber),17,21,26,26,15,24,20,28,0,0,78,99,Detroit Pistons (cyber),177,-21,0,Harris Cyber,19
+CB-780631008,2026-12-18 17:20,Oklahoma City Thunder (cyber),New York Knicks (cyber),26,17,29,29,33,14,28,24,0,0,116,84,Oklahoma City Thunder (cyber),200,32,0,SGA Cyber,33
+CB-780639006,2026-12-18 18:00,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),24,29,23,25,31,23,25,19,0,0,103,96,Los Angeles Clippers (cyber),199,7,0,Zubac Cyber,37
+CB-780647974,2026-12-18 18:40,Detroit Pistons (cyber),Denver Nuggets (cyber),23,33,29,29,29,27,22,34,0,0,103,123,Denver Nuggets (cyber),226,-20,0,Murray Cyber,20
+CB-780658048,2026-12-18 19:20,Minnesota Timberwolves (cyber),New York Knicks (cyber),23,30,23,24,26,20,36,27,0,0,108,101,Minnesota Timberwolves (cyber),209,7,0,Conley Cyber,36
+CB-780666571,2026-12-18 20:00,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),23,26,36,19,21,25,34,19,0,0,114,89,Oklahoma City Thunder (cyber),203,25,0,Chet Cyber,20
+CB-780677100,2026-12-18 20:40,Denver Nuggets (cyber),Indiana Pacers (cyber),28,27,32,33,36,23,35,33,0,0,131,116,Denver Nuggets (cyber),247,15,0,Porter Cyber,20
+CB-780687338,2026-12-18 21:20,Houston Rockets (cyber),Golden State Warriors (cyber),22,22,23,30,38,43,24,38,0,0,107,133,Golden State Warriors (cyber),240,-26,0,Steph Cyber,21
+CB-780697620,2026-12-18 22:00,Atlanta Hawks (cyber),Los Angeles Clippers (cyber),23,19,32,25,19,28,31,23,0,0,105,95,Atlanta Hawks (cyber),200,10,0,Young Cyber,35
+CB-780709943,2026-12-18 22:40,Detroit Pistons (cyber),Denver Nuggets (cyber),32,17,17,31,27,18,21,22,0,0,97,88,Detroit Pistons (cyber),185,9,0,Duren Cyber,23
+CB-780722464,2026-12-18 23:20,New York Knicks (cyber),Oklahoma City Thunder (cyber),23,28,29,22,28,31,23,27,0,0,103,108,Oklahoma City Thunder (cyber),211,-5,0,Chet Cyber,24
+CB-780730593,2026-12-19 00:00,Minnesota Timberwolves (cyber),Indiana Pacers (cyber),29,29,27,16,22,33,30,22,0,0,108,100,Minnesota Timberwolves (cyber),208,8,0,Edwards Cyber,25
+CB-780737924,2026-12-19 00:40,Atlanta Hawks (cyber),Dallas Mavericks (cyber),26,19,18,32,19,27,18,26,0,0,81,104,Dallas Mavericks (cyber),185,-23,0,Thompson Cyber,26
+CB-780744839,2026-12-19 01:20,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),25,23,31,18,23,22,34,38,0,0,113,101,Milwaukee Bucks (cyber),214,12,0,Middleton Cyber,29
+CB-780750843,2026-12-19 02:00,Houston Rockets (cyber),Oklahoma City Thunder (cyber),26,27,33,27,29,29,15,27,0,0,103,110,Oklahoma City Thunder (cyber),213,-7,0,Chet Cyber,28
+CB-780756715,2026-12-19 02:40,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),23,19,21,27,30,26,26,24,0,0,100,96,Golden State Warriors (cyber),196,4,0,Steph Cyber,31
+CB-780763830,2026-12-19 03:20,Los Angeles Clippers (cyber),Denver Nuggets (cyber),29,25,31,29,21,28,18,28,0,0,99,110,Denver Nuggets (cyber),209,-11,0,Murray Cyber,38
+CB-780770763,2026-12-19 04:00,Indiana Pacers (cyber),Atlanta Hawks (cyber),27,24,22,20,18,30,14,39,0,0,81,113,Atlanta Hawks (cyber),194,-32,0,Johnson Cyber,28
+CB-780776680,2026-12-19 04:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),20,30,24,25,26,33,25,22,0,0,95,110,Oklahoma City Thunder (cyber),205,-15,0,Chet Cyber,31
+CB-780783163,2026-12-19 05:20,New York Knicks (cyber),Los Angeles Clippers (cyber),34,22,28,29,29,25,22,28,0,0,113,104,New York Knicks (cyber),217,9,0,Towns Cyber,19
+CB-780788566,2026-12-19 06:00,Detroit Pistons (cyber),Denver Nuggets (cyber),23,31,32,27,17,36,25,20,0,0,97,114,Denver Nuggets (cyber),211,-17,0,Jokic Cyber,26
+CB-780794547,2026-12-19 06:40,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),19,29,29,22,17,33,23,25,0,0,88,109,Minnesota Timberwolves (cyber),197,-21,0,Edwards Cyber,24
+CB-780801244,2026-12-19 07:20,Los Angeles Clippers (cyber),New York Knicks (cyber),28,20,25,20,22,30,31,28,0,0,106,98,Los Angeles Clippers (cyber),204,8,0,Kawhi Cyber,37
+CB-780806998,2026-12-19 08:00,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),24,42,34,30,18,30,13,26,0,0,89,128,Oklahoma City Thunder (cyber),217,-39,0,Chet Cyber,26
+CB-780814523,2026-12-19 08:40,Indiana Pacers (cyber),Atlanta Hawks (cyber),17,22,22,28,33,27,35,22,0,0,107,99,Indiana Pacers (cyber),206,8,0,Siakam Cyber,37
+CB-780821833,2026-12-19 09:20,New York Knicks (cyber),Minnesota Timberwolves (cyber),28,26,22,23,21,18,28,17,0,0,99,84,New York Knicks (cyber),183,15,0,Towns Cyber,20
+CB-780828924,2026-12-19 10:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),25,22,32,27,36,30,26,21,0,0,119,100,Oklahoma City Thunder (cyber),219,19,0,Chet Cyber,33
+CB-780838268,2026-12-19 10:40,Indiana Pacers (cyber),Los Angeles Lakers (cyber),28,27,27,26,28,37,37,35,0,0,120,125,Los Angeles Lakers (cyber),245,-5,0,AD Cyber,26
+CB-780845908,2026-12-19 11:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),39,23,22,25,23,28,35,29,0,0,119,105,Detroit Pistons (cyber),224,14,0,Cade Cyber,31
+CB-780853040,2026-12-19 12:00,Golden State Warriors (cyber),New York Knicks (cyber),28,28,14,21,17,38,23,21,0,0,82,108,New York Knicks (cyber),190,-26,0,Towns Cyber,34
+CB-780861275,2026-12-19 12:40,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),24,29,28,33,18,28,28,15,0,0,98,105,Atlanta Hawks (cyber),203,-7,0,Young Cyber,36
+CB-780868940,2026-12-19 13:20,Oklahoma City Thunder (cyber),Miami Heat (cyber),30,25,24,16,27,27,24,16,0,0,105,84,Oklahoma City Thunder (cyber),189,21,0,Jalen Cyber,34
+CB-780876245,2026-12-19 14:00,Denver Nuggets (cyber),Indiana Pacers (cyber),25,26,30,29,44,19,32,24,0,0,131,98,Denver Nuggets (cyber),229,33,0,Murray Cyber,29
+CB-780886068,2026-12-19 14:40,Golden State Warriors (cyber),New York Knicks (cyber),34,22,28,28,28,32,31,29,0,0,121,111,Golden State Warriors (cyber),232,10,0,Green Cyber,34
+CB-780897012,2026-12-19 15:20,Los Angeles Clippers (cyber),Detroit Pistons (cyber),27,23,27,25,28,20,27,18,0,0,109,86,Los Angeles Clippers (cyber),195,23,0,Zubac Cyber,18
+CB-780907327,2026-12-19 16:00,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),25,25,26,33,18,24,26,31,0,0,95,113,Minnesota Timberwolves (cyber),208,-18,0,Conley Cyber,29
+CB-780919489,2026-12-19 16:40,Oklahoma City Thunder (cyber),New York Knicks (cyber),33,29,25,25,25,29,22,30,0,0,105,113,New York Knicks (cyber),218,-8,0,Towns Cyber,31
+CB-780930917,2026-12-19 17:20,Los Angeles Lakers (cyber),Denver Nuggets (cyber),37,27,23,31,23,33,42,27,0,0,125,118,Los Angeles Lakers (cyber),243,7,0,AD Cyber,35
+CB-780942043,2026-12-19 18:00,Minnesota Timberwolves (cyber),Indiana Pacers (cyber),27,16,33,32,34,24,21,21,0,0,115,93,Minnesota Timberwolves (cyber),208,22,0,Gobert Cyber,30
+CB-780959513,2026-12-19 18:40,Los Angeles Clippers (cyber),Houston Rockets (cyber),17,29,13,25,29,31,27,24,0,0,86,109,Houston Rockets (cyber),195,-23,0,VanVleet Cyber,31
+CB-780972091,2026-12-19 19:20,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),29,20,29,20,33,16,12,15,0,0,103,71,Oklahoma City Thunder (cyber),174,32,0,Chet Cyber,25
+CB-780983340,2026-12-19 20:00,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),32,36,29,22,26,21,35,32,0,0,122,111,Detroit Pistons (cyber),233,11,0,Cade Cyber,31
+CB-780997283,2026-12-19 20:40,Denver Nuggets (cyber),Los Angeles Lakers (cyber),28,26,25,23,20,26,18,26,0,0,91,101,Los Angeles Lakers (cyber),192,-10,0,LeBron Cyber,33
+CB-781009277,2026-12-19 21:20,New York Knicks (cyber),Indiana Pacers (cyber),22,24,22,40,29,27,34,32,0,0,107,123,Indiana Pacers (cyber),230,-16,0,Haliburton Cyber,19
+CB-781019385,2026-12-19 22:00,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),32,28,17,30,25,31,23,19,0,0,97,108,Los Angeles Clippers (cyber),205,-11,0,Harden Cyber,28
+CB-781029869,2026-12-19 22:40,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),26,28,12,24,24,22,34,30,0,0,96,104,Oklahoma City Thunder (cyber),200,-8,0,SGA Cyber,22
+CB-781039468,2026-12-19 23:20,Miami Heat (cyber),Detroit Pistons (cyber),21,27,26,28,16,30,28,24,0,0,91,109,Detroit Pistons (cyber),200,-18,0,Cade Cyber,38
+CB-781048878,2026-12-20 00:00,Denver Nuggets (cyber),Los Angeles Lakers (cyber),31,28,32,32,18,22,26,25,10,16,117,123,Los Angeles Lakers (cyber),240,-6,1,Reaves Cyber,20
+CB-781056068,2026-12-20 00:40,New York Knicks (cyber),Minnesota Timberwolves (cyber),22,29,30,33,18,33,30,31,0,0,100,126,Minnesota Timberwolves (cyber),226,-26,0,Edwards Cyber,31
+CB-781062694,2026-12-20 01:20,Indiana Pacers (cyber),Atlanta Hawks (cyber),20,31,20,26,22,29,20,25,0,0,82,111,Atlanta Hawks (cyber),193,-29,0,Capela Cyber,34
+CB-781068845,2026-12-20 02:00,Denver Nuggets (cyber),Detroit Pistons (cyber),22,26,27,26,28,24,28,32,0,0,105,108,Detroit Pistons (cyber),213,-3,0,Cade Cyber,18
+CB-781074511,2026-12-20 02:40,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),11,28,21,34,18,30,27,19,0,0,77,111,Dallas Mavericks (cyber),188,-34,0,Luka Cyber,38
+CB-781081732,2026-12-20 03:20,Golden State Warriors (cyber),New York Knicks (cyber),35,41,34,28,41,22,16,22,0,0,126,113,Golden State Warriors (cyber),239,13,0,Kuminga Cyber,19
+CB-781087702,2026-12-20 04:00,Los Angeles Lakers (cyber),Denver Nuggets (cyber),23,37,11,33,24,24,28,27,0,0,86,121,Denver Nuggets (cyber),207,-35,0,Porter Cyber,34
+CB-781093502,2026-12-20 04:40,Miami Heat (cyber),Los Angeles Clippers (cyber),27,25,16,18,38,28,23,25,0,0,104,96,Miami Heat (cyber),200,8,0,Adebayo Cyber,19
+CB-781099313,2026-12-20 05:20,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),28,20,33,32,15,28,26,26,0,0,102,106,Minnesota Timberwolves (cyber),208,-4,0,Gobert Cyber,35
+CB-781104395,2026-12-20 06:00,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),23,30,27,22,31,32,19,41,0,0,100,125,Oklahoma City Thunder (cyber),225,-25,0,Chet Cyber,26
+CB-781110039,2026-12-20 06:40,Los Angeles Clippers (cyber),Denver Nuggets (cyber),20,24,25,18,23,36,22,21,0,0,90,99,Denver Nuggets (cyber),189,-9,0,Jokic Cyber,33
+CB-781115922,2026-12-20 07:20,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),31,22,27,33,21,27,42,31,0,0,121,113,Golden State Warriors (cyber),234,8,0,Green Cyber,35
+CB-781121157,2026-12-20 08:00,Oklahoma City Thunder (cyber),New York Knicks (cyber),22,33,18,26,37,27,27,30,0,0,104,116,New York Knicks (cyber),220,-12,0,Towns Cyber,18
+CB-781128081,2026-12-20 08:40,Indiana Pacers (cyber),Atlanta Hawks (cyber),23,22,32,27,27,31,26,35,0,0,108,115,Atlanta Hawks (cyber),223,-7,0,Young Cyber,30
+CB-781134377,2026-12-20 09:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),25,12,34,29,28,26,25,25,0,0,112,92,Houston Rockets (cyber),204,20,0,Sengun Cyber,36
+CB-781140560,2026-12-20 10:00,Oklahoma City Thunder (cyber),Miami Heat (cyber),26,25,27,8,30,36,22,28,0,0,105,97,Oklahoma City Thunder (cyber),202,8,0,Chet Cyber,22
+CB-781147574,2026-12-20 10:40,Denver Nuggets (cyber),Detroit Pistons (cyber),25,28,24,22,38,20,22,25,0,0,109,95,Denver Nuggets (cyber),204,14,0,Porter Cyber,30
+CB-781154681,2026-12-20 11:20,New York Knicks (cyber),Boston Celtics (cyber),25,27,24,18,24,35,37,19,0,0,110,99,New York Knicks (cyber),209,11,0,Anunoby Cyber,26
+CB-781161638,2026-12-20 12:00,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),25,29,23,25,16,31,14,23,0,0,78,108,Atlanta Hawks (cyber),186,-30,0,Johnson Cyber,25
+CB-781169010,2026-12-20 12:40,Denver Nuggets (cyber),Minnesota Timberwolves (cyber),25,23,38,22,24,27,15,33,0,0,102,105,Minnesota Timberwolves (cyber),207,-3,0,Conley Cyber,29
+CB-781176784,2026-12-20 13:20,Indiana Pacers (cyber),Detroit Pistons (cyber),26,36,33,27,26,29,16,31,0,0,101,123,Detroit Pistons (cyber),224,-22,0,Cade Cyber,23
+CB-781184057,2026-12-20 14:00,New York Knicks (cyber),Los Angeles Clippers (cyber),30,25,31,11,37,27,36,26,0,0,134,89,New York Knicks (cyber),223,45,0,Towns Cyber,23
+CB-781196065,2026-12-20 14:40,Golden State Warriors (cyber),Houston Rockets (cyber),21,31,30,22,28,32,16,28,0,0,95,113,Houston Rockets (cyber),208,-18,0,Green Cyber,38
+CB-781206383,2026-12-20 15:20,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),34,16,27,21,40,18,19,37,0,0,120,92,Cleveland Cavaliers (cyber),212,28,0,Mitchell Cyber,29
+CB-781215556,2026-12-20 16:00,Los Angeles Clippers (cyber),Denver Nuggets (cyber),21,18,24,26,21,25,41,35,0,0,107,104,Los Angeles Clippers (cyber),211,3,0,Kawhi Cyber,19
+CB-781227401,2026-12-20 16:40,Indiana Pacers (cyber),Atlanta Hawks (cyber),22,29,17,30,28,27,32,28,0,0,99,114,Atlanta Hawks (cyber),213,-15,0,Johnson Cyber,31
+CB-781239508,2026-12-20 17:20,Golden State Warriors (cyber),Dallas Mavericks (cyber),27,30,26,46,33,20,39,34,0,0,125,130,Dallas Mavericks (cyber),255,-5,0,Kyrie Cyber,30
+CB-781248428,2026-12-20 18:00,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),28,25,21,29,27,20,23,32,0,0,99,106,Minnesota Timberwolves (cyber),205,-7,0,Gobert Cyber,24
+CB-781261414,2026-12-20 18:40,Denver Nuggets (cyber),New York Knicks (cyber),23,21,22,33,22,25,26,22,0,0,93,101,New York Knicks (cyber),194,-8,0,Anunoby Cyber,31
+CB-781271926,2026-12-20 19:20,Atlanta Hawks (cyber),Golden State Warriors (cyber),24,28,17,30,27,24,20,21,0,0,88,103,Golden State Warriors (cyber),191,-15,0,Green Cyber,19
+CB-781282317,2026-12-20 20:00,Los Angeles Lakers (cyber),Indiana Pacers (cyber),34,27,28,30,18,33,35,32,0,0,115,122,Indiana Pacers (cyber),237,-7,0,Haliburton Cyber,35
+CB-781293632,2026-12-20 20:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),28,27,28,24,27,30,34,20,0,0,117,101,Houston Rockets (cyber),218,16,0,VanVleet Cyber,34
+CB-781302576,2026-12-20 21:20,Los Angeles Clippers (cyber),Detroit Pistons (cyber),18,26,25,27,20,30,15,22,0,0,78,105,Detroit Pistons (cyber),183,-27,0,Duren Cyber,30
+CB-781311269,2026-12-20 22:00,Los Angeles Lakers (cyber),Denver Nuggets (cyber),31,32,23,23,25,37,21,27,0,0,100,119,Denver Nuggets (cyber),219,-19,0,Jokic Cyber,22
+CB-781319483,2026-12-20 22:40,Oklahoma City Thunder (cyber),New York Knicks (cyber),19,27,11,27,41,9,30,27,0,0,101,90,Oklahoma City Thunder (cyber),191,11,0,Jalen Cyber,19
+CB-781327437,2026-12-20 23:20,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),27,32,31,22,20,35,18,25,0,0,96,114,Los Angeles Clippers (cyber),210,-18,0,Kawhi Cyber,37
+CB-781335781,2026-12-21 00:00,Miami Heat (cyber),Indiana Pacers (cyber),23,27,19,29,23,34,24,31,0,0,89,121,Indiana Pacers (cyber),210,-32,0,Turner Cyber,32
+CB-781342410,2026-12-21 00:40,Denver Nuggets (cyber),Detroit Pistons (cyber),40,33,34,18,31,25,11,17,0,0,116,93,Denver Nuggets (cyber),209,23,0,Porter Cyber,32
+CB-781348301,2026-12-21 01:20,Oklahoma City Thunder (cyber),Atlanta Hawks (cyber),25,25,28,13,23,20,35,34,0,0,111,92,Oklahoma City Thunder (cyber),203,19,0,Chet Cyber,34
+CB-781353805,2026-12-21 02:00,Minnesota Timberwolves (cyber),New York Knicks (cyber),36,34,23,26,30,30,31,25,0,0,120,115,Minnesota Timberwolves (cyber),235,5,0,Conley Cyber,36
+CB-781359184,2026-12-21 02:40,Golden State Warriors (cyber),Los Angeles Clippers (cyber),28,23,22,16,26,37,35,39,0,0,111,115,Los Angeles Clippers (cyber),226,-4,0,Harden Cyber,19
+CB-781365035,2026-12-21 03:20,Denver Nuggets (cyber),Los Angeles Lakers (cyber),32,24,24,17,21,21,34,24,0,0,111,86,Denver Nuggets (cyber),197,25,0,Murray Cyber,24
+CB-781370333,2026-12-21 04:00,Indiana Pacers (cyber),Atlanta Hawks (cyber),20,25,26,18,24,30,25,15,0,0,95,88,Indiana Pacers (cyber),183,7,0,Turner Cyber,18
+CB-781375748,2026-12-21 04:40,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),29,24,23,26,26,35,27,30,0,0,105,115,Oklahoma City Thunder (cyber),220,-10,0,Chet Cyber,32
+CB-781380596,2026-12-21 05:20,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),29,35,26,27,24,27,21,31,0,0,100,120,Los Angeles Clippers (cyber),220,-20,0,Zubac Cyber,20
+CB-781385459,2026-12-21 06:00,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),28,13,24,21,25,22,19,20,0,0,96,76,Cleveland Cavaliers (cyber),172,20,0,Garland Cyber,24
+CB-781390239,2026-12-21 06:40,Atlanta Hawks (cyber),Oklahoma City Thunder (cyber),18,33,29,21,21,24,31,37,0,0,99,115,Oklahoma City Thunder (cyber),214,-16,0,Jalen Cyber,19
+CB-781395118,2026-12-21 07:20,New York Knicks (cyber),Denver Nuggets (cyber),33,22,32,28,37,24,18,25,0,0,120,99,New York Knicks (cyber),219,21,0,Anunoby Cyber,37
+CB-781399898,2026-12-21 08:00,Golden State Warriors (cyber),Dallas Mavericks (cyber),29,27,24,35,39,14,31,29,0,0,123,105,Golden State Warriors (cyber),228,18,0,Kuminga Cyber,20
+CB-781404956,2026-12-21 08:40,Miami Heat (cyber),Los Angeles Clippers (cyber),26,26,14,23,23,29,25,30,0,0,88,108,Los Angeles Clippers (cyber),196,-20,0,Zubac Cyber,19
+CB-781410260,2026-12-21 09:20,Indiana Pacers (cyber),Detroit Pistons (cyber),25,29,13,31,27,28,20,33,0,0,85,121,Detroit Pistons (cyber),206,-36,0,Cade Cyber,26
+CB-781415695,2026-12-21 10:00,Golden State Warriors (cyber),Houston Rockets (cyber),25,32,31,34,34,25,17,34,0,0,107,125,Houston Rockets (cyber),232,-18,0,Green Cyber,31
+CB-781421788,2026-12-21 10:40,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),45,23,8,20,21,25,24,34,0,0,98,102,Minnesota Timberwolves (cyber),200,-4,0,Conley Cyber,20
+CB-781428365,2026-12-21 11:20,New York Knicks (cyber),Los Angeles Clippers (cyber),26,19,21,27,28,14,24,17,0,0,99,77,New York Knicks (cyber),176,22,0,Brunson Cyber,19
+CB-781434926,2026-12-21 12:00,Denver Nuggets (cyber),Indiana Pacers (cyber),26,30,31,21,27,23,25,28,0,0,109,102,Denver Nuggets (cyber),211,7,0,Porter Cyber,34
+CB-781442066,2026-12-21 12:40,Atlanta Hawks (cyber),Oklahoma City Thunder (cyber),20,31,18,30,11,33,20,16,0,0,69,110,Oklahoma City Thunder (cyber),179,-41,0,SGA Cyber,21
+CB-781449569,2026-12-21 13:20,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),25,32,21,27,29,25,37,16,0,0,112,100,Los Angeles Clippers (cyber),212,12,0,Harden Cyber,38
+CB-781456332,2026-12-21 14:00,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),23,28,18,21,17,17,29,25,0,0,87,91,Indiana Pacers (cyber),178,-4,0,Haliburton Cyber,25
+CB-781464281,2026-12-21 14:40,Golden State Warriors (cyber),New York Knicks (cyber),20,33,23,20,29,31,34,32,0,0,106,116,New York Knicks (cyber),222,-10,0,Anunoby Cyber,26
+CB-781472231,2026-12-21 15:20,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),33,24,28,26,22,33,33,28,0,0,116,111,Los Angeles Clippers (cyber),227,5,0,Kawhi Cyber,27
+CB-781480247,2026-12-21 16:00,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),29,21,31,24,41,23,23,25,0,0,124,93,Oklahoma City Thunder (cyber),217,31,0,Jalen Cyber,34
+CB-781488028,2026-12-21 16:40,Minnesota Timberwolves (cyber),Indiana Pacers (cyber),38,13,23,36,35,32,25,32,0,0,121,113,Minnesota Timberwolves (cyber),234,8,0,Gobert Cyber,28
+CB-781495105,2026-12-21 17:20,Miami Heat (cyber),Los Angeles Clippers (cyber),17,24,26,23,26,32,29,27,0,0,98,106,Los Angeles Clippers (cyber),204,-8,0,Zubac Cyber,24
+CB-781501941,2026-12-21 18:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),17,30,27,24,32,25,34,29,0,0,110,108,Oklahoma City Thunder (cyber),218,2,0,Chet Cyber,19
+CB-781509252,2026-12-21 18:40,Atlanta Hawks (cyber),Golden State Warriors (cyber),28,29,18,24,31,35,37,33,0,0,114,121,Golden State Warriors (cyber),235,-7,0,Kuminga Cyber,33
+CB-781517451,2026-12-21 19:20,New York Knicks (cyber),Los Angeles Clippers (cyber),29,30,30,33,24,19,26,24,0,0,109,106,New York Knicks (cyber),215,3,0,Towns Cyber,30
+CB-781524453,2026-12-21 20:00,Minnesota Timberwolves (cyber),Oklahoma City Thunder (cyber),25,27,23,28,19,20,27,32,0,0,94,107,Oklahoma City Thunder (cyber),201,-13,0,Jalen Cyber,19
+CB-781532651,2026-12-21 20:40,Atlanta Hawks (cyber),Dallas Mavericks (cyber),19,25,34,22,15,26,23,38,0,0,91,111,Dallas Mavericks (cyber),202,-20,0,Luka Cyber,36
+CB-781539939,2026-12-21 21:20,Denver Nuggets (cyber),Indiana Pacers (cyber),33,20,26,23,34,23,22,18,0,0,115,84,Denver Nuggets (cyber),199,31,0,Porter Cyber,24
+CB-781546741,2026-12-21 22:00,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),25,34,21,32,20,27,31,23,0,0,97,116,Minnesota Timberwolves (cyber),213,-19,0,Edwards Cyber,31
+CB-781554635,2026-12-21 22:40,Atlanta Hawks (cyber),Dallas Mavericks (cyber),38,23,22,26,27,15,20,32,0,0,107,96,Atlanta Hawks (cyber),203,11,0,Young Cyber,21
+CB-781563627,2026-12-21 23:20,Houston Rockets (cyber),Golden State Warriors (cyber),34,33,31,25,32,27,32,31,0,0,129,116,Houston Rockets (cyber),245,13,0,VanVleet Cyber,34
+CB-781569776,2026-12-22 00:00,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),16,27,25,30,27,33,29,27,0,0,97,117,Minnesota Timberwolves (cyber),214,-20,0,Gobert Cyber,23
+CB-781575577,2026-12-22 00:40,Indiana Pacers (cyber),Los Angeles Lakers (cyber),31,28,18,24,29,30,12,16,0,0,90,98,Los Angeles Lakers (cyber),188,-8,0,Reaves Cyber,27
+CB-781581248,2026-12-22 01:20,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),21,28,20,26,30,29,33,28,0,0,104,111,Oklahoma City Thunder (cyber),215,-7,0,Jalen Cyber,32
+CB-781586978,2026-12-22 02:00,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),25,33,38,33,19,30,26,21,0,0,108,117,Minnesota Timberwolves (cyber),225,-9,0,Gobert Cyber,25
+CB-781592623,2026-12-22 02:40,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),21,27,35,24,22,25,19,25,0,0,97,101,Indiana Pacers (cyber),198,-4,0,Haliburton Cyber,34
+CB-781598518,2026-12-22 03:20,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),15,22,19,32,31,35,19,18,0,0,84,107,Dallas Mavericks (cyber),191,-23,0,Kyrie Cyber,18
+CB-781603856,2026-12-22 04:00,New York Knicks (cyber),Boston Celtics (cyber),23,24,31,34,33,22,30,24,0,0,117,104,New York Knicks (cyber),221,13,0,Anunoby Cyber,30
+CB-781609399,2026-12-22 04:40,Houston Rockets (cyber),Golden State Warriors (cyber),20,32,32,36,28,32,26,33,0,0,106,133,Golden State Warriors (cyber),239,-27,0,Kuminga Cyber,36
+CB-781614529,2026-12-22 05:20,Indiana Pacers (cyber),Los Angeles Lakers (cyber),21,34,31,26,22,24,20,19,0,0,94,103,Los Angeles Lakers (cyber),197,-9,0,AD Cyber,32
+CB-781619389,2026-12-22 06:00,New York Knicks (cyber),Denver Nuggets (cyber),33,33,21,34,16,31,17,24,0,0,87,122,Denver Nuggets (cyber),209,-35,0,Porter Cyber,23
+CB-781624627,2026-12-22 06:40,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),17,27,27,30,29,24,27,34,0,0,100,115,Minnesota Timberwolves (cyber),215,-15,0,Conley Cyber,22
+CB-781629722,2026-12-22 07:20,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),32,29,24,18,21,33,39,30,0,0,116,110,Oklahoma City Thunder (cyber),226,6,0,Jalen Cyber,35
+CB-781634678,2026-12-22 08:00,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),31,27,11,25,19,19,19,24,0,0,80,95,Indiana Pacers (cyber),175,-15,0,Haliburton Cyber,18
+CB-781640072,2026-12-22 08:40,Denver Nuggets (cyber),New York Knicks (cyber),29,21,17,30,22,27,15,27,0,0,83,105,New York Knicks (cyber),188,-22,0,Brunson Cyber,23
+CB-781645379,2026-12-22 09:20,Los Angeles Clippers (cyber),Houston Rockets (cyber),32,31,18,34,19,37,28,19,0,0,97,121,Houston Rockets (cyber),218,-24,0,Green Cyber,19
+CB-781651446,2026-12-22 10:00,Golden State Warriors (cyber),Dallas Mavericks (cyber),18,24,24,23,36,30,30,23,0,0,108,100,Golden State Warriors (cyber),208,8,0,Steph Cyber,20
+CB-781658107,2026-12-22 10:40,Denver Nuggets (cyber),Detroit Pistons (cyber),34,25,46,24,22,27,25,17,0,0,127,93,Denver Nuggets (cyber),220,34,0,Porter Cyber,21
+CB-781664612,2026-12-22 11:20,New York Knicks (cyber),Boston Celtics (cyber),23,35,32,28,22,32,28,33,0,0,105,128,Boston Celtics (cyber),233,-23,0,Brown Cyber,25
+CB-781671110,2026-12-22 12:00,Atlanta Hawks (cyber),Los Angeles Clippers (cyber),30,26,21,33,23,36,26,29,0,0,100,124,Los Angeles Clippers (cyber),224,-24,0,Kawhi Cyber,34
+CB-781677847,2026-12-22 12:40,Denver Nuggets (cyber),Los Angeles Lakers (cyber),34,33,24,24,13,31,37,23,0,0,108,111,Los Angeles Lakers (cyber),219,-3,0,Reaves Cyber,33
+CB-781684061,2026-12-22 13:20,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),24,28,33,29,18,31,24,44,0,0,99,132,Minnesota Timberwolves (cyber),231,-33,0,Conley Cyber,20
+CB-781690714,2026-12-22 14:00,Atlanta Hawks (cyber),Los Angeles Clippers (cyber),23,25,19,23,37,24,33,34,0,0,112,106,Atlanta Hawks (cyber),218,6,0,Johnson Cyber,29
+CB-781698416,2026-12-22 14:40,Los Angeles Lakers (cyber),Oklahoma City Thunder (cyber),34,36,16,30,27,24,27,38,0,0,104,128,Oklahoma City Thunder (cyber),232,-24,0,Jalen Cyber,21
+CB-781707443,2026-12-22 15:20,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),17,29,21,29,29,16,30,30,0,0,97,104,Minnesota Timberwolves (cyber),201,-7,0,Edwards Cyber,38
+CB-781714570,2026-12-22 16:00,Atlanta Hawks (cyber),Dallas Mavericks (cyber),23,29,39,24,18,29,26,41,0,0,106,123,Dallas Mavericks (cyber),229,-17,0,Thompson Cyber,24
+CB-781722237,2026-12-22 16:40,Los Angeles Lakers (cyber),Indiana Pacers (cyber),29,24,24,22,43,22,27,25,0,0,123,93,Los Angeles Lakers (cyber),216,30,0,AD Cyber,26
+CB-781729447,2026-12-22 17:20,Los Angeles Clippers (cyber),Denver Nuggets (cyber),21,25,26,23,34,27,22,21,0,0,103,96,Los Angeles Clippers (cyber),199,7,0,Harden Cyber,27
+CB-781736095,2026-12-22 18:00,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),31,40,20,26,27,21,28,29,0,0,106,116,Minnesota Timberwolves (cyber),222,-10,0,Edwards Cyber,37
+CB-781744739,2026-12-22 18:40,Atlanta Hawks (cyber),Houston Rockets (cyber),31,31,21,33,31,30,19,19,0,0,102,113,Houston Rockets (cyber),215,-11,0,VanVleet Cyber,31
+CB-781753498,2026-12-22 19:20,Denver Nuggets (cyber),Indiana Pacers (cyber),26,15,30,20,29,9,21,29,0,0,106,73,Denver Nuggets (cyber),179,33,0,Porter Cyber,19
+CB-781762235,2026-12-22 20:00,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),19,26,30,25,13,27,20,25,0,0,82,103,Minnesota Timberwolves (cyber),185,-21,0,Conley Cyber,33
+CB-781772072,2026-12-22 20:40,Milwaukee Bucks (cyber),Los Angeles Clippers (cyber),28,29,24,21,29,28,23,26,19,9,123,113,Milwaukee Bucks (cyber),236,10,1,Giannis Cyber,22
+CB-781781519,2026-12-22 21:20,Oklahoma City Thunder (cyber),Miami Heat (cyber),19,20,31,18,33,25,19,24,0,0,102,87,Oklahoma City Thunder (cyber),189,15,0,Chet Cyber,30
+CB-781789640,2026-12-22 22:00,Atlanta Hawks (cyber),Golden State Warriors (cyber),29,26,35,26,30,25,33,33,0,0,127,110,Atlanta Hawks (cyber),237,17,0,Capela Cyber,19
+CB-781800233,2026-12-22 22:40,Los Angeles Clippers (cyber),Denver Nuggets (cyber),21,22,28,24,23,23,22,27,0,0,94,96,Denver Nuggets (cyber),190,-2,0,Murray Cyber,25
+CB-781810135,2026-12-22 23:20,Houston Rockets (cyber),Oklahoma City Thunder (cyber),28,27,28,19,24,29,34,29,0,0,114,104,Houston Rockets (cyber),218,10,0,VanVleet Cyber,22
+CB-781818370,2026-12-23 00:00,Atlanta Hawks (cyber),Golden State Warriors (cyber),22,24,17,29,24,35,30,30,0,0,93,118,Golden State Warriors (cyber),211,-25,0,Kuminga Cyber,21
+CB-781824860,2026-12-23 00:40,Denver Nuggets (cyber),Los Angeles Lakers (cyber),27,28,33,20,27,23,27,21,0,0,114,92,Denver Nuggets (cyber),206,22,0,Murray Cyber,37
+CB-781830784,2026-12-23 01:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),17,16,32,26,33,26,26,34,0,0,108,102,Detroit Pistons (cyber),210,6,0,Cade Cyber,23
+CB-781836289,2026-12-23 02:00,Golden State Warriors (cyber),Los Angeles Clippers (cyber),32,34,28,23,29,24,21,25,0,0,110,106,Golden State Warriors (cyber),216,4,0,Steph Cyber,32
+CB-781841844,2026-12-23 02:40,New York Knicks (cyber),Boston Celtics (cyber),23,28,23,17,30,17,25,26,0,0,101,88,New York Knicks (cyber),189,13,0,Brunson Cyber,27
+CB-781847874,2026-12-23 03:20,Cleveland Cavaliers (cyber),Indiana Pacers (cyber),12,28,25,26,18,30,22,24,0,0,77,108,Indiana Pacers (cyber),185,-31,0,Haliburton Cyber,18
+CB-781853756,2026-12-23 04:00,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),21,28,6,36,20,27,36,19,0,0,83,110,Atlanta Hawks (cyber),193,-27,0,Young Cyber,32
+CB-781859359,2026-12-23 04:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),18,19,36,24,24,34,31,32,13,15,122,124,Oklahoma City Thunder (cyber),246,-2,1,Chet Cyber,26
+CB-781864651,2026-12-23 05:20,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),23,22,22,29,26,35,24,32,0,0,95,118,Minnesota Timberwolves (cyber),213,-23,0,Gobert Cyber,31
+CB-781869697,2026-12-23 06:00,Denver Nuggets (cyber),New York Knicks (cyber),42,21,21,20,28,29,26,28,0,0,117,98,Denver Nuggets (cyber),215,19,0,Porter Cyber,37
+CB-781874780,2026-12-23 06:40,Atlanta Hawks (cyber),Houston Rockets (cyber),29,32,31,37,32,27,20,30,0,0,112,126,Houston Rockets (cyber),238,-14,0,VanVleet Cyber,37
+CB-781879793,2026-12-23 07:20,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),28,26,23,38,17,29,24,24,0,0,92,117,Minnesota Timberwolves (cyber),209,-25,0,Conley Cyber,36
+CB-781884665,2026-12-23 08:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),28,15,37,27,36,23,26,30,0,0,127,95,Oklahoma City Thunder (cyber),222,32,0,Chet Cyber,36
+CB-781889952,2026-12-23 08:40,New York Knicks (cyber),Boston Celtics (cyber),22,35,36,20,27,25,15,27,0,0,100,107,Boston Celtics (cyber),207,-7,0,Tatum Cyber,32
+CB-781895712,2026-12-23 09:20,Miami Heat (cyber),Los Angeles Clippers (cyber),26,24,21,23,29,26,28,29,0,0,104,102,Miami Heat (cyber),206,2,0,Butler Cyber,29
+CB-781902020,2026-12-23 10:00,Minnesota Timberwolves (cyber),Oklahoma City Thunder (cyber),30,25,27,23,22,30,23,32,0,0,102,110,Oklahoma City Thunder (cyber),212,-8,0,Jalen Cyber,19
+CB-781908182,2026-12-23 10:40,Los Angeles Lakers (cyber),Indiana Pacers (cyber),21,22,41,26,35,21,22,32,0,0,119,101,Los Angeles Lakers (cyber),220,18,0,AD Cyber,24
+CB-781914894,2026-12-23 11:20,Golden State Warriors (cyber),Houston Rockets (cyber),42,35,30,15,37,28,28,24,0,0,137,102,Golden State Warriors (cyber),239,35,0,Steph Cyber,34
+CB-781922553,2026-12-23 12:00,Miami Heat (cyber),Los Angeles Clippers (cyber),27,14,30,33,18,40,20,29,0,0,95,116,Los Angeles Clippers (cyber),211,-21,0,Zubac Cyber,31
+CB-781930071,2026-12-23 12:40,New York Knicks (cyber),Oklahoma City Thunder (cyber),18,36,26,32,17,39,16,19,0,0,77,126,Oklahoma City Thunder (cyber),203,-49,0,Jalen Cyber,28
+CB-781937936,2026-12-23 13:20,Golden State Warriors (cyber),Dallas Mavericks (cyber),26,34,28,30,34,30,31,32,0,0,119,126,Dallas Mavericks (cyber),245,-7,0,Luka Cyber,23
+CB-781944739,2026-12-23 14:00,Indiana Pacers (cyber),Los Angeles Lakers (cyber),21,24,24,19,21,36,18,28,0,0,84,107,Los Angeles Lakers (cyber),191,-23,0,LeBron Cyber,33
+CB-781952232,2026-12-23 14:40,New York Knicks (cyber),Minnesota Timberwolves (cyber),21,30,22,32,19,22,22,14,0,0,84,98,Minnesota Timberwolves (cyber),182,-14,0,Gobert Cyber,18
+CB-781960223,2026-12-23 15:20,Oklahoma City Thunder (cyber),Detroit Pistons (cyber),33,15,34,24,28,25,29,21,0,0,124,85,Oklahoma City Thunder (cyber),209,39,0,SGA Cyber,20
+CB-781968232,2026-12-23 16:00,Houston Rockets (cyber),Golden State Warriors (cyber),31,34,30,25,33,36,35,39,0,0,129,134,Golden State Warriors (cyber),263,-5,0,Steph Cyber,36
+CB-781976409,2026-12-23 16:40,Los Angeles Clippers (cyber),New York Knicks (cyber),38,26,32,36,20,18,31,22,0,0,121,102,Los Angeles Clippers (cyber),223,19,0,Zubac Cyber,32
+CB-781983529,2026-12-23 17:20,Indiana Pacers (cyber),Los Angeles Lakers (cyber),27,37,34,25,37,21,17,17,0,0,115,100,Indiana Pacers (cyber),215,15,0,Turner Cyber,33
+CB-781990252,2026-12-23 18:00,Oklahoma City Thunder (cyber),Dallas Mavericks (cyber),29,28,26,31,33,27,27,21,0,0,115,107,Oklahoma City Thunder (cyber),222,8,0,Jalen Cyber,28
+CB-781997862,2026-12-23 18:40,New York Knicks (cyber),Miami Heat (cyber),29,17,40,25,29,37,26,33,0,0,124,112,New York Knicks (cyber),236,12,0,Anunoby Cyber,25
+CB-782005905,2026-12-23 19:20,Denver Nuggets (cyber),Cleveland Cavaliers (cyber),21,14,22,25,26,18,41,18,0,0,110,75,Denver Nuggets (cyber),185,35,0,Porter Cyber,21
+CB-782013154,2026-12-23 20:00,Los Angeles Clippers (cyber),Detroit Pistons (cyber),27,12,34,23,23,22,22,27,0,0,106,84,Los Angeles Clippers (cyber),190,22,0,Harden Cyber,25
+CB-782021779,2026-12-23 20:40,Golden State Warriors (cyber),Oklahoma City Thunder (cyber),22,31,23,24,31,26,21,30,0,0,97,111,Oklahoma City Thunder (cyber),208,-14,0,SGA Cyber,31
+CB-782029535,2026-12-23 21:20,Atlanta Hawks (cyber),Dallas Mavericks (cyber),17,36,29,23,17,26,10,24,0,0,73,109,Dallas Mavericks (cyber),182,-36,0,Luka Cyber,36
+CB-782037602,2026-12-23 22:00,Miami Heat (cyber),Los Angeles Clippers (cyber),28,23,24,25,30,26,26,22,0,0,108,96,Miami Heat (cyber),204,12,0,Herro Cyber,32
+CB-782047087,2026-12-23 22:40,Minnesota Timberwolves (cyber),Indiana Pacers (cyber),25,33,30,23,29,22,31,26,0,0,115,104,Minnesota Timberwolves (cyber),219,11,0,Conley Cyber,32
+CB-782056369,2026-12-23 23:20,Dallas Mavericks (cyber),Oklahoma City Thunder (cyber),16,19,21,16,14,22,24,25,0,0,75,82,Oklahoma City Thunder (cyber),157,-7,0,SGA Cyber,22
+CB-782063615,2026-12-24 00:00,Miami Heat (cyber),Los Angeles Clippers (cyber),14,29,23,27,28,17,39,20,0,0,104,93,Miami Heat (cyber),197,11,0,Butler Cyber,29
+CB-782069875,2026-12-24 00:40,Denver Nuggets (cyber),Detroit Pistons (cyber),30,29,32,16,13,29,33,25,0,0,108,99,Denver Nuggets (cyber),207,9,0,Porter Cyber,25
+CB-782075621,2026-12-24 01:20,Oklahoma City Thunder (cyber),Minnesota Timberwolves (cyber),17,27,29,25,24,21,27,20,0,0,97,93,Oklahoma City Thunder (cyber),190,4,0,Jalen Cyber,36
+CB-782081114,2026-12-24 02:00,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),31,24,27,28,24,26,26,22,0,0,108,100,Los Angeles Clippers (cyber),208,8,0,Harden Cyber,27
+CB-782086425,2026-12-24 02:40,Atlanta Hawks (cyber),Golden State Warriors (cyber),25,32,28,27,23,17,34,18,0,0,110,94,Atlanta Hawks (cyber),204,16,0,Johnson Cyber,33
+CB-782092807,2026-12-24 03:20,New York Knicks (cyber),Boston Celtics (cyber),41,32,27,31,26,22,21,23,0,0,115,108,New York Knicks (cyber),223,7,0,Towns Cyber,32
+CB-782098900,2026-12-24 04:00,Los Angeles Clippers (cyber),Denver Nuggets (cyber),24,23,32,17,33,26,23,35,0,0,112,101,Los Angeles Clippers (cyber),213,11,0,Harden Cyber,38
+CB-782104172,2026-12-24 04:40,Golden State Warriors (cyber),Houston Rockets (cyber),31,32,33,22,31,33,24,38,0,0,119,125,Houston Rockets (cyber),244,-6,0,VanVleet Cyber,25
+CB-782109541,2026-12-24 05:20,Detroit Pistons (cyber),Oklahoma City Thunder (cyber),22,34,18,17,29,26,26,32,0,0,95,109,Oklahoma City Thunder (cyber),204,-14,0,SGA Cyber,32
+CB-782114473,2026-12-24 06:00,New York Knicks (cyber),Denver Nuggets (cyber),23,33,26,20,25,32,34,31,0,0,108,116,Denver Nuggets (cyber),224,-8,0,Porter Cyber,20
+CB-782119572,2026-12-24 06:40,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),29,24,18,17,33,31,22,20,0,0,102,92,Los Angeles Clippers (cyber),194,10,0,Harden Cyber,31
+CB-782124501,2026-12-24 07:20,Detroit Pistons (cyber),Cleveland Cavaliers (cyber),23,26,20,17,22,14,26,17,0,0,91,74,Detroit Pistons (cyber),165,17,0,Duren Cyber,33
+CB-782129592,2026-12-24 08:00,Miami Heat (cyber),Indiana Pacers (cyber),28,27,25,28,34,28,37,21,0,0,124,104,Miami Heat (cyber),228,20,0,Butler Cyber,26
+CB-782134684,2026-12-24 08:40,New York Knicks (cyber),Los Angeles Clippers (cyber),30,27,25,30,19,29,23,30,0,0,97,116,Los Angeles Clippers (cyber),213,-19,0,Zubac Cyber,33
+CB-782140291,2026-12-24 09:20,Denver Nuggets (cyber),Detroit Pistons (cyber),27,31,30,28,20,24,32,29,0,0,109,112,Detroit Pistons (cyber),221,-3,0,Duren Cyber,27
+CB-782146733,2026-12-24 10:00,Atlanta Hawks (cyber),Cleveland Cavaliers (cyber),24,20,23,15,17,30,16,33,0,0,80,98,Cleveland Cavaliers (cyber),178,-18,0,Mitchell Cyber,31
+CB-782153116,2026-12-24 10:40,Oklahoma City Thunder (cyber),Miami Heat (cyber),29,18,46,12,26,19,22,23,0,0,123,72,Oklahoma City Thunder (cyber),195,51,0,Jalen Cyber,31
+CB-782159293,2026-12-24 11:20,Los Angeles Clippers (cyber),Denver Nuggets (cyber),30,24,22,34,31,26,30,16,0,0,113,100,Los Angeles Clippers (cyber),213,13,0,Harden Cyber,26
+CB-782164898,2026-12-24 12:00,Indiana Pacers (cyber),Los Angeles Lakers (cyber),24,36,30,25,16,27,24,32,0,0,94,120,Los Angeles Lakers (cyber),214,-26,0,AD Cyber,25
+CB-782170991,2026-12-24 12:40,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),33,24,27,23,19,30,17,33,0,0,96,110,Minnesota Timberwolves (cyber),206,-14,0,Edwards Cyber,18
+CB-782177084,2026-12-24 13:20,Golden State Warriors (cyber),Los Angeles Clippers (cyber),24,33,27,30,34,38,30,26,0,0,115,127,Los Angeles Clippers (cyber),242,-12,0,Zubac Cyber,27
+CB-782183218,2026-12-24 14:00,Denver Nuggets (cyber),New York Knicks (cyber),26,29,25,16,23,20,27,29,0,0,101,94,Denver Nuggets (cyber),195,7,0,Porter Cyber,22
+CB-782190192,2026-12-24 14:40,Oklahoma City Thunder (cyber),Minnesota Timberwolves (cyber),24,19,35,31,32,27,21,13,0,0,112,90,Oklahoma City Thunder (cyber),202,22,0,Chet Cyber,19
+CB-782197403,2026-12-24 15:20,Los Angeles Clippers (cyber),Houston Rockets (cyber),23,35,23,24,22,28,37,24,0,0,105,111,Houston Rockets (cyber),216,-6,0,Sengun Cyber,30
+CB-782203930,2026-12-24 16:00,Boston Celtics (cyber),Atlanta Hawks (cyber),18,29,28,26,23,35,27,22,0,0,96,112,Atlanta Hawks (cyber),208,-16,0,Johnson Cyber,26
+CB-782210584,2026-12-24 16:40,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),39,32,28,21,34,28,27,26,0,0,128,107,Golden State Warriors (cyber),235,21,0,Kuminga Cyber,23
+CB-782217182,2026-12-24 17:20,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),40,23,29,29,32,25,27,20,0,0,128,97,Los Angeles Clippers (cyber),225,31,0,Kawhi Cyber,29
+CB-782223212,2026-12-24 18:00,Miami Heat (cyber),Detroit Pistons (cyber),24,24,20,33,46,24,21,22,0,0,111,103,Miami Heat (cyber),214,8,0,Herro Cyber,27
+CB-782230438,2026-12-24 18:40,Denver Nuggets (cyber),Atlanta Hawks (cyber),38,19,25,25,30,16,19,27,0,0,112,87,Denver Nuggets (cyber),199,25,0,Murray Cyber,30
+CB-782237116,2026-12-24 19:20,Golden State Warriors (cyber),Los Angeles Lakers (cyber),26,19,34,30,33,26,25,22,0,0,118,97,Golden State Warriors (cyber),215,21,0,Kuminga Cyber,23
+CB-782243290,2026-12-24 20:00,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),32,26,22,36,26,30,42,30,12,12,149,142,Detroit Pistons (cyber),291,7,1,Cade Cyber,22
+CB-782249915,2026-12-24 20:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),25,36,13,30,25,27,32,23,0,0,95,116,Oklahoma City Thunder (cyber),211,-21,0,Jalen Cyber,21
+CB-782256235,2026-12-24 21:20,Golden State Warriors (cyber),Los Angeles Clippers (cyber),35,36,27,30,28,32,38,33,0,0,128,131,Los Angeles Clippers (cyber),259,-3,0,Kawhi Cyber,32
+CB-782261977,2026-12-24 22:00,New York Knicks (cyber),Minnesota Timberwolves (cyber),15,28,27,23,17,23,28,24,0,0,87,98,Minnesota Timberwolves (cyber),185,-11,0,Gobert Cyber,37
+CB-782267590,2026-12-24 22:40,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),29,21,30,26,29,16,18,17,0,0,106,80,Oklahoma City Thunder (cyber),186,26,0,SGA Cyber,28
+CB-782273847,2026-12-24 23:20,Indiana Pacers (cyber),Detroit Pistons (cyber),14,33,26,34,22,21,31,21,0,0,93,109,Detroit Pistons (cyber),202,-16,0,Cade Cyber,20
+CB-782279225,2026-12-25 00:00,Boston Celtics (cyber),Atlanta Hawks (cyber),29,38,19,33,22,24,21,22,0,0,91,117,Atlanta Hawks (cyber),208,-26,0,Capela Cyber,18
+CB-782284301,2026-12-25 00:40,Denver Nuggets (cyber),New York Knicks (cyber),27,29,22,34,23,32,13,26,0,0,85,121,New York Knicks (cyber),206,-36,0,Anunoby Cyber,20
+CB-782289198,2026-12-25 01:20,Cleveland Cavaliers (cyber),Minnesota Timberwolves (cyber),22,30,26,36,18,25,20,34,0,0,86,125,Minnesota Timberwolves (cyber),211,-39,0,Gobert Cyber,23
+CB-782294528,2026-12-25 02:00,Miami Heat (cyber),Los Angeles Clippers (cyber),24,33,27,26,23,21,22,23,0,0,96,103,Los Angeles Clippers (cyber),199,-7,0,Zubac Cyber,38
+CB-782299407,2026-12-25 02:40,Houston Rockets (cyber),Golden State Warriors (cyber),28,32,21,32,18,34,24,37,0,0,91,135,Golden State Warriors (cyber),226,-44,0,Steph Cyber,38
+CB-782304692,2026-12-25 03:20,Cleveland Cavaliers (cyber),Detroit Pistons (cyber),19,28,24,23,20,24,24,24,0,0,87,99,Detroit Pistons (cyber),186,-12,0,Harris Cyber,37
+CB-782309310,2026-12-25 04:00,New York Knicks (cyber),Los Angeles Clippers (cyber),24,19,21,26,27,22,22,20,0,0,94,87,New York Knicks (cyber),181,7,0,Brunson Cyber,37
+CB-782314011,2026-12-25 04:40,Houston Rockets (cyber),Oklahoma City Thunder (cyber),26,28,28,21,25,38,34,30,0,0,113,117,Oklahoma City Thunder (cyber),230,-4,0,Chet Cyber,24
+CB-782318854,2026-12-25 05:20,Minnesota Timberwolves (cyber),Dallas Mavericks (cyber),31,15,34,24,26,29,19,27,0,0,110,95,Minnesota Timberwolves (cyber),205,15,0,Edwards Cyber,34
+CB-782323867,2026-12-25 06:00,Miami Heat (cyber),Indiana Pacers (cyber),28,30,17,22,18,23,19,34,0,0,82,109,Indiana Pacers (cyber),191,-27,0,Siakam Cyber,35
+CB-782328661,2026-12-25 06:40,Cleveland Cavaliers (cyber),Detroit Pistons (cyber),32,26,15,35,34,25,18,30,0,0,99,116,Detroit Pistons (cyber),215,-17,0,Duren Cyber,36
+CB-782333599,2026-12-25 07:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),26,25,30,31,19,25,32,29,0,0,107,110,Los Angeles Clippers (cyber),217,-3,0,Zubac Cyber,22
+CB-782338347,2026-12-25 08:00,Oklahoma City Thunder (cyber),New York Knicks (cyber),31,22,21,29,28,20,36,21,0,0,116,92,Oklahoma City Thunder (cyber),208,24,0,Jalen Cyber,25
+CB-782343822,2026-12-25 08:40,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),20,25,36,27,24,28,27,28,0,0,107,108,Minnesota Timberwolves (cyber),215,-1,0,Gobert Cyber,31
+CB-782349295,2026-12-25 09:20,Houston Rockets (cyber),Los Angeles Clippers (cyber),24,31,26,22,21,23,27,31,0,0,98,107,Los Angeles Clippers (cyber),205,-9,0,Kawhi Cyber,24
+CB-782354818,2026-12-25 10:00,Oklahoma City Thunder (cyber),Miami Heat (cyber),16,22,18,30,34,17,36,28,0,0,104,97,Oklahoma City Thunder (cyber),201,7,0,Jalen Cyber,23
+CB-782361216,2026-12-25 10:40,New York Knicks (cyber),Boston Celtics (cyber),22,36,37,32,28,21,24,19,0,0,111,108,New York Knicks (cyber),219,3,0,Brunson Cyber,37
+CB-782367201,2026-12-25 11:20,Minnesota Timberwolves (cyber),Atlanta Hawks (cyber),22,29,23,22,34,16,25,26,0,0,104,93,Minnesota Timberwolves (cyber),197,11,0,Conley Cyber,31
+CB-782374535,2026-12-25 12:00,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),26,22,36,13,25,32,27,21,0,0,114,88,Los Angeles Clippers (cyber),202,26,0,Harden Cyber,20
+CB-782381560,2026-12-25 12:40,New York Knicks (cyber),Miami Heat (cyber),31,27,26,18,37,14,25,33,0,0,119,92,New York Knicks (cyber),211,27,0,Brunson Cyber,37
+CB-782388048,2026-12-25 13:20,Atlanta Hawks (cyber),Houston Rockets (cyber),20,21,18,26,30,32,37,31,0,0,105,110,Houston Rockets (cyber),215,-5,0,Sengun Cyber,32
+CB-782394511,2026-12-25 14:00,Denver Nuggets (cyber),Los Angeles Lakers (cyber),27,15,28,26,22,27,32,32,0,0,109,100,Denver Nuggets (cyber),209,9,0,Jokic Cyber,28
+CB-782401827,2026-12-25 14:40,Minnesota Timberwolves (cyber),New York Knicks (cyber),20,21,22,36,40,21,19,33,0,0,101,111,New York Knicks (cyber),212,-10,0,Brunson Cyber,30
+CB-782410333,2026-12-25 15:20,Miami Heat (cyber),Atlanta Hawks (cyber),19,17,21,33,21,21,28,25,0,0,89,96,Atlanta Hawks (cyber),185,-7,0,Johnson Cyber,30
+CB-782417245,2026-12-25 16:00,Indiana Pacers (cyber),Detroit Pistons (cyber),28,26,24,32,15,25,27,34,0,0,94,117,Detroit Pistons (cyber),211,-23,0,Duren Cyber,38
+CB-782424383,2026-12-25 16:40,Los Angeles Clippers (cyber),Houston Rockets (cyber),29,23,31,32,26,36,27,31,0,0,113,122,Houston Rockets (cyber),235,-9,0,VanVleet Cyber,31
+CB-782431601,2026-12-25 17:20,Denver Nuggets (cyber),Cleveland Cavaliers (cyber),30,17,31,20,32,36,19,20,0,0,112,93,Denver Nuggets (cyber),205,19,0,Murray Cyber,19
+CB-782438278,2026-12-25 18:00,Atlanta Hawks (cyber),Minnesota Timberwolves (cyber),25,32,31,19,20,35,23,27,0,0,99,113,Minnesota Timberwolves (cyber),212,-14,0,Conley Cyber,35
+CB-782445260,2026-12-25 18:40,Golden State Warriors (cyber),New York Knicks (cyber),24,31,24,22,25,41,27,27,0,0,100,121,New York Knicks (cyber),221,-21,0,Brunson Cyber,26
+CB-782452692,2026-12-25 19:20,Detroit Pistons (cyber),Oklahoma City Thunder (cyber),20,36,20,36,28,34,27,22,0,0,95,128,Oklahoma City Thunder (cyber),223,-33,0,Chet Cyber,26
+CB-782458708,2026-12-25 20:00,Denver Nuggets (cyber),Dallas Mavericks (cyber),23,21,26,35,27,25,26,26,0,0,102,107,Dallas Mavericks (cyber),209,-5,0,Thompson Cyber,34
+CB-782465033,2026-12-25 20:40,Los Angeles Clippers (cyber),Minnesota Timberwolves (cyber),23,27,27,18,22,27,21,26,0,0,93,98,Minnesota Timberwolves (cyber),191,-5,0,Gobert Cyber,36
+CB-782470996,2026-12-25 21:20,Atlanta Hawks (cyber),Oklahoma City Thunder (cyber),24,29,21,35,22,30,29,29,0,0,96,123,Oklahoma City Thunder (cyber),219,-27,0,SGA Cyber,34
+CB-782476560,2026-12-25 22:00,Miami Heat (cyber),Cleveland Cavaliers (cyber),25,33,27,27,22,27,24,28,0,0,98,115,Cleveland Cavaliers (cyber),213,-17,0,Mitchell Cyber,21
+CB-782482146,2026-12-25 22:40,Denver Nuggets (cyber),Indiana Pacers (cyber),26,31,26,18,35,27,33,22,0,0,120,98,Denver Nuggets (cyber),218,22,0,Murray Cyber,28
+CB-782488397,2026-12-25 23:20,Los Angeles Clippers (cyber),Atlanta Hawks (cyber),14,35,23,26,23,19,25,24,0,0,85,104,Atlanta Hawks (cyber),189,-19,0,Young Cyber,27
+CB-782494493,2026-12-26 00:00,Golden State Warriors (cyber),Minnesota Timberwolves (cyber),31,33,43,30,20,37,17,19,0,0,111,119,Minnesota Timberwolves (cyber),230,-8,0,Conley Cyber,34
+CB-782500041,2026-12-26 00:40,New York Knicks (cyber),Denver Nuggets (cyber),25,30,24,18,28,19,24,22,0,0,101,89,New York Knicks (cyber),190,12,0,Towns Cyber,19
+CB-782505357,2026-12-26 01:20,Detroit Pistons (cyber),Boston Celtics (cyber),29,35,21,34,15,25,24,21,0,0,89,115,Boston Celtics (cyber),204,-26,0,Tatum Cyber,34
+CB-782510837,2026-12-26 02:00,Miami Heat (cyber),Indiana Pacers (cyber),24,16,20,33,24,23,16,32,0,0,84,104,Indiana Pacers (cyber),188,-20,0,Siakam Cyber,34
+CB-782516602,2026-12-26 02:40,Golden State Warriors (cyber),Los Angeles Clippers (cyber),30,26,27,31,20,40,30,28,0,0,107,125,Los Angeles Clippers (cyber),232,-18,0,Zubac Cyber,22
+CB-782522251,2026-12-26 03:20,Los Angeles Lakers (cyber),Houston Rockets (cyber),21,20,22,29,25,36,25,24,0,0,93,109,Houston Rockets (cyber),202,-16,0,VanVleet Cyber,29
+CB-782527331,2026-12-26 04:00,Detroit Pistons (cyber),Minnesota Timberwolves (cyber),19,22,21,30,30,24,21,22,0,0,91,98,Minnesota Timberwolves (cyber),189,-7,0,Edwards Cyber,22
+CB-782532386,2026-12-26 04:40,Cleveland Cavaliers (cyber),Atlanta Hawks (cyber),19,24,27,23,19,27,34,20,0,0,99,94,Cleveland Cavaliers (cyber),193,5,0,Mitchell Cyber,34
+CB-782537363,2026-12-26 05:20,Oklahoma City Thunder (cyber),Miami Heat (cyber),24,25,26,19,41,16,15,11,0,0,106,71,Oklahoma City Thunder (cyber),177,35,0,SGA Cyber,28
+CB-782542120,2026-12-26 06:00,Golden State Warriors (cyber),Los Angeles Clippers (cyber),30,25,28,27,31,21,21,15,0,0,110,88,Golden State Warriors (cyber),198,22,0,Steph Cyber,18
+CB-782547046,2026-12-26 06:40,Dallas Mavericks (cyber),Minnesota Timberwolves (cyber),28,22,36,21,21,21,20,24,0,0,105,88,Dallas Mavericks (cyber),193,17,0,Luka Cyber,18
+CB-782552286,2026-12-26 07:20,Denver Nuggets (cyber),Indiana Pacers (cyber),34,20,18,31,30,32,22,28,0,0,104,111,Indiana Pacers (cyber),215,-7,0,Haliburton Cyber,31
+CB-782557581,2026-12-26 08:00,Los Angeles Lakers (cyber),Houston Rockets (cyber),29,20,19,28,27,27,27,29,0,0,102,104,Houston Rockets (cyber),206,-2,0,Sengun Cyber,32
+CB-782563920,2026-12-26 08:40,Oklahoma City Thunder (cyber),Los Angeles Clippers (cyber),24,29,34,25,27,25,27,26,0,0,112,105,Oklahoma City Thunder (cyber),217,7,0,Chet Cyber,29
+CB-782569804,2026-12-26 09:20,New York Knicks (cyber),Cleveland Cavaliers (cyber),28,29,26,26,28,26,30,24,0,0,112,105,New York Knicks (cyber),217,7,0,Brunson Cyber,21
+CB-782575851,2026-12-26 10:00,Atlanta Hawks (cyber),Boston Celtics (cyber),32,29,20,18,24,34,27,14,0,0,103,95,Atlanta Hawks (cyber),198,8,0,Johnson Cyber,25
+CB-782582426,2026-12-26 10:40,Golden State Warriors (cyber),Houston Rockets (cyber),29,30,33,23,22,38,31,24,17,9,132,124,Golden State Warriors (cyber),256,8,1,Kuminga Cyber,22
+CB-782589335,2026-12-26 11:20,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),23,26,31,29,20,28,28,24,0,0,102,107,Los Angeles Lakers (cyber),209,-5,0,LeBron Cyber,28
+CB-782595762,2026-12-26 12:00,Denver Nuggets (cyber),Detroit Pistons (cyber),28,28,32,30,21,29,42,28,0,0,123,115,Denver Nuggets (cyber),238,8,0,Jokic Cyber,34
+CB-782602658,2026-12-26 12:40,Minnesota Timberwolves (cyber),Dallas Mavericks (cyber),26,31,22,18,14,27,29,37,0,0,91,113,Dallas Mavericks (cyber),204,-22,0,Luka Cyber,36
+CB-782609396,2026-12-26 13:20,Miami Heat (cyber),Atlanta Hawks (cyber),17,25,29,16,13,25,27,27,0,0,86,93,Atlanta Hawks (cyber),179,-7,0,Capela Cyber,35
+CB-782615898,2026-12-26 14:00,Detroit Pistons (cyber),Denver Nuggets (cyber),26,36,22,41,27,28,30,26,0,0,105,131,Denver Nuggets (cyber),236,-26,0,Porter Cyber,28
+CB-782623858,2026-12-26 14:40,Los Angeles Clippers (cyber),Los Angeles Lakers (cyber),28,26,28,33,34,28,35,22,0,0,125,109,Los Angeles Clippers (cyber),234,16,0,Harden Cyber,19
+CB-782632252,2026-12-26 15:20,New York Knicks (cyber),Minnesota Timberwolves (cyber),22,25,31,30,26,32,33,25,18,14,130,126,New York Knicks (cyber),256,4,1,Anunoby Cyber,34
+CB-782640079,2026-12-26 16:00,Oklahoma City Thunder (cyber),Denver Nuggets (cyber),31,22,31,20,22,27,29,24,0,0,113,93,Oklahoma City Thunder (cyber),206,20,0,Jalen Cyber,29
+CB-782647997,2026-12-26 16:40,Cleveland Cavaliers (cyber),Detroit Pistons (cyber),31,24,28,23,22,26,23,26,0,0,104,99,Cleveland Cavaliers (cyber),203,5,0,Allen Cyber,29
+CB-782655923,2026-12-26 17:20,Indiana Pacers (cyber),Atlanta Hawks (cyber),25,28,15,26,39,19,29,28,0,0,108,101,Indiana Pacers (cyber),209,7,0,Turner Cyber,30
