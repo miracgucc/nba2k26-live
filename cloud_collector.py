@@ -9,6 +9,7 @@ import subprocess
 import threading
 import time
 from pathlib import Path
+from check_health import stale
 
 import run_live_auto_scraper as scraper
 from league_config import LEAGUE_CONFIGS
@@ -136,18 +137,26 @@ def snapshot():
         with open(files["log_cloud"],encoding="utf-8-sig") as f:
             report["leagues"][lg] = coverage(cfg,matches,list(csv.DictReader(f)),games,fixes)
     ROOT.mkdir(exist_ok=True)
+    (ROOT/"heartbeat.json").write_text(json.dumps({k:report[k] for k in ("started","generated","workers")}),encoding="utf8")
     (ROOT/"quality.json").write_text(json.dumps(report),encoding="utf8")
 
 
-def git(*args, index=False):
+def git(*args, index=False, timeout=90):
     env = os.environ.copy()
     if index:
         env["GIT_INDEX_FILE"] = str(Path(".git/collector.index").resolve())
-    return subprocess.check_output(["git",*args],env=env,timeout=90).decode().strip()
+    return subprocess.check_output(["git",*args],env=env,timeout=timeout).decode().strip()
 
 
 def restore():
-    git("fetch","--depth=1","origin","live-data")
+    for attempt in range(4):
+        try:
+            git("fetch","--depth=1","origin","live-data",timeout=150)
+            break
+        except subprocess.SubprocessError:
+            if attempt==3:
+                raise
+            time.sleep(3 * 2**attempt)
     previous = git("rev-parse","FETCH_HEAD")
     files = git("ls-tree","--name-only",previous).splitlines()
     if not set(PAIRS.values()).issubset(files) or "observations" not in files:
@@ -159,38 +168,101 @@ def restore():
     return previous
 
 
-def publish(previous):
+def deliver(previous, commit, deadline):
+    """Reconcile a possibly accepted push, always preserving the original lease."""
+    ref = "refs/heads/live-data"
+    delay = 2
+    while True:
+        try:
+            git("push","--force-with-lease="+ref+":"+previous,
+                "origin",commit+":"+ref,timeout=45)
+            return commit
+        except subprocess.SubprocessError:
+            try:
+                remote = git("ls-remote","--exit-code","origin",ref,timeout=12).split()
+            except subprocess.SubprocessError:
+                remote = []
+            if remote and remote[0] == commit:
+                return commit
+            if remote and remote[0] != previous:
+                raise RuntimeError("Another publisher advanced live-data. Refusing to overwrite it.")
+            if time.monotonic() >= deadline:
+                raise
+            print(f"::warning::Publication unconfirmed. Collectors still running. Retry in {delay}s.",flush=True)
+            time.sleep(delay)
+            delay = min(delay*2,30)
+
+
+def publish(previous, deadline, confirmed):
     snapshot()
     git("add","-f","--",*PAIRS.values(),"prematch_result_total_history.json",index=True)
     with archive_lock:
         git("add","-f","--","observations",index=True)
+        boundary = offsets()
     tree = git("write-tree",index=True)
     commit = git("commit-tree",tree,"-m","Live data and coverage")
-    git("push","--force-with-lease=refs/heads/live-data:"+previous,
-        "origin",commit+":refs/heads/live-data")
-    return commit
+    delivered = deliver(previous,commit,deadline)
+    confirmed.update(boundary)
+    return delivered
+
+
+def offsets():
+    return {p:p.stat().st_size for p in ROOT.glob("*/*.jsonl.gz")}
+
+
+def preserve_pending(confirmed):
+    """Copy only new gzip members beyond the last confirmed snapshot on failure."""
+    with archive_lock:
+        for path,size in offsets().items():
+            start = confirmed.get(path,0)
+            if size <= start:
+                continue
+            dest = Path("pending-scans") / path.relative_to(ROOT)
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            with path.open("rb") as src, dest.open("wb") as out:
+                src.seek(start)
+                shutil.copyfileobj(src,out)
 
 
 def main():
     if not scraper._IS_GH_ACTIONS:
         raise RuntimeError("Cloud worker requires GitHub Actions")
     previous = restore()
+    confirmed = offsets()
     workers = start_workers(scraper.discover_active_domain())
-    deadline = time.monotonic()+7200
+    deadline = time.monotonic()+6900
     try:
+        failures = 0
         while time.monotonic() < deadline:
             stop.wait(15)
             try:
-                previous = publish(previous)
-            except subprocess.SubprocessError as exc:
-                print("Publish failed",exc,flush=True)
-                if git("ls-remote","origin","refs/heads/live-data").split()[0] != previous:
+                previous = publish(previous,deadline,confirmed)
+                failures = 0
+                now = time.time()
+                delayed = stale(dict(started=started,generated=now,workers=status.copy()),now)
+                if delayed:
+                    print("::warning::Delayed workers. Flushing before rotation:",delayed)
+                    break
+            except (OSError, subprocess.SubprocessError, ValueError) as exc:
+                failures += 1
+                print("::warning::Snapshot failed:",type(exc).__name__,flush=True)
+                if failures >= 4 or time.monotonic() >= deadline:
                     raise
-    finally:
+    except Exception:
         stop.set()
         for worker in workers:
             worker.join(timeout=8)
-    publish(previous)
+        preserve_pending(confirmed)
+        raise
+    else:
+        stop.set()
+        for worker in workers:
+            worker.join(timeout=8)
+    try:
+        publish(previous,time.monotonic()+240,confirmed)
+    except Exception:
+        preserve_pending(confirmed)
+        raise
 
 
 if __name__ == "__main__":

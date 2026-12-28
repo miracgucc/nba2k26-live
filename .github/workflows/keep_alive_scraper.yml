@@ -19,7 +19,7 @@ on:
 
 concurrency:
   group: nba2k26-24x7-live-scraper
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,12 +31,12 @@ jobs:
     timeout-minutes: 135
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 1
 
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -50,7 +50,23 @@ jobs:
           python -u cloud_collector.py
 
       - name: Start next collector
-        if: success()
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run keep_alive_scraper.yml --ref main
+        run: |
+          for delay in 0 5 15 30; do
+            sleep "$delay"
+            if gh workflow run keep_alive_scraper.yml --ref main; then
+              exit 0
+            fi
+          done
+          exit 1
+
+      - name: Preserve pending scans if publication fails
+        if: failure() && hashFiles('pending-scans/**/*.gz') != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: pending-scans-${{ github.run_id }}
+          path: pending-scans/
+          retention-days: 7
+          compression-level: 0
