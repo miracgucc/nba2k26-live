@@ -61,6 +61,17 @@ def start_workers(domain):
     return workers
 
 
+def _misdated_start(match, score, previous):
+    # Only quarantine a proven Q1 repeat after scoring in Q2.
+    try:
+        first = tuple(float(match[s+"_q1"]) for s in ("home","away"))
+        half = tuple(first[i]+float(match[s+"_q2"]) for i,s in enumerate(("home","away")))
+        return (score == first and previous != first
+                and all(0 <= x <= y <= z for x,y,z in zip(first,previous,half)))
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
 def coverage(cfg, matches, rows, games=None, fixes=None):
     games, fixes = games or {}, fixes or {}
     days, complete = {}, set()
@@ -72,7 +83,7 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
         seen.add(gid)
         m = scraper._extract_minute_num(r["check_time"])
         if r.get("current_score"):
-            scores[gid].append((m,r["current_score"]))
+            scores[gid].append((m,r["check_time"],r["current_score"]))
         if r["check_time"] == f"Q3 - Minute {m}" and sum(usable(r.get(c)) for c in cfg["barem_odd_cols"].values())>=2:
             minutes[gid].add(m)
     duplicates = {gid for (gid,t),num in counts.items() if num>1}
@@ -88,9 +99,14 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
         gaps = sorted(set(range(n-2,n+1))-minutes[gid])
         bad = False
         prev = (0,0)
-        for _,score in sorted(scores[gid]):
+        isolated = False
+        for _,label,score in sorted(scores[gid]):
             try:
                 h,a = map(int,score.split("-"))
+                if (label == f"Q2 - Minute {int(2*cfg['quarter_length'])}"
+                        and _misdated_start(match, (h,a), prev)):
+                    isolated = True
+                    continue
                 bad |= h<prev[0] or a<prev[1] or h>float(match["home_total"]) or a>float(match["away_total"])
                 prev = (h,a)
             except (ValueError,KeyError,TypeError):
@@ -118,7 +134,7 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
             if gaps:
                 d["missing_minutes"][gid] = gaps
         d["scanned"] += int(bool(info.get("scanned")))
-        d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),
+        d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),q2_isolated=isolated,
             closed=info.get("closed"),fixed=sorted(map(int,fixes.get(gid,{})))))
     return {"days":days,"awaiting_result":sorted(seen-complete)}
 

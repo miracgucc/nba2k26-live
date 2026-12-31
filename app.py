@@ -168,6 +168,7 @@ def health_panel(rev):
                 return ", ".join(map(str,items)) or "—"
             if d.get("details"):
                 summary = pd.DataFrame([{"Maç":x["id"],"Durum":x["reason"],
+                    "Skor notu":"Q2 başlangıç tekrarı hariç tutuldu" if x.get("q2_isolated") else "—",
                     "Son geçerli oran saati":clock(x["last"]),"İlk yetersiz gözlem":clock(x["closed"]),
                     "Eksik kritik dakikalar":mins(x["gaps"]) if day>="2026-12-20" else "—",
                     "Onarılan dakikalar":mins(x["fixed"])} for x in d["details"]])

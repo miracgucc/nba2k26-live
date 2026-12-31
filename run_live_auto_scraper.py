@@ -1038,7 +1038,11 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             total_away = ps_cum_a
 
         time_in_seconds = float(data.get("timeInSeconds") or 0.0)
-        if time_in_seconds > q_secs:
+        # At Q2 tip-off the continuous game clock is exactly one period.
+        q2_start = (current_quarter == 2 and time_in_seconds == q_secs
+                    and len(period_scores) >= 2 and home_live_score == away_live_score == 0
+                    and completed_quarters == [(total_home, total_away)])
+        if time_in_seconds > q_secs or q2_start:
             total_match_elapsed = time_in_seconds / 60.0
             quarter_elapsed = max(0.0, total_match_elapsed - (current_quarter - 1) * q_len)
         elif time_in_seconds > 0:
@@ -1096,7 +1100,7 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
                 "clock_raw_sec": data.get("timeInSeconds"),
                 "elapsed_sec": round(total_match_elapsed * 60),
                 "clock_source": "estimated" if time_in_seconds <= 0 else (
-                    "game" if time_in_seconds > q_secs else "quarter"),
+                    "game" if time_in_seconds > q_secs or q2_start else "quarter"),
                 "locked_count": sum(bool(o.get("isLocked")) for o in data.get("outcomes", [])),
                 "score_raw": [data.get("score1"), data.get("score2")],
                 "score_matches_periods": (ps_cum_h, ps_cum_a) == (total_home, total_away),
@@ -1114,6 +1118,8 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             continue
 
         # Keep the real minute. Early last-minute prices remain in the raw index only.
+        if not (current_quarter-1)*q_len <= total_match_elapsed < current_quarter*q_len:
+            continue
         if background:
             if time_in_seconds <= 0 or not live_cards[-1]["score_matches_periods"]:
                 continue

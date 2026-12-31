@@ -11,6 +11,54 @@ from league_config import LEAGUE_CONFIGS, get_csv_headers
 
 
 class CollectionTests(unittest.TestCase):
+    def test_boundary_quality(self):
+        from cloud_collector import coverage
+        for cfg in LEAGUE_CONFIGS.values():
+            m, n = int(2*cfg["quarter_length"]), cfg["decision_min"]
+            match = dict(game_id="x",date="2026-12-28",home_q1=20,away_q1=22,
+                         home_q2=21,away_q2=20,home_total=80,away_total=82)
+            rows = [dict(game_id="x",check_time=f"Q{q} - Minute {t}",current_score=s,
+                         **{c:2 for c in cfg["barem_odd_cols"].values()})
+                    for q,t,s in [(2,m-1,"39-41"),(2,m,"20-22"),(3,n,"60-61")]]
+            def day():
+                return coverage(cfg,[match],rows)["days"][match["date"]]
+            self.assertTrue(day()["details"][0]["q2_isolated"])
+            self.assertEqual(day()["covered"],1)
+            rows[1]["current_score"]="19-22"
+            self.assertEqual(day()["covered"],0)
+            rows[1]["current_score"]="20-22"
+            rows[2]["current_score"]="38-60"
+            self.assertEqual(day()["covered"],0)
+            rows.pop()
+            self.assertEqual(day()["missing_close"],["x"])
+            # Text sorting puts "10" before "9" at a shared quarter boundary.
+            rows[0].update(check_time=f"Q2 - Minute {m//2}",current_score="10-11")
+            rows[1].update(check_time=f"Q1 - Minute {m//2}",current_score="9-11")
+            self.assertNotEqual(day()["details"][0]["reason"],"Skor kontrolü gerekli")
+            rows[0]["current_score"]="8-11"
+            self.assertEqual(day()["details"][0]["reason"],"Skor kontrolü gerekli")
+
+    def test_q2_clock(self):
+        for league,cfg in LEAGUE_CONFIGS.items():
+            with tempfile.TemporaryDirectory() as root, patch.multiple(
+                scraper, BASE_DIR=root, _IS_GH_ACTIONS=True, _LAST_SETTLE_TS={}
+            ), patch.object(scraper,"pull_today_results"), patch.object(
+                scraper,"auto_settle_checkpoints"), patch.object(
+                scraper,"fetch_all_live_games_via_api") as fetch, patch("archive_repair.add_live") as add:
+                length = int(cfg["quarter_length"])
+                game = dict(id=999999998,team1="A (cyber)",team2="B (cyber)",score1=20,score2=22,
+                            quarter=2,timeInSeconds=length*60,
+                            periodScores=[dict(firstTeamScoreLabel=20,secondTeamScoreLabel=22),
+                                          dict(firstTeamScoreLabel=0,secondTeamScoreLabel=0)],
+                            outcomes=[dict(name=k,coefView="2.1") for k in ("161-170","171-180")])
+                fetch.return_value=[game]
+                scraper._scrape_single_league("offline",league,background=True)
+                self.assertEqual(add.call_args.args[2]["check_time"],f"Q2 - Minute {length}")
+                game["periodScores"][1]["firstTeamScoreLabel"]=18
+                game["score1"]=38
+                scraper._scrape_single_league("offline",league,background=True)
+                self.assertEqual(add.call_count,1)
+
     def test_scans_and_legacy_rows(self):
         for league, cfg in LEAGUE_CONFIGS.items():
             with self.subTest(league=league), tempfile.TemporaryDirectory() as root, patch.multiple(
