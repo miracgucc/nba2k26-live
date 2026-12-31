@@ -28,7 +28,7 @@ permissions:
 jobs:
   cloud-keep-alive:
     runs-on: ubuntu-latest
-    timeout-minutes: 135
+    timeout-minutes: 325
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v6

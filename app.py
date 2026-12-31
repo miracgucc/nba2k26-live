@@ -156,6 +156,8 @@ def health_panel(rev):
             daily.append({"Tarih":day,"Biten":total,"Kullanılabilir":d["covered"] if current else None,
                           "Kullanılabilir %":round(100*d["covered"]/total,1) if current else None,
                           "Kapanış taraması %":round(100*d["scanned"]/total,1) if day>"2026-12-22" and "scanned" in d else None,
+                          "Taranmayan kapanış":total-d["scanned"] if day>"2026-12-22" and "scanned" in d else None,
+                          "Tarandı, oran yetersiz":d.get("insufficient_close") if day>"2026-12-22" else None,
                           "Onarılan dakika":sum(len(x["fixed"]) for x in d.get("details",[])) if current else None})
         st.dataframe(pd.DataFrame(daily),hide_index=True)
         st.caption("Tarama yüzdesi son 34 saniyede saatli gözlem bulunan maçları gösterir. Ham arşiv 22 Aralık içinde başladığından önceki ve kısmi günler için hesaplanmaz. Kullanılabilirlik için en az iki geçerli kapanış oranı gerekir.")

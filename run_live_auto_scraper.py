@@ -618,8 +618,8 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
             g_id = ge_grp.get("G")
             if g_id == 3319 or ge_grp.get("GS") == 1322:
                 for col in ge_grp.get("E") or []:
-                    if isinstance(col, list):
-                        for ev in col:
+                    for ev in col if isinstance(col, list) else [col]:
+                        if isinstance(ev, dict):
                             outcomes.append(
                                 {
                                     "name": "",
@@ -1080,6 +1080,10 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
 
         req_interval = get_required_interval(total_match_elapsed, close_min=close_min)
         recommended_poll_speed = min(recommended_poll_speed, req_interval)
+        if background and current_quarter == 3 and close_min-3 <= total_match_elapsed < close_min:
+            # Keep scanning through temporary market locks, even with no odds.
+            cap = 2 if total_match_elapsed >= close_min-1 else 3
+            recommended_poll_speed = min(recommended_poll_speed, cap)
 
         live_cards.append(
             {

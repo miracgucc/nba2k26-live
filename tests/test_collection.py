@@ -11,6 +11,49 @@ from league_config import LEAGUE_CONFIGS, get_csv_headers
 
 
 class CollectionTests(unittest.TestCase):
+    def test_rotation_needs_fresh_quiet_leagues(self):
+        import cloud_collector as cloud
+        import time
+        from observations_store import record_scan
+        with tempfile.TemporaryDirectory() as root, patch.object(cloud,"ROOT",Path(root)/"observations"):
+            self.assertFalse(cloud.rotation_safe(time.time()))
+            for lg in LEAGUE_CONFIGS:
+                record_scan(root,lg,"api",time.time(),[])
+            self.assertTrue(cloud.rotation_safe(time.time()))
+            self.assertFalse(cloud.rotation_safe(time.time()+30))
+            for lg,cfg in LEAGUE_CONFIGS.items():
+                for q,sec in [(3,cfg["decision_min"]*60),(2,cfg["quarter_length"]*120-60)]:
+                    record_scan(root,lg,"api",time.time(),[dict(quarter=q,elapsed_sec=sec)])
+                    self.assertFalse(cloud.rotation_safe(time.time()))
+                record_scan(root,lg,"api",time.time(),[])
+
+    def test_missing_and_insufficient_are_distinct(self):
+        from cloud_collector import coverage
+        from archive_repair import observe
+        for lg,cfg in LEAGUE_CONFIGS.items():
+            games = {}
+            g = dict(league=lg,game_id="a",quarter=3,clock_source="game",
+                     elapsed_sec=cfg["decision_min"]*60+26,
+                     odds={next(iter(cfg["barem_odd_cols"])):2})
+            observe(games,cfg,g,"utc")
+            matches = [dict(game_id=k,date="2026-12-28") for k in "ab"]
+            day = coverage(cfg,matches,[],games)["days"]["2026-12-28"]
+            self.assertEqual((day["scanned"],day["insufficient_close"],day["covered"]),(1,1,0))
+            self.assertEqual([x["scanned"] for x in day["details"]],[True,False])
+            self.assertNotIn("close",games["a"])
+
+    def test_mixed_market_arrays(self):
+        from unittest.mock import MagicMock
+        conn = MagicMock()
+        response = conn.getresponse.return_value
+        response.status = 200
+        detail = dict(O1="A (cyber)",O2="B (cyber)",GE=[dict(G=3319,E=[
+            dict(C=2,P=165),[dict(C=3,P=175,B=True)],None])])
+        response.read.side_effect = [json.dumps(dict(Value=v)).encode() for v in ([dict(I=42)],detail)]
+        with patch.object(scraper,"_open_keepalive_results_conn",return_value=(conn,"offline")):
+            games = scraper.fetch_all_live_games_via_api()
+        self.assertEqual([x["isLocked"] for x in games[0]["outcomes"]],[False,True])
+
     def test_boundary_quality(self):
         from cloud_collector import coverage
         for cfg in LEAGUE_CONFIGS.values():
@@ -57,6 +100,11 @@ class CollectionTests(unittest.TestCase):
                 game["periodScores"][1]["firstTeamScoreLabel"]=18
                 game["score1"]=38
                 scraper._scrape_single_league("offline",league,background=True)
+                self.assertEqual(add.call_count,1)
+                game.update(quarter=3,outcomes=[dict(name="161-170",coefView="2.1",isLocked=True)])
+                for remaining,delay in [(170,3),(30,2)]:
+                    game["timeInSeconds"]=cfg["close_min"]*60-remaining
+                    self.assertEqual(scraper._scrape_single_league("offline",league,background=True),delay)
                 self.assertEqual(add.call_count,1)
 
     def test_scans_and_legacy_rows(self):

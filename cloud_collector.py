@@ -1,5 +1,6 @@
 """Independent polling loops and a single publisher for the live-data branch."""
 import csv
+from datetime import datetime
 from collections import Counter,defaultdict
 from archive_repair import repair,usable
 import json
@@ -22,6 +23,24 @@ PAIRS = {cfg["files"][kind+"_seed"]: cfg["files"][kind+"_cloud"]
 started = time.time()
 status = {}
 stop = threading.Event()
+
+
+def rotation_safe(now):
+    """Require fresh snapshots from all three leagues before a planned handoff."""
+    for lg,cfg in LEAGUE_CONFIGS.items():
+        try:
+            scan = json.loads((ROOT/lg/"latest.json").read_bytes())
+            age = now - datetime.fromisoformat(scan["observed_utc"]).timestamp()
+            if not 0 <= age <= 25:
+                return False
+            for game in scan["games"]:
+                q = game.get("quarter")
+                sec = game.get("elapsed_sec")
+                if q == 3 or (q == 2 and (not sec or sec >= 120*cfg["quarter_length"]-120)):
+                    return False
+        except (OSError,ValueError,KeyError,TypeError):
+            return False
+    return True
 
 
 def loop(key, action, minimum):
@@ -95,6 +114,7 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
         day = match["date"][:10]
         d = days.setdefault(day,dict(total=0,covered=0,missed_games=[],missing_close=[],missing_minutes={},details=[],scanned=0))
         d["total"] += 1
+        d.setdefault("insufficient_close",0)
         info = games.get(gid,{})
         gaps = sorted(set(range(n-2,n+1))-minutes[gid])
         bad = False
@@ -122,10 +142,11 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
             reason = "Ham kayıt yok · neden belirsiz"
         elif not info.get("scanned"):
             reason = "Kapanış taraması yok"
-        elif info.get("last",0)>=60*(n-2) and info.get("closed") is not None:
-            reason = "Oranlar erken kesildi"
+        elif info.get("close"):
+            reason = "Kapanış kaydı doğrulanamadı"
         else:
-            reason = "Yeterli oran yok"
+            reason = "Kapanış tarandı · iki geçerli oran yok"
+            d["insufficient_close"] += 1
         if day >= "2026-12-20":
             if gid not in seen:
                 d["missed_games"].append(gid)
@@ -135,6 +156,7 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
                 d["missing_minutes"][gid] = gaps
         d["scanned"] += int(bool(info.get("scanned")))
         d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),q2_isolated=isolated,
+            scanned=bool(info.get("scanned")),
             closed=info.get("closed"),fixed=sorted(map(int,fixes.get(gid,{})))))
     return {"days":days,"awaiting_result":sorted(seen-complete)}
 
@@ -246,7 +268,9 @@ def main():
     previous = restore()
     confirmed = offsets()
     workers = start_workers(scraper.discover_active_domain())
-    deadline = time.monotonic()+6900
+    earliest = time.monotonic()+4*3600
+    deadline = earliest+3600
+    quiet_since = None
     try:
         failures = 0
         while time.monotonic() < deadline:
@@ -259,6 +283,14 @@ def main():
                 if delayed:
                     print("::warning::Delayed workers. Flushing before rotation:",delayed)
                     break
+                if time.monotonic() >= earliest:
+                    if not rotation_safe(now):
+                        quiet_since = None
+                    elif quiet_since is None:
+                        quiet_since = now
+                    elif now-quiet_since >= 30:
+                        print("All leagues outside Q3. Rotating collector.",flush=True)
+                        break
             except (OSError, subprocess.SubprocessError, ValueError) as exc:
                 failures += 1
                 print("::warning::Snapshot failed:",type(exc).__name__,flush=True)
