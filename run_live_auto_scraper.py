@@ -20,6 +20,7 @@ if "_LAST_SETTLE_TS" not in globals():
 TR_TZ = timezone(timedelta(hours=3))
 
 from observations_store import record_scan
+from quality_watch import clock_check
 from league_config import get_csv_headers, get_league_config
 import pandas as pd
 
@@ -493,6 +494,9 @@ try {
             pass
 
 
+_recent_ids = {}
+
+
 def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, health=None) -> list:
     """
     Fetch ALL simultaneous live CyberLeague / Cyber Euro League games and their exact Barem (G=3319 / GS=1322)
@@ -542,6 +546,17 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
 
     parsed_games = []
     target_champ = str(champ_id).strip()
+    # A short list outage must not prevent a direct detail lookup. Cache IDs only.
+    now = time.monotonic()
+    recent = _recent_ids.setdefault(league,{})
+    listed = {str(x["I"]) for x in raw_list if str(x.get("I","")).isdigit()
+              and str(x.get("LI") or target_champ)==target_champ}
+    for key in list(recent):
+        if now-recent[key]>150:
+            del recent[key]
+        elif key not in listed:
+            raw_list.append({"I":key,"LI":target_champ})
+    recent.update({k:now for k in listed})
     for item in raw_list:
         gid = item.get("I")
         if not gid:
@@ -549,7 +564,7 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
         item_li = str(item.get("LI") or "").strip()
         if item_li and item_li != target_champ:
             continue
-        if health is not None:
+        if health is not None and str(gid) in listed:
             health["targets"] = True
         detail_path = (
             f"/service-api/LiveFeed/GetGameZip?id={gid}&lng=en&isSubGames=true"
@@ -578,7 +593,11 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
             except Exception:
                 pass
 
-        src = g_val if isinstance(g_val, dict) else item
+        if not isinstance(g_val,dict) or str(g_val.get("I",gid))!=str(gid) or not g_val.get("SC"):
+            g_val = None
+        if str(gid) not in listed and (not g_val or str(g_val.get("I"))!=str(gid)):
+            continue
+        src = g_val or item
         src_li = str(src.get("LI") or item_li or "").strip()
         if src_li and src_li != target_champ:
             continue
@@ -673,6 +692,8 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
             or "starting" in sls_str
         )
         is_game_over = "final" in cps.lower() or "ended" in cps.lower() or bool(src.get("F"))
+        if is_game_over or int(cp or 0)>3:
+            recent.pop(str(gid),None)
         start_ts = int(src.get("S", 0) or item.get("S", 0) or 0)
 
         g_obj = {
@@ -686,6 +707,7 @@ def fetch_all_live_games_via_api(domain: str = "", league: str = "nba", *, healt
             "quarter": int(cp) if cp is not None else 1,
             "periodScores": period_scores,
             "timeInSeconds": int(sc.get("TS", 0) or 0),
+            "list_clock": (item.get("SC") or {}).get("TS") if isinstance(g_val,dict) and str(g_val.get("I",gid))==str(gid) else None,
             "startTs": start_ts,
             "isNotStarted": is_not_started,
             "isGameOver": is_game_over,
@@ -934,6 +956,9 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
     source = "api" if api_games else "ssr" if not health.get("ok") else "api_empty"
     if api_games or (health.get("ok") and not health.get("targets")):
         print(f"[{tag}] Found {len(api_games)} active {cfg['short_name']} matches via LiveFeed API.")
+    elif background:
+        # Never execute page scripts on a publishing runner.
+        raise ConnectionError("Live API unavailable")
     else:
         try:
             match_urls = fetch_active_match_urls(domain, league=league)
@@ -1113,6 +1138,16 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
             }
         )
 
+        if background and time_in_seconds > 0:
+            alt = data.get("list_clock")
+            if str(alt).isdigit():
+                alt = int(alt)
+            live_cards[-1].update(clock_check(league,game_id_str,round(total_match_elapsed*60),
+                                              time.monotonic(),alt))
+            if live_cards[-1].get("clock_alert") and current_quarter == 3:
+                recommended_poll_speed = min(recommended_poll_speed,2)
+        if os.environ.get("STANDBY_ONLY") == "1":
+            continue
         # STRICT RULE: Never log snapshots to symmetry log after close_min or when barem is closed!
         if total_match_elapsed >= close_min or not is_barem_open:
             print(

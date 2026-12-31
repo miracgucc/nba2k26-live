@@ -1,6 +1,8 @@
 """Independent polling loops and a single publisher for the live-data branch."""
 import csv
 from datetime import datetime
+from quality_watch import describe,daily
+import standby
 from collections import Counter,defaultdict
 from archive_repair import repair,usable
 import json
@@ -157,8 +159,9 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
         d["scanned"] += int(bool(info.get("scanned")))
         d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),q2_isolated=isolated,
             scanned=bool(info.get("scanned")),
+            slots=describe(info,n,gaps,fixes.get(gid,{}),day>="2027-01-01"),alerts=info.get("alerts",{}),
             closed=info.get("closed"),fixed=sorted(map(int,fixes.get(gid,{})))))
-    return {"days":days,"awaiting_result":sorted(seen-complete)}
+    return {"days":days,"awaiting_result":sorted(seen-complete),"tracking":daily(days,n)}
 
 
 def snapshot():
@@ -177,6 +180,9 @@ def snapshot():
     ROOT.mkdir(exist_ok=True)
     (ROOT/"heartbeat.json").write_text(json.dumps({k:report[k] for k in ("started","generated","workers")}),encoding="utf8")
     (ROOT/"quality.json").write_text(json.dumps(report),encoding="utf8")
+    public = dict(generated=report["generated"],workers=report["workers"],
+                  leagues={lg:v["tracking"] for lg,v in report["leagues"].items()})
+    (ROOT/"quality-week.json").write_text(json.dumps(public,ensure_ascii=False),encoding="utf8")
 
 
 def git(*args, index=False, timeout=90):
@@ -268,6 +274,8 @@ def main():
     previous = restore()
     confirmed = offsets()
     workers = start_workers(scraper.discover_active_domain())
+    threading.Thread(target=standby.receive,args=(stop,),daemon=True).start()
+    requested = False
     earliest = time.monotonic()+4*3600
     deadline = earliest+3600
     quiet_since = None
@@ -279,6 +287,12 @@ def main():
                 previous = publish(previous,deadline,confirmed)
                 failures = 0
                 now = time.time()
+                if not requested and time.monotonic() >= earliest-1200:
+                    try:
+                        subprocess.run(["gh","workflow","run","standby.yml","--ref","main"],check=True,timeout=15)
+                        requested = True
+                    except subprocess.SubprocessError:
+                        print("::warning::Standby dispatch failed. Retrying.",flush=True)
                 delayed = stale(dict(started=started,generated=now,workers=status.copy()),now)
                 if delayed:
                     print("::warning::Delayed workers. Flushing before rotation:",delayed)

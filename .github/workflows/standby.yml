@@ -1,0 +1,29 @@
+name: Q3 handoff backup
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: q3-standby
+  cancel-in-progress: false
+jobs:
+  standby:
+    runs-on: ubuntu-latest
+    timeout-minutes: 135
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy requests
+      - name: Capture Q3 on a separate branch
+        run: |
+          git config user.name "CyberLeague standby"
+          git config user.email "standby@nba2k26.local"
+          python -u standby.py
+      - if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: standby-${{ github.run_id }}
+          path: relay/**/*.jsonl.gz
+          retention-days: 7

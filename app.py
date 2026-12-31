@@ -145,6 +145,12 @@ def health_panel(rev):
     st.caption(f"Son başarılı tarama {age(league)} · Sonuç kontrolü {age(league+'_results')} · "
                f"Sonuç bekleyen {len(quality['awaiting_result'])} maç")
     with st.expander("Günlük veri kalitesi ve eksik kayıtlar"):
+        if "tracking" in quality:
+            st.markdown("**7 günlük izleme · 1–7 Ocak 2027**")
+            if quality["tracking"]:
+                st.dataframe(pd.DataFrame(quality["tracking"]).rename(columns={
+                    "stationary":"Sabit saat","jump":"Saat atladı","reverse":"Saat geriledi"}),hide_index=True)
+            st.caption("Tam, üç kritik dakikada yeterli oran bulunan maç sayısıdır. Kilit ve eksik nedenleri dakika bazındadır. Sabit saat oyun duraklaması da olabilir.")
         daily = []
         show_old = st.checkbox("20 Aralık öncesi sonuç arşivini göster",key=league+"_archive")
         st.caption("Canlı dakika arşivi 20 Aralık 2026’da başladı. Daha eski sonuçlar tarama kaybı sayılmaz.")
@@ -170,6 +176,11 @@ def health_panel(rev):
                 return ", ".join(map(str,items)) or "—"
             if d.get("details"):
                 summary = pd.DataFrame([{"Maç":x["id"],"Durum":x["reason"],
+                    **{f"{m}. dk":s["status"]+(f" · {s['scans']} tarama" if s["scans"] is not None else "") for m,s in x.get("slots",{}).items()},
+                    "Saat kontrolü":", ".join(
+                        {"jump":"Sıçrama","stationary":"Sabit","reverse":"Gerileme"}.get(k,k)+" · "+
+                        {"agree":"Uyumlu","disagree":"Farklı","unavailable":"İkinci saat yok"}.get(v,v)
+                        for k,v in x.get("alerts",{}).items()) or "—",
                     "Skor notu":"Q2 başlangıç tekrarı hariç tutuldu" if x.get("q2_isolated") else "—",
                     "Son geçerli oran saati":clock(x["last"]),"İlk yetersiz gözlem":clock(x["closed"]),
                     "Eksik kritik dakikalar":mins(x["gaps"]) if day>="2026-12-20" else "—",

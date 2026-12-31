@@ -47,7 +47,7 @@ class CollectionTests(unittest.TestCase):
         conn = MagicMock()
         response = conn.getresponse.return_value
         response.status = 200
-        detail = dict(O1="A (cyber)",O2="B (cyber)",GE=[dict(G=3319,E=[
+        detail = dict(O1="A (cyber)",O2="B (cyber)",SC={"CP":3},GE=[dict(G=3319,E=[
             dict(C=2,P=165),[dict(C=3,P=175,B=True)],None])])
         response.read.side_effect = [json.dumps(dict(Value=v)).encode() for v in ([dict(I=42)],detail)]
         with patch.object(scraper,"_open_keepalive_results_conn",return_value=(conn,"offline")):
@@ -102,9 +102,11 @@ class CollectionTests(unittest.TestCase):
                 scraper._scrape_single_league("offline",league,background=True)
                 self.assertEqual(add.call_count,1)
                 game.update(quarter=3,outcomes=[dict(name="161-170",coefView="2.1",isLocked=True)])
+                game["id"]=999999997
                 for remaining,delay in [(170,3),(30,2)]:
                     game["timeInSeconds"]=cfg["close_min"]*60-remaining
-                    self.assertEqual(scraper._scrape_single_league("offline",league,background=True),delay)
+                    with patch("quality_watch._clocks",{}):
+                        self.assertEqual(scraper._scrape_single_league("offline",league,background=True),delay)
                 self.assertEqual(add.call_count,1)
 
     def test_scans_and_legacy_rows(self):

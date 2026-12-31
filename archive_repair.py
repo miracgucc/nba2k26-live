@@ -9,6 +9,7 @@ from pathlib import Path
 
 from league_config import get_range_from_score
 from observations_store import _lock
+from quality_watch import count_scan
 from update_all_checkpoints import league_lock
 
 
@@ -33,15 +34,20 @@ def observe(games, cfg, g, stamp):
     close = m == cfg["decision_min"] and sec%60 >= 26
     if close:
         info["scanned"] = True
+    slot = count_scan(info,cfg,g,sec)
     odds = {k:v for k,v in g["odds"].items() if k in cfg["barem_odd_cols"] and usable(v)}
     if len(odds)<2:
         if info.get("last") and "closed" not in info:
             info["closed"] = sec
         return
     if not g.get("score_matches_periods") or min(g["home_score"],g["away_score"]) < 0:
+        if slot:
+            slot["bad"] = True
         if close:
             info["bad_score"] = True
         return
+    if slot:
+        slot["valid"] += 1
     point = dict(sec=sec, utc=stamp, score=[g["home_score"],g["away_score"]], odds=odds)
     minute = info["minutes"].setdefault(str(m), {"first":point})
     minute["last"] = point
@@ -87,7 +93,8 @@ def index(folder,cfg):
 
 
 def repair(folder,cfg,matches,log):
-    games = index(folder,cfg)
+    from standby import supplement
+    games = supplement(index(folder,cfg),cfg)
     audit = folder/"repairs.json"
     fixes = json.loads(audit.read_bytes()) if audit.exists() else {}
     columns = cfg["barem_odd_cols"]
@@ -121,6 +128,8 @@ def repair(folder,cfg,matches,log):
                            actual_range=get_range_from_score(match["total_score"],cfg["key"]),status="COMPLETED")
                 row.update({c:point["odds"].get(b,99) for b,c in columns.items()})
                 fixes.setdefault(gid,{})[minute] = dict(utc=point["utc"],sec=point["sec"],original=prev.copy() if prev else None)
+                if point.get("backup"):
+                    fixes[gid][minute]["backup"] = True
                 if prev:
                     prev.update(row)
                 else:

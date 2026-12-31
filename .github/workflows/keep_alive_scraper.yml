@@ -44,6 +44,8 @@ jobs:
         run: pip install pandas numpy requests
 
       - name: Collect and publish three leagues
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "CyberLeague collector"
           git config user.email "bot@nba2k26.local"
