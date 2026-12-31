@@ -48,10 +48,10 @@ with st.container(key="leagues"):
     league = st.radio("Lig", list(names),format_func=names.get,horizontal=True,label_visibility="collapsed")
 cfg = LEAGUE_CONFIGS[league]
 with st.container(key="sections"):
-    page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler"],horizontal=True,label_visibility="collapsed")
+    page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler","Bağımsız test"],horizontal=True,label_visibility="collapsed")
 with st.container(key="tools"):
     a,b,c,e = st.columns([4,2,1.8,1.6],vertical_alignment="center")
-    search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold()
+    search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold() if page!="Bağımsız test" else ""
     only = b.toggle("Açık oranlar") if page=="Canlı takip" else False
     if c.toggle("Koyu tema",key="night"):
         st.markdown('<span id="night-mode"></span>',unsafe_allow_html=True)
@@ -183,6 +183,10 @@ def health_panel(rev):
 
 @st.fragment(run_every=30)
 def dashboard():
+    if page=="Bağımsız test":
+        from evaluation_ui import render
+        render(league,revision,load_file)
+        return
     rev = revision()
     if rev == "live-data":
         st.caption("GitHub önbelleği nedeniyle sayaçlar gecikebilir.")

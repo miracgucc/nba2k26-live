@@ -1,0 +1,1342 @@
+key,lig,hedef,kosul,n,isabet,ilk_n,ilk_isabet,son_n,son_isabet
+K0001,NBA 2K26,F1,Tümü,188,72,107,38,81,34
+K0002,NBA 2K26,F1,0–5 fark,48,17,25,8,23,9
+K0003,NBA 2K26,F1,6–10 fark,47,22,25,11,22,11
+K0004,NBA 2K26,F1,11–15 fark,21,7,14,4,7,3
+K0005,NBA 2K26,F1,16+ fark,72,26,43,15,29,11
+K0006,NBA 2K26,F1,6–15 fark,68,29,39,15,29,14
+K0007,NBA 2K26,F1,6+ fark,140,55,82,30,58,25
+K0008,NBA 2K26,F1,0–10 fark,95,39,50,19,45,20
+K0009,NBA 2K26,F1,11+ fark,93,33,57,19,36,14
+K0010,NBA 2K26,F1,"F1 <1,85",1,0,0,0,1,0
+K0011,NBA 2K26,F1,"F1 1,85–2,10",37,14,19,5,18,9
+K0012,NBA 2K26,F1,"F1 2,10–2,30",52,16,31,9,21,7
+K0013,NBA 2K26,F1,"F1 2,30–2,50",74,33,42,19,32,14
+K0014,NBA 2K26,F1,"F1 ≥2,50",24,9,15,5,9,4
+K0015,NBA 2K26,F1,"F1 <2,10",38,14,19,5,19,9
+K0016,NBA 2K26,F1,"F1 ≥2,10",150,58,88,33,62,25
+K0017,NBA 2K26,F1,"F1 <2,30",90,30,50,14,40,16
+K0018,NBA 2K26,F1,"F1 ≥2,30",98,42,57,24,41,18
+K0019,NBA 2K26,F1,F2 aşağıda,98,41,56,24,42,17
+K0020,NBA 2K26,F1,F2 yukarıda,90,31,51,14,39,17
+K0021,NBA 2K26,F1,Favori sabit,98,40,36,14,62,26
+K0022,NBA 2K26,F1,Favori değişti,33,14,15,6,18,8
+K0023,NBA 2K26,F1,Önceki fiyat düştü,76,27,28,8,48,19
+K0024,NBA 2K26,F1,Önceki fiyat düşmedi,55,27,23,12,32,15
+K0025,NBA 2K26,F1,Son favori korundu,105,41,41,15,64,26
+K0026,NBA 2K26,F1,Son favori değişti,26,13,10,5,16,8
+K0027,NBA 2K26,F1,"0–5 fark + F1 1,85–2,10",2,1,1,0,1,1
+K0028,NBA 2K26,F1,"0–5 fark + F1 2,10–2,30",9,3,4,1,5,2
+K0029,NBA 2K26,F1,"0–5 fark + F1 2,30–2,50",28,11,17,7,11,4
+K0030,NBA 2K26,F1,"0–5 fark + F1 ≥2,50",9,2,3,0,6,2
+K0031,NBA 2K26,F1,"0–5 fark + F1 ≥2,10",46,16,24,8,22,8
+K0032,NBA 2K26,F1,"0–5 fark + F1 <2,30",11,4,5,1,6,3
+K0033,NBA 2K26,F1,"0–5 fark + F1 ≥2,30",37,13,20,7,17,6
+K0034,NBA 2K26,F1,0–5 fark + F2 aşağıda,25,8,14,6,11,2
+K0035,NBA 2K26,F1,0–5 fark + F2 yukarıda,23,9,11,2,12,7
+K0036,NBA 2K26,F1,0–5 fark + Favori sabit,28,10,9,2,19,8
+K0037,NBA 2K26,F1,0–5 fark + Favori değişti,9,2,5,1,4,1
+K0038,NBA 2K26,F1,0–5 fark + Önceki fiyat düştü,24,10,9,2,15,8
+K0039,NBA 2K26,F1,0–5 fark + Önceki fiyat düşmedi,13,2,5,1,8,1
+K0040,NBA 2K26,F1,0–5 fark + Son favori korundu,32,11,12,3,20,8
+K0041,NBA 2K26,F1,0–5 fark + Son favori değişti,5,1,2,0,3,1
+K0042,NBA 2K26,F1,"6–10 fark + F1 1,85–2,10",2,2,1,1,1,1
+K0043,NBA 2K26,F1,"6–10 fark + F1 2,10–2,30",13,3,7,1,6,2
+K0044,NBA 2K26,F1,"6–10 fark + F1 2,30–2,50",22,11,10,5,12,6
+K0045,NBA 2K26,F1,"6–10 fark + F1 ≥2,50",10,6,7,4,3,2
+K0046,NBA 2K26,F1,"6–10 fark + F1 ≥2,10",45,20,24,10,21,10
+K0047,NBA 2K26,F1,"6–10 fark + F1 <2,30",15,5,8,2,7,3
+K0048,NBA 2K26,F1,"6–10 fark + F1 ≥2,30",32,17,17,9,15,8
+K0049,NBA 2K26,F1,6–10 fark + F2 aşağıda,25,14,11,5,14,9
+K0050,NBA 2K26,F1,6–10 fark + F2 yukarıda,22,8,14,6,8,2
+K0051,NBA 2K26,F1,6–10 fark + Favori sabit,20,11,5,3,15,8
+K0052,NBA 2K26,F1,6–10 fark + Favori değişti,10,5,3,2,7,3
+K0053,NBA 2K26,F1,6–10 fark + Önceki fiyat düştü,16,7,3,1,13,6
+K0054,NBA 2K26,F1,6–10 fark + Önceki fiyat düşmedi,14,9,5,4,9,5
+K0055,NBA 2K26,F1,6–10 fark + Son favori korundu,22,10,5,2,17,8
+K0056,NBA 2K26,F1,6–10 fark + Son favori değişti,8,6,3,3,5,3
+K0057,NBA 2K26,F1,"11–15 fark + F1 1,85–2,10",4,0,2,0,2,0
+K0058,NBA 2K26,F1,"11–15 fark + F1 2,10–2,30",6,1,5,1,1,0
+K0059,NBA 2K26,F1,"11–15 fark + F1 2,30–2,50",9,5,5,2,4,3
+K0060,NBA 2K26,F1,"11–15 fark + F1 ≥2,50",2,1,2,1,0,0
+K0061,NBA 2K26,F1,"11–15 fark + F1 ≥2,10",17,7,12,4,5,3
+K0062,NBA 2K26,F1,"11–15 fark + F1 <2,30",10,1,7,1,3,0
+K0063,NBA 2K26,F1,"11–15 fark + F1 ≥2,30",11,6,7,3,4,3
+K0064,NBA 2K26,F1,11–15 fark + F2 aşağıda,9,4,7,3,2,1
+K0065,NBA 2K26,F1,11–15 fark + F2 yukarıda,12,3,7,1,5,2
+K0066,NBA 2K26,F1,11–15 fark + Favori sabit,7,0,3,0,4,0
+K0067,NBA 2K26,F1,11–15 fark + Favori değişti,6,5,3,2,3,3
+K0068,NBA 2K26,F1,11–15 fark + Önceki fiyat düştü,8,0,4,0,4,0
+K0069,NBA 2K26,F1,11–15 fark + Önceki fiyat düşmedi,5,5,2,2,3,3
+K0070,NBA 2K26,F1,11–15 fark + Son favori korundu,12,4,6,2,6,2
+K0071,NBA 2K26,F1,11–15 fark + Son favori değişti,1,1,0,0,1,1
+K0072,NBA 2K26,F1,"16+ fark + F1 1,85–2,10",29,11,15,4,14,7
+K0073,NBA 2K26,F1,"16+ fark + F1 2,10–2,30",24,9,15,6,9,3
+K0074,NBA 2K26,F1,"16+ fark + F1 2,30–2,50",15,6,10,5,5,1
+K0075,NBA 2K26,F1,"16+ fark + F1 ≥2,50",3,0,3,0,0,0
+K0076,NBA 2K26,F1,"16+ fark + F1 <2,10",30,11,15,4,15,7
+K0077,NBA 2K26,F1,"16+ fark + F1 ≥2,10",42,15,28,11,14,4
+K0078,NBA 2K26,F1,"16+ fark + F1 <2,30",54,20,30,10,24,10
+K0079,NBA 2K26,F1,"16+ fark + F1 ≥2,30",18,6,13,5,5,1
+K0080,NBA 2K26,F1,16+ fark + F2 aşağıda,39,15,24,10,15,5
+K0081,NBA 2K26,F1,16+ fark + F2 yukarıda,33,11,19,5,14,6
+K0082,NBA 2K26,F1,16+ fark + Favori sabit,43,19,19,9,24,10
+K0083,NBA 2K26,F1,16+ fark + Favori değişti,8,2,4,1,4,1
+K0084,NBA 2K26,F1,16+ fark + Önceki fiyat düştü,28,10,12,5,16,5
+K0085,NBA 2K26,F1,16+ fark + Önceki fiyat düşmedi,23,11,11,5,12,6
+K0086,NBA 2K26,F1,16+ fark + Son favori korundu,39,16,18,8,21,8
+K0087,NBA 2K26,F1,16+ fark + Son favori değişti,12,5,5,2,7,3
+K0088,NBA 2K26,F1,"6–15 fark + F1 1,85–2,10",6,2,3,1,3,1
+K0089,NBA 2K26,F1,"6–15 fark + F1 2,10–2,30",19,4,12,2,7,2
+K0090,NBA 2K26,F1,"6–15 fark + F1 2,30–2,50",31,16,15,7,16,9
+K0091,NBA 2K26,F1,"6–15 fark + F1 ≥2,50",12,7,9,5,3,2
+K0092,NBA 2K26,F1,"6–15 fark + F1 ≥2,10",62,27,36,14,26,13
+K0093,NBA 2K26,F1,"6–15 fark + F1 <2,30",25,6,15,3,10,3
+K0094,NBA 2K26,F1,"6–15 fark + F1 ≥2,30",43,23,24,12,19,11
+K0095,NBA 2K26,F1,6–15 fark + F2 aşağıda,34,18,18,8,16,10
+K0096,NBA 2K26,F1,6–15 fark + F2 yukarıda,34,11,21,7,13,4
+K0097,NBA 2K26,F1,6–15 fark + Favori sabit,27,11,8,3,19,8
+K0098,NBA 2K26,F1,6–15 fark + Favori değişti,16,10,6,4,10,6
+K0099,NBA 2K26,F1,6–15 fark + Önceki fiyat düştü,24,7,7,1,17,6
+K0100,NBA 2K26,F1,6–15 fark + Önceki fiyat düşmedi,19,14,7,6,12,8
+K0101,NBA 2K26,F1,6–15 fark + Son favori korundu,34,14,11,4,23,10
+K0102,NBA 2K26,F1,6–15 fark + Son favori değişti,9,7,3,3,6,4
+K0103,NBA 2K26,F1,"6+ fark + F1 1,85–2,10",35,13,18,5,17,8
+K0104,NBA 2K26,F1,"6+ fark + F1 2,10–2,30",43,13,27,8,16,5
+K0105,NBA 2K26,F1,"6+ fark + F1 2,30–2,50",46,22,25,12,21,10
+K0106,NBA 2K26,F1,"6+ fark + F1 ≥2,50",15,7,12,5,3,2
+K0107,NBA 2K26,F1,"6+ fark + F1 <2,10",36,13,18,5,18,8
+K0108,NBA 2K26,F1,"6+ fark + F1 ≥2,10",104,42,64,25,40,17
+K0109,NBA 2K26,F1,"6+ fark + F1 <2,30",79,26,45,13,34,13
+K0110,NBA 2K26,F1,"6+ fark + F1 ≥2,30",61,29,37,17,24,12
+K0111,NBA 2K26,F1,6+ fark + F2 aşağıda,73,33,42,18,31,15
+K0112,NBA 2K26,F1,6+ fark + F2 yukarıda,67,22,40,12,27,10
+K0113,NBA 2K26,F1,6+ fark + Favori sabit,70,30,27,12,43,18
+K0114,NBA 2K26,F1,6+ fark + Favori değişti,24,12,10,5,14,7
+K0115,NBA 2K26,F1,6+ fark + Önceki fiyat düştü,52,17,19,6,33,11
+K0116,NBA 2K26,F1,6+ fark + Önceki fiyat düşmedi,42,25,18,11,24,14
+K0117,NBA 2K26,F1,6+ fark + Son favori korundu,73,30,29,12,44,18
+K0118,NBA 2K26,F1,6+ fark + Son favori değişti,21,12,8,5,13,7
+K0119,NBA 2K26,F1,"0–10 fark + F1 1,85–2,10",4,3,2,1,2,2
+K0120,NBA 2K26,F1,"0–10 fark + F1 2,10–2,30",22,6,11,2,11,4
+K0121,NBA 2K26,F1,"0–10 fark + F1 2,30–2,50",50,22,27,12,23,10
+K0122,NBA 2K26,F1,"0–10 fark + F1 ≥2,50",19,8,10,4,9,4
+K0123,NBA 2K26,F1,"0–10 fark + F1 ≥2,10",91,36,48,18,43,18
+K0124,NBA 2K26,F1,"0–10 fark + F1 <2,30",26,9,13,3,13,6
+K0125,NBA 2K26,F1,"0–10 fark + F1 ≥2,30",69,30,37,16,32,14
+K0126,NBA 2K26,F1,0–10 fark + F2 aşağıda,50,22,25,11,25,11
+K0127,NBA 2K26,F1,0–10 fark + F2 yukarıda,45,17,25,8,20,9
+K0128,NBA 2K26,F1,0–10 fark + Favori sabit,48,21,14,5,34,16
+K0129,NBA 2K26,F1,0–10 fark + Favori değişti,19,7,8,3,11,4
+K0130,NBA 2K26,F1,0–10 fark + Önceki fiyat düştü,40,17,12,3,28,14
+K0131,NBA 2K26,F1,0–10 fark + Önceki fiyat düşmedi,27,11,10,5,17,6
+K0132,NBA 2K26,F1,0–10 fark + Son favori korundu,54,21,17,5,37,16
+K0133,NBA 2K26,F1,0–10 fark + Son favori değişti,13,7,5,3,8,4
+K0134,NBA 2K26,F1,"11+ fark + F1 1,85–2,10",33,11,17,4,16,7
+K0135,NBA 2K26,F1,"11+ fark + F1 2,10–2,30",30,10,20,7,10,3
+K0136,NBA 2K26,F1,"11+ fark + F1 2,30–2,50",24,11,15,7,9,4
+K0137,NBA 2K26,F1,"11+ fark + F1 ≥2,50",5,1,5,1,0,0
+K0138,NBA 2K26,F1,"11+ fark + F1 <2,10",34,11,17,4,17,7
+K0139,NBA 2K26,F1,"11+ fark + F1 ≥2,10",59,22,40,15,19,7
+K0140,NBA 2K26,F1,"11+ fark + F1 <2,30",64,21,37,11,27,10
+K0141,NBA 2K26,F1,"11+ fark + F1 ≥2,30",29,12,20,8,9,4
+K0142,NBA 2K26,F1,11+ fark + F2 aşağıda,48,19,31,13,17,6
+K0143,NBA 2K26,F1,11+ fark + F2 yukarıda,45,14,26,6,19,8
+K0144,NBA 2K26,F1,11+ fark + Favori sabit,50,19,22,9,28,10
+K0145,NBA 2K26,F1,11+ fark + Favori değişti,14,7,7,3,7,4
+K0146,NBA 2K26,F1,11+ fark + Önceki fiyat düştü,36,10,16,5,20,5
+K0147,NBA 2K26,F1,11+ fark + Önceki fiyat düşmedi,28,16,13,7,15,9
+K0148,NBA 2K26,F1,11+ fark + Son favori korundu,51,20,24,10,27,10
+K0149,NBA 2K26,F1,11+ fark + Son favori değişti,13,6,5,2,8,4
+K0150,NBA 2K26,F1,"F1 1,85–2,10 + F2 aşağıda",19,7,10,3,9,4
+K0151,NBA 2K26,F1,"F1 1,85–2,10 + F2 yukarıda",18,7,9,2,9,5
+K0152,NBA 2K26,F1,"F1 1,85–2,10 + Favori sabit",21,11,6,2,15,9
+K0153,NBA 2K26,F1,"F1 1,85–2,10 + Favori değişti",3,0,1,0,2,0
+K0154,NBA 2K26,F1,"F1 1,85–2,10 + Önceki fiyat düştü",16,7,6,2,10,5
+K0155,NBA 2K26,F1,"F1 1,85–2,10 + Önceki fiyat düşmedi",8,4,1,0,7,4
+K0156,NBA 2K26,F1,"F1 1,85–2,10 + Son favori korundu",20,9,6,2,14,7
+K0157,NBA 2K26,F1,"F1 1,85–2,10 + Son favori değişti",4,2,1,0,3,2
+K0158,NBA 2K26,F1,"F1 2,10–2,30 + F2 aşağıda",25,9,15,6,10,3
+K0159,NBA 2K26,F1,"F1 2,10–2,30 + F2 yukarıda",27,7,16,3,11,4
+K0160,NBA 2K26,F1,"F1 2,10–2,30 + Favori sabit",31,10,13,5,18,5
+K0161,NBA 2K26,F1,"F1 2,10–2,30 + Favori değişti",6,3,3,1,3,2
+K0162,NBA 2K26,F1,"F1 2,10–2,30 + Önceki fiyat düştü",24,6,9,3,15,3
+K0163,NBA 2K26,F1,"F1 2,10–2,30 + Önceki fiyat düşmedi",13,7,7,3,6,4
+K0164,NBA 2K26,F1,"F1 2,10–2,30 + Son favori korundu",28,9,12,4,16,5
+K0165,NBA 2K26,F1,"F1 2,10–2,30 + Son favori değişti",9,4,4,2,5,2
+K0166,NBA 2K26,F1,"F1 2,30–2,50 + F2 aşağıda",38,20,21,12,17,8
+K0167,NBA 2K26,F1,"F1 2,30–2,50 + F2 yukarıda",36,13,21,7,15,6
+K0168,NBA 2K26,F1,"F1 2,30–2,50 + Favori sabit",37,15,13,5,24,10
+K0169,NBA 2K26,F1,"F1 2,30–2,50 + Favori değişti",12,7,4,3,8,4
+K0170,NBA 2K26,F1,"F1 2,30–2,50 + Önceki fiyat düştü",27,10,9,2,18,8
+K0171,NBA 2K26,F1,"F1 2,30–2,50 + Önceki fiyat düşmedi",22,12,8,6,14,6
+K0172,NBA 2K26,F1,"F1 2,30–2,50 + Son favori korundu",43,18,15,6,28,12
+K0173,NBA 2K26,F1,"F1 2,30–2,50 + Son favori değişti",6,4,2,2,4,2
+K0174,NBA 2K26,F1,"F1 ≥2,50 + F2 aşağıda",15,5,10,3,5,2
+K0175,NBA 2K26,F1,"F1 ≥2,50 + F2 yukarıda",9,4,5,2,4,2
+K0176,NBA 2K26,F1,"F1 ≥2,50 + Favori sabit",8,4,4,2,4,2
+K0177,NBA 2K26,F1,"F1 ≥2,50 + Favori değişti",12,4,7,2,5,2
+K0178,NBA 2K26,F1,"F1 ≥2,50 + Önceki fiyat düştü",8,4,4,1,4,3
+K0179,NBA 2K26,F1,"F1 ≥2,50 + Önceki fiyat düşmedi",12,4,7,3,5,1
+K0180,NBA 2K26,F1,"F1 ≥2,50 + Son favori korundu",13,5,8,3,5,2
+K0181,NBA 2K26,F1,"F1 ≥2,50 + Son favori değişti",7,3,3,1,4,2
+K0182,NBA 2K26,F1,"F1 <2,10 + F2 aşağıda",20,7,10,3,10,4
+K0183,NBA 2K26,F1,"F1 <2,10 + Favori sabit",22,11,6,2,16,9
+K0184,NBA 2K26,F1,"F1 <2,10 + Önceki fiyat düştü",17,7,6,2,11,5
+K0185,NBA 2K26,F1,"F1 <2,10 + Son favori korundu",21,9,6,2,15,7
+K0186,NBA 2K26,F1,"F1 ≥2,10 + F2 aşağıda",78,34,46,21,32,13
+K0187,NBA 2K26,F1,"F1 ≥2,10 + F2 yukarıda",72,24,42,12,30,12
+K0188,NBA 2K26,F1,"F1 ≥2,10 + Favori sabit",76,29,30,12,46,17
+K0189,NBA 2K26,F1,"F1 ≥2,10 + Favori değişti",30,14,14,6,16,8
+K0190,NBA 2K26,F1,"F1 ≥2,10 + Önceki fiyat düştü",59,20,22,6,37,14
+K0191,NBA 2K26,F1,"F1 ≥2,10 + Önceki fiyat düşmedi",47,23,22,12,25,11
+K0192,NBA 2K26,F1,"F1 ≥2,10 + Son favori korundu",84,32,35,13,49,19
+K0193,NBA 2K26,F1,"F1 ≥2,10 + Son favori değişti",22,11,9,5,13,6
+K0194,NBA 2K26,F1,"F1 <2,30 + F2 aşağıda",45,16,25,9,20,7
+K0195,NBA 2K26,F1,"F1 <2,30 + F2 yukarıda",45,14,25,5,20,9
+K0196,NBA 2K26,F1,"F1 <2,30 + Favori sabit",53,21,19,7,34,14
+K0197,NBA 2K26,F1,"F1 <2,30 + Favori değişti",9,3,4,1,5,2
+K0198,NBA 2K26,F1,"F1 <2,30 + Önceki fiyat düştü",41,13,15,5,26,8
+K0199,NBA 2K26,F1,"F1 <2,30 + Önceki fiyat düşmedi",21,11,8,3,13,8
+K0200,NBA 2K26,F1,"F1 <2,30 + Son favori korundu",49,18,18,6,31,12
+K0201,NBA 2K26,F1,"F1 <2,30 + Son favori değişti",13,6,5,2,8,4
+K0202,NBA 2K26,F1,"F1 ≥2,30 + F2 aşağıda",53,25,31,15,22,10
+K0203,NBA 2K26,F1,"F1 ≥2,30 + F2 yukarıda",45,17,26,9,19,8
+K0204,NBA 2K26,F1,"F1 ≥2,30 + Favori sabit",45,19,17,7,28,12
+K0205,NBA 2K26,F1,"F1 ≥2,30 + Favori değişti",24,11,11,5,13,6
+K0206,NBA 2K26,F1,"F1 ≥2,30 + Önceki fiyat düştü",35,14,13,3,22,11
+K0207,NBA 2K26,F1,"F1 ≥2,30 + Önceki fiyat düşmedi",34,16,15,9,19,7
+K0208,NBA 2K26,F1,"F1 ≥2,30 + Son favori korundu",56,23,23,9,33,14
+K0209,NBA 2K26,F1,"F1 ≥2,30 + Son favori değişti",13,7,5,3,8,4
+K0210,NBA 2K26,F1,F2 aşağıda + Favori sabit,51,21,19,9,32,12
+K0211,NBA 2K26,F1,F2 aşağıda + Favori değişti,19,10,10,5,9,5
+K0212,NBA 2K26,F1,F2 aşağıda + Önceki fiyat düştü,39,14,14,6,25,8
+K0213,NBA 2K26,F1,F2 aşağıda + Önceki fiyat düşmedi,31,17,15,8,16,9
+K0214,NBA 2K26,F1,F2 aşağıda + Son favori korundu,58,23,24,11,34,12
+K0215,NBA 2K26,F1,F2 aşağıda + Son favori değişti,12,8,5,3,7,5
+K0216,NBA 2K26,F1,F2 yukarıda + Favori sabit,47,19,17,5,30,14
+K0217,NBA 2K26,F1,F2 yukarıda + Favori değişti,14,4,5,1,9,3
+K0218,NBA 2K26,F1,F2 yukarıda + Önceki fiyat düştü,37,13,14,2,23,11
+K0219,NBA 2K26,F1,F2 yukarıda + Önceki fiyat düşmedi,24,10,8,4,16,6
+K0220,NBA 2K26,F1,F2 yukarıda + Son favori korundu,47,18,17,4,30,14
+K0221,NBA 2K26,F1,F2 yukarıda + Son favori değişti,14,5,5,2,9,3
+K0222,NBA 2K26,F2,Tümü,189,57,109,30,80,27
+K0223,NBA 2K26,F2,0–5 fark,50,18,27,8,23,10
+K0224,NBA 2K26,F2,6–10 fark,47,14,25,7,22,7
+K0225,NBA 2K26,F2,11–15 fark,21,4,14,3,7,1
+K0226,NBA 2K26,F2,16+ fark,71,21,43,12,28,9
+K0227,NBA 2K26,F2,6–15 fark,68,18,39,10,29,8
+K0228,NBA 2K26,F2,6+ fark,139,39,82,22,57,17
+K0229,NBA 2K26,F2,0–10 fark,97,32,52,15,45,17
+K0230,NBA 2K26,F2,11+ fark,92,25,57,15,35,10
+K0231,NBA 2K26,F2,"F1 <1,85",12,3,8,2,4,1
+K0232,NBA 2K26,F2,"F1 1,85–2,10",34,9,18,7,16,2
+K0233,NBA 2K26,F2,"F1 2,10–2,30",46,16,27,9,19,7
+K0234,NBA 2K26,F2,"F1 2,30–2,50",73,21,41,8,32,13
+K0235,NBA 2K26,F2,"F1 ≥2,50",24,8,15,4,9,4
+K0236,NBA 2K26,F2,"F1 <2,10",46,12,26,9,20,3
+K0237,NBA 2K26,F2,"F1 ≥2,10",143,45,83,21,60,24
+K0238,NBA 2K26,F2,"F1 <2,30",92,28,53,18,39,10
+K0239,NBA 2K26,F2,"F1 ≥2,30",97,29,56,12,41,17
+K0240,NBA 2K26,F2,F2 aşağıda,111,32,66,16,45,16
+K0241,NBA 2K26,F2,F2 yukarıda,78,25,43,14,35,11
+K0242,NBA 2K26,F2,Favori sabit,102,34,40,14,62,20
+K0243,NBA 2K26,F2,Favori değişti,31,9,14,2,17,7
+K0244,NBA 2K26,F2,Önceki fiyat düştü,75,23,30,9,45,14
+K0245,NBA 2K26,F2,Önceki fiyat düşmedi,58,20,24,7,34,13
+K0246,NBA 2K26,F2,Son favori korundu,107,37,44,16,63,21
+K0247,NBA 2K26,F2,Son favori değişti,26,6,10,0,16,6
+K0248,NBA 2K26,F2,"0–5 fark + F1 <1,85",3,1,2,1,1,0
+K0249,NBA 2K26,F2,"0–5 fark + F1 1,85–2,10",3,1,2,1,1,0
+K0250,NBA 2K26,F2,"0–5 fark + F1 2,10–2,30",7,2,3,1,4,1
+K0251,NBA 2K26,F2,"0–5 fark + F1 2,30–2,50",28,9,17,3,11,6
+K0252,NBA 2K26,F2,"0–5 fark + F1 ≥2,50",9,5,3,2,6,3
+K0253,NBA 2K26,F2,"0–5 fark + F1 <2,10",6,2,4,2,2,0
+K0254,NBA 2K26,F2,"0–5 fark + F1 ≥2,10",44,16,23,6,21,10
+K0255,NBA 2K26,F2,"0–5 fark + F1 <2,30",13,4,7,3,6,1
+K0256,NBA 2K26,F2,"0–5 fark + F1 ≥2,30",37,14,20,5,17,9
+K0257,NBA 2K26,F2,0–5 fark + F2 aşağıda,29,13,17,6,12,7
+K0258,NBA 2K26,F2,0–5 fark + F2 yukarıda,21,5,10,2,11,3
+K0259,NBA 2K26,F2,0–5 fark + Favori sabit,28,11,9,4,19,7
+K0260,NBA 2K26,F2,0–5 fark + Favori değişti,9,5,5,2,4,3
+K0261,NBA 2K26,F2,0–5 fark + Önceki fiyat düştü,22,5,8,1,14,4
+K0262,NBA 2K26,F2,0–5 fark + Önceki fiyat düşmedi,15,11,6,5,9,6
+K0263,NBA 2K26,F2,0–5 fark + Son favori korundu,33,14,13,6,20,8
+K0264,NBA 2K26,F2,0–5 fark + Son favori değişti,4,2,1,0,3,2
+K0265,NBA 2K26,F2,"6–10 fark + F1 <1,85",2,0,2,0,0,0
+K0266,NBA 2K26,F2,"6–10 fark + F1 1,85–2,10",2,0,1,0,1,0
+K0267,NBA 2K26,F2,"6–10 fark + F1 2,10–2,30",12,5,6,3,6,2
+K0268,NBA 2K26,F2,"6–10 fark + F1 2,30–2,50",21,7,9,3,12,4
+K0269,NBA 2K26,F2,"6–10 fark + F1 ≥2,50",10,2,7,1,3,1
+K0270,NBA 2K26,F2,"6–10 fark + F1 <2,10",4,0,3,0,1,0
+K0271,NBA 2K26,F2,"6–10 fark + F1 ≥2,10",43,14,22,7,21,7
+K0272,NBA 2K26,F2,"6–10 fark + F1 <2,30",16,5,9,3,7,2
+K0273,NBA 2K26,F2,"6–10 fark + F1 ≥2,30",31,9,16,4,15,5
+K0274,NBA 2K26,F2,6–10 fark + F2 aşağıda,26,6,12,2,14,4
+K0275,NBA 2K26,F2,6–10 fark + F2 yukarıda,21,8,13,5,8,3
+K0276,NBA 2K26,F2,6–10 fark + Favori sabit,22,6,7,2,15,4
+K0277,NBA 2K26,F2,6–10 fark + Favori değişti,10,3,3,0,7,3
+K0278,NBA 2K26,F2,6–10 fark + Önceki fiyat düştü,18,6,5,2,13,4
+K0279,NBA 2K26,F2,6–10 fark + Önceki fiyat düşmedi,14,3,5,0,9,3
+K0280,NBA 2K26,F2,6–10 fark + Son favori korundu,23,8,6,2,17,6
+K0281,NBA 2K26,F2,6–10 fark + Son favori değişti,9,1,4,0,5,1
+K0282,NBA 2K26,F2,"11–15 fark + F1 <1,85",3,2,2,1,1,1
+K0283,NBA 2K26,F2,"11–15 fark + F1 1,85–2,10",3,0,1,0,2,0
+K0284,NBA 2K26,F2,"11–15 fark + F1 2,10–2,30",4,1,4,1,0,0
+K0285,NBA 2K26,F2,"11–15 fark + F1 2,30–2,50",9,1,5,1,4,0
+K0286,NBA 2K26,F2,"11–15 fark + F1 ≥2,50",2,0,2,0,0,0
+K0287,NBA 2K26,F2,"11–15 fark + F1 <2,10",6,2,3,1,3,1
+K0288,NBA 2K26,F2,"11–15 fark + F1 ≥2,10",15,2,11,2,4,0
+K0289,NBA 2K26,F2,"11–15 fark + F1 <2,30",10,3,7,2,3,1
+K0290,NBA 2K26,F2,"11–15 fark + F1 ≥2,30",11,1,7,1,4,0
+K0291,NBA 2K26,F2,11–15 fark + F2 aşağıda,13,2,10,1,3,1
+K0292,NBA 2K26,F2,11–15 fark + F2 yukarıda,8,2,4,2,4,0
+K0293,NBA 2K26,F2,11–15 fark + Favori sabit,7,2,3,1,4,1
+K0294,NBA 2K26,F2,11–15 fark + Favori değişti,6,0,3,0,3,0
+K0295,NBA 2K26,F2,11–15 fark + Önceki fiyat düştü,7,1,4,1,3,0
+K0296,NBA 2K26,F2,11–15 fark + Önceki fiyat düşmedi,6,1,2,0,4,1
+K0297,NBA 2K26,F2,11–15 fark + Son favori korundu,12,2,6,1,6,1
+K0298,NBA 2K26,F2,11–15 fark + Son favori değişti,1,0,0,0,1,0
+K0299,NBA 2K26,F2,"16+ fark + F1 <1,85",4,0,2,0,2,0
+K0300,NBA 2K26,F2,"16+ fark + F1 1,85–2,10",26,8,14,6,12,2
+K0301,NBA 2K26,F2,"16+ fark + F1 2,10–2,30",23,8,14,4,9,4
+K0302,NBA 2K26,F2,"16+ fark + F1 2,30–2,50",15,4,10,1,5,3
+K0303,NBA 2K26,F2,"16+ fark + F1 ≥2,50",3,1,3,1,0,0
+K0304,NBA 2K26,F2,"16+ fark + F1 <2,10",30,8,16,6,14,2
+K0305,NBA 2K26,F2,"16+ fark + F1 ≥2,10",41,13,27,6,14,7
+K0306,NBA 2K26,F2,"16+ fark + F1 <2,30",53,16,30,10,23,6
+K0307,NBA 2K26,F2,"16+ fark + F1 ≥2,30",18,5,13,2,5,3
+K0308,NBA 2K26,F2,16+ fark + F2 aşağıda,43,11,27,7,16,4
+K0309,NBA 2K26,F2,16+ fark + F2 yukarıda,28,10,16,5,12,5
+K0310,NBA 2K26,F2,16+ fark + Favori sabit,45,15,21,7,24,8
+K0311,NBA 2K26,F2,16+ fark + Favori değişti,6,1,3,0,3,1
+K0312,NBA 2K26,F2,16+ fark + Önceki fiyat düştü,28,11,13,5,15,6
+K0313,NBA 2K26,F2,16+ fark + Önceki fiyat düşmedi,23,5,11,2,12,3
+K0314,NBA 2K26,F2,16+ fark + Son favori korundu,39,13,19,7,20,6
+K0315,NBA 2K26,F2,16+ fark + Son favori değişti,12,3,5,0,7,3
+K0316,NBA 2K26,F2,"6–15 fark + F1 <1,85",5,2,4,1,1,1
+K0317,NBA 2K26,F2,"6–15 fark + F1 1,85–2,10",5,0,2,0,3,0
+K0318,NBA 2K26,F2,"6–15 fark + F1 2,10–2,30",16,6,10,4,6,2
+K0319,NBA 2K26,F2,"6–15 fark + F1 2,30–2,50",30,8,14,4,16,4
+K0320,NBA 2K26,F2,"6–15 fark + F1 ≥2,50",12,2,9,1,3,1
+K0321,NBA 2K26,F2,"6–15 fark + F1 <2,10",10,2,6,1,4,1
+K0322,NBA 2K26,F2,"6–15 fark + F1 ≥2,10",58,16,33,9,25,7
+K0323,NBA 2K26,F2,"6–15 fark + F1 <2,30",26,8,16,5,10,3
+K0324,NBA 2K26,F2,"6–15 fark + F1 ≥2,30",42,10,23,5,19,5
+K0325,NBA 2K26,F2,6–15 fark + F2 aşağıda,39,8,22,3,17,5
+K0326,NBA 2K26,F2,6–15 fark + F2 yukarıda,29,10,17,7,12,3
+K0327,NBA 2K26,F2,6–15 fark + Favori sabit,29,8,10,3,19,5
+K0328,NBA 2K26,F2,6–15 fark + Favori değişti,16,3,6,0,10,3
+K0329,NBA 2K26,F2,6–15 fark + Önceki fiyat düştü,25,7,9,3,16,4
+K0330,NBA 2K26,F2,6–15 fark + Önceki fiyat düşmedi,20,4,7,0,13,4
+K0331,NBA 2K26,F2,6–15 fark + Son favori korundu,35,10,12,3,23,7
+K0332,NBA 2K26,F2,6–15 fark + Son favori değişti,10,1,4,0,6,1
+K0333,NBA 2K26,F2,"6+ fark + F1 <1,85",9,2,6,1,3,1
+K0334,NBA 2K26,F2,"6+ fark + F1 1,85–2,10",31,8,16,6,15,2
+K0335,NBA 2K26,F2,"6+ fark + F1 2,10–2,30",39,14,24,8,15,6
+K0336,NBA 2K26,F2,"6+ fark + F1 2,30–2,50",45,12,24,5,21,7
+K0337,NBA 2K26,F2,"6+ fark + F1 ≥2,50",15,3,12,2,3,1
+K0338,NBA 2K26,F2,"6+ fark + F1 <2,10",40,10,22,7,18,3
+K0339,NBA 2K26,F2,"6+ fark + F1 ≥2,10",99,29,60,15,39,14
+K0340,NBA 2K26,F2,"6+ fark + F1 <2,30",79,24,46,15,33,9
+K0341,NBA 2K26,F2,"6+ fark + F1 ≥2,30",60,15,36,7,24,8
+K0342,NBA 2K26,F2,6+ fark + F2 aşağıda,82,19,49,10,33,9
+K0343,NBA 2K26,F2,6+ fark + F2 yukarıda,57,20,33,12,24,8
+K0344,NBA 2K26,F2,6+ fark + Favori sabit,74,23,31,10,43,13
+K0345,NBA 2K26,F2,6+ fark + Favori değişti,22,4,9,0,13,4
+K0346,NBA 2K26,F2,6+ fark + Önceki fiyat düştü,53,18,22,8,31,10
+K0347,NBA 2K26,F2,6+ fark + Önceki fiyat düşmedi,43,9,18,2,25,7
+K0348,NBA 2K26,F2,6+ fark + Son favori korundu,74,23,31,10,43,13
+K0349,NBA 2K26,F2,6+ fark + Son favori değişti,22,4,9,0,13,4
+K0350,NBA 2K26,F2,"0–10 fark + F1 <1,85",5,1,4,1,1,0
+K0351,NBA 2K26,F2,"0–10 fark + F1 1,85–2,10",5,1,3,1,2,0
+K0352,NBA 2K26,F2,"0–10 fark + F1 2,10–2,30",19,7,9,4,10,3
+K0353,NBA 2K26,F2,"0–10 fark + F1 2,30–2,50",49,16,26,6,23,10
+K0354,NBA 2K26,F2,"0–10 fark + F1 ≥2,50",19,7,10,3,9,4
+K0355,NBA 2K26,F2,"0–10 fark + F1 <2,10",10,2,7,2,3,0
+K0356,NBA 2K26,F2,"0–10 fark + F1 ≥2,10",87,30,45,13,42,17
+K0357,NBA 2K26,F2,"0–10 fark + F1 <2,30",29,9,16,6,13,3
+K0358,NBA 2K26,F2,"0–10 fark + F1 ≥2,30",68,23,36,9,32,14
+K0359,NBA 2K26,F2,0–10 fark + F2 aşağıda,55,19,29,8,26,11
+K0360,NBA 2K26,F2,0–10 fark + F2 yukarıda,42,13,23,7,19,6
+K0361,NBA 2K26,F2,0–10 fark + Favori sabit,50,17,16,6,34,11
+K0362,NBA 2K26,F2,0–10 fark + Favori değişti,19,8,8,2,11,6
+K0363,NBA 2K26,F2,0–10 fark + Önceki fiyat düştü,40,11,13,3,27,8
+K0364,NBA 2K26,F2,0–10 fark + Önceki fiyat düşmedi,29,14,11,5,18,9
+K0365,NBA 2K26,F2,0–10 fark + Son favori korundu,56,22,19,8,37,14
+K0366,NBA 2K26,F2,0–10 fark + Son favori değişti,13,3,5,0,8,3
+K0367,NBA 2K26,F2,"11+ fark + F1 <1,85",7,2,4,1,3,1
+K0368,NBA 2K26,F2,"11+ fark + F1 1,85–2,10",29,8,15,6,14,2
+K0369,NBA 2K26,F2,"11+ fark + F1 2,10–2,30",27,9,18,5,9,4
+K0370,NBA 2K26,F2,"11+ fark + F1 2,30–2,50",24,5,15,2,9,3
+K0371,NBA 2K26,F2,"11+ fark + F1 ≥2,50",5,1,5,1,0,0
+K0372,NBA 2K26,F2,"11+ fark + F1 <2,10",36,10,19,7,17,3
+K0373,NBA 2K26,F2,"11+ fark + F1 ≥2,10",56,15,38,8,18,7
+K0374,NBA 2K26,F2,"11+ fark + F1 <2,30",63,19,37,12,26,7
+K0375,NBA 2K26,F2,"11+ fark + F1 ≥2,30",29,6,20,3,9,3
+K0376,NBA 2K26,F2,11+ fark + F2 aşağıda,56,13,37,8,19,5
+K0377,NBA 2K26,F2,11+ fark + F2 yukarıda,36,12,20,7,16,5
+K0378,NBA 2K26,F2,11+ fark + Favori sabit,52,17,24,8,28,9
+K0379,NBA 2K26,F2,11+ fark + Favori değişti,12,1,6,0,6,1
+K0380,NBA 2K26,F2,11+ fark + Önceki fiyat düştü,35,12,17,6,18,6
+K0381,NBA 2K26,F2,11+ fark + Önceki fiyat düşmedi,29,6,13,2,16,4
+K0382,NBA 2K26,F2,11+ fark + Son favori korundu,51,15,25,8,26,7
+K0383,NBA 2K26,F2,11+ fark + Son favori değişti,13,3,5,0,8,3
+K0384,NBA 2K26,F2,"F1 <1,85 + F2 aşağıda",11,3,7,2,4,1
+K0385,NBA 2K26,F2,"F1 <1,85 + F2 yukarıda",1,0,1,0,0,0
+K0386,NBA 2K26,F2,"F1 <1,85 + Favori sabit",8,2,4,1,4,1
+K0387,NBA 2K26,F2,"F1 <1,85 + Önceki fiyat düştü",4,0,3,0,1,0
+K0388,NBA 2K26,F2,"F1 <1,85 + Önceki fiyat düşmedi",4,2,1,1,3,1
+K0389,NBA 2K26,F2,"F1 <1,85 + Son favori korundu",7,2,3,1,4,1
+K0390,NBA 2K26,F2,"F1 1,85–2,10 + F2 aşağıda",20,5,11,4,9,1
+K0391,NBA 2K26,F2,"F1 1,85–2,10 + F2 yukarıda",14,4,7,3,7,1
+K0392,NBA 2K26,F2,"F1 1,85–2,10 + Favori sabit",20,5,6,3,14,2
+K0393,NBA 2K26,F2,"F1 1,85–2,10 + Favori değişti",1,0,0,0,1,0
+K0394,NBA 2K26,F2,"F1 1,85–2,10 + Önceki fiyat düştü",15,5,6,3,9,2
+K0395,NBA 2K26,F2,"F1 1,85–2,10 + Önceki fiyat düşmedi",6,0,0,0,6,0
+K0396,NBA 2K26,F2,"F1 1,85–2,10 + Son favori korundu",18,5,6,3,12,2
+K0397,NBA 2K26,F2,"F1 1,85–2,10 + Son favori değişti",3,0,0,0,3,0
+K0398,NBA 2K26,F2,"F1 2,10–2,30 + F2 aşağıda",27,7,17,4,10,3
+K0399,NBA 2K26,F2,"F1 2,10–2,30 + F2 yukarıda",19,9,10,5,9,4
+K0400,NBA 2K26,F2,"F1 2,10–2,30 + Favori sabit",29,11,13,4,16,7
+K0401,NBA 2K26,F2,"F1 2,10–2,30 + Favori değişti",6,1,3,1,3,0
+K0402,NBA 2K26,F2,"F1 2,10–2,30 + Önceki fiyat düştü",21,8,8,2,13,6
+K0403,NBA 2K26,F2,"F1 2,10–2,30 + Önceki fiyat düşmedi",14,4,8,3,6,1
+K0404,NBA 2K26,F2,"F1 2,10–2,30 + Son favori korundu",26,10,12,5,14,5
+K0405,NBA 2K26,F2,"F1 2,10–2,30 + Son favori değişti",9,2,4,0,5,2
+K0406,NBA 2K26,F2,"F1 2,30–2,50 + F2 aşağıda",38,12,21,4,17,8
+K0407,NBA 2K26,F2,"F1 2,30–2,50 + F2 yukarıda",35,9,20,4,15,5
+K0408,NBA 2K26,F2,"F1 2,30–2,50 + Favori sabit",37,13,13,4,24,9
+K0409,NBA 2K26,F2,"F1 2,30–2,50 + Favori değişti",12,4,4,0,8,4
+K0410,NBA 2K26,F2,"F1 2,30–2,50 + Önceki fiyat düştü",27,7,9,2,18,5
+K0411,NBA 2K26,F2,"F1 2,30–2,50 + Önceki fiyat düşmedi",22,10,8,2,14,8
+K0412,NBA 2K26,F2,"F1 2,30–2,50 + Son favori korundu",43,15,15,4,28,11
+K0413,NBA 2K26,F2,"F1 2,30–2,50 + Son favori değişti",6,2,2,0,4,2
+K0414,NBA 2K26,F2,"F1 ≥2,50 + F2 aşağıda",15,5,10,2,5,3
+K0415,NBA 2K26,F2,"F1 ≥2,50 + F2 yukarıda",9,3,5,2,4,1
+K0416,NBA 2K26,F2,"F1 ≥2,50 + Favori sabit",8,3,4,2,4,1
+K0417,NBA 2K26,F2,"F1 ≥2,50 + Favori değişti",12,4,7,1,5,3
+K0418,NBA 2K26,F2,"F1 ≥2,50 + Önceki fiyat düştü",8,3,4,2,4,1
+K0419,NBA 2K26,F2,"F1 ≥2,50 + Önceki fiyat düşmedi",12,4,7,1,5,3
+K0420,NBA 2K26,F2,"F1 ≥2,50 + Son favori korundu",13,5,8,3,5,2
+K0421,NBA 2K26,F2,"F1 ≥2,50 + Son favori değişti",7,2,3,0,4,2
+K0422,NBA 2K26,F2,"F1 <2,10 + F2 aşağıda",31,8,18,6,13,2
+K0423,NBA 2K26,F2,"F1 <2,10 + F2 yukarıda",15,4,8,3,7,1
+K0424,NBA 2K26,F2,"F1 <2,10 + Favori sabit",28,7,10,4,18,3
+K0425,NBA 2K26,F2,"F1 <2,10 + Önceki fiyat düştü",19,5,9,3,10,2
+K0426,NBA 2K26,F2,"F1 <2,10 + Önceki fiyat düşmedi",10,2,1,1,9,1
+K0427,NBA 2K26,F2,"F1 <2,10 + Son favori korundu",25,7,9,4,16,3
+K0428,NBA 2K26,F2,"F1 <2,10 + Son favori değişti",4,0,1,0,3,0
+K0429,NBA 2K26,F2,"F1 ≥2,10 + F2 aşağıda",80,24,48,10,32,14
+K0430,NBA 2K26,F2,"F1 ≥2,10 + F2 yukarıda",63,21,35,11,28,10
+K0431,NBA 2K26,F2,"F1 ≥2,10 + Favori sabit",74,27,30,10,44,17
+K0432,NBA 2K26,F2,"F1 ≥2,10 + Favori değişti",30,9,14,2,16,7
+K0433,NBA 2K26,F2,"F1 ≥2,10 + Önceki fiyat düştü",56,18,21,6,35,12
+K0434,NBA 2K26,F2,"F1 ≥2,10 + Önceki fiyat düşmedi",48,18,23,6,25,12
+K0435,NBA 2K26,F2,"F1 ≥2,10 + Son favori korundu",82,30,35,12,47,18
+K0436,NBA 2K26,F2,"F1 ≥2,10 + Son favori değişti",22,6,9,0,13,6
+K0437,NBA 2K26,F2,"F1 <2,30 + F2 aşağıda",58,15,35,10,23,5
+K0438,NBA 2K26,F2,"F1 <2,30 + F2 yukarıda",34,13,18,8,16,5
+K0439,NBA 2K26,F2,"F1 <2,30 + Favori sabit",57,18,23,8,34,10
+K0440,NBA 2K26,F2,"F1 <2,30 + Favori değişti",7,1,3,1,4,0
+K0441,NBA 2K26,F2,"F1 <2,30 + Önceki fiyat düştü",40,13,17,5,23,8
+K0442,NBA 2K26,F2,"F1 <2,30 + Önceki fiyat düşmedi",24,6,9,4,15,2
+K0443,NBA 2K26,F2,"F1 <2,30 + Son favori korundu",51,17,21,9,30,8
+K0444,NBA 2K26,F2,"F1 <2,30 + Son favori değişti",13,2,5,0,8,2
+K0445,NBA 2K26,F2,"F1 ≥2,30 + F2 aşağıda",53,17,31,6,22,11
+K0446,NBA 2K26,F2,"F1 ≥2,30 + F2 yukarıda",44,12,25,6,19,6
+K0447,NBA 2K26,F2,"F1 ≥2,30 + Favori sabit",45,16,17,6,28,10
+K0448,NBA 2K26,F2,"F1 ≥2,30 + Favori değişti",24,8,11,1,13,7
+K0449,NBA 2K26,F2,"F1 ≥2,30 + Önceki fiyat düştü",35,10,13,4,22,6
+K0450,NBA 2K26,F2,"F1 ≥2,30 + Önceki fiyat düşmedi",34,14,15,3,19,11
+K0451,NBA 2K26,F2,"F1 ≥2,30 + Son favori korundu",56,20,23,7,33,13
+K0452,NBA 2K26,F2,"F1 ≥2,30 + Son favori değişti",13,4,5,0,8,4
+K0453,NBA 2K26,F2,F2 aşağıda + Favori sabit,58,20,23,8,35,12
+K0454,NBA 2K26,F2,F2 aşağıda + Favori değişti,20,5,11,1,9,4
+K0455,NBA 2K26,F2,F2 aşağıda + Önceki fiyat düştü,42,14,17,5,25,9
+K0456,NBA 2K26,F2,F2 aşağıda + Önceki fiyat düşmedi,36,11,17,4,19,7
+K0457,NBA 2K26,F2,F2 aşağıda + Son favori korundu,65,23,28,9,37,14
+K0458,NBA 2K26,F2,F2 aşağıda + Son favori değişti,13,2,6,0,7,2
+K0459,NBA 2K26,F2,F2 yukarıda + Favori sabit,44,14,17,6,27,8
+K0460,NBA 2K26,F2,F2 yukarıda + Favori değişti,11,4,3,1,8,3
+K0461,NBA 2K26,F2,F2 yukarıda + Önceki fiyat düştü,33,9,13,4,20,5
+K0462,NBA 2K26,F2,F2 yukarıda + Önceki fiyat düşmedi,22,9,7,3,15,6
+K0463,NBA 2K26,F2,F2 yukarıda + Son favori korundu,42,14,16,7,26,7
+K0464,NBA 2K26,F2,F2 yukarıda + Son favori değişti,13,4,4,0,9,4
+K0465,NBA 2K27,F1,Tümü,184,61,110,28,74,33
+K0466,NBA 2K27,F1,0–5 fark,48,14,25,3,23,11
+K0467,NBA 2K27,F1,6–10 fark,41,18,25,11,16,7
+K0468,NBA 2K27,F1,11–15 fark,30,9,18,3,12,6
+K0469,NBA 2K27,F1,16+ fark,65,20,42,11,23,9
+K0470,NBA 2K27,F1,6–15 fark,71,27,43,14,28,13
+K0471,NBA 2K27,F1,6+ fark,136,47,85,25,51,22
+K0472,NBA 2K27,F1,0–10 fark,89,32,50,14,39,18
+K0473,NBA 2K27,F1,11+ fark,95,29,60,14,35,15
+K0474,NBA 2K27,F1,"F1 <1,85",1,1,1,1,0,0
+K0475,NBA 2K27,F1,"F1 1,85–2,10",56,19,32,9,24,10
+K0476,NBA 2K27,F1,"F1 2,10–2,30",66,22,40,10,26,12
+K0477,NBA 2K27,F1,"F1 2,30–2,50",44,14,27,6,17,8
+K0478,NBA 2K27,F1,"F1 ≥2,50",17,5,10,2,7,3
+K0479,NBA 2K27,F1,"F1 <2,10",57,20,33,10,24,10
+K0480,NBA 2K27,F1,"F1 ≥2,10",127,41,77,18,50,23
+K0481,NBA 2K27,F1,"F1 <2,30",123,42,73,20,50,22
+K0482,NBA 2K27,F1,"F1 ≥2,30",61,19,37,8,24,11
+K0483,NBA 2K27,F1,F2 aşağıda,87,30,55,16,32,14
+K0484,NBA 2K27,F1,F2 yukarıda,97,31,55,12,42,19
+K0485,NBA 2K27,F1,Favori sabit,110,41,44,13,66,28
+K0486,NBA 2K27,F1,Favori değişti,18,6,10,1,8,5
+K0487,NBA 2K27,F1,Önceki fiyat düştü,87,32,36,11,51,21
+K0488,NBA 2K27,F1,Önceki fiyat düşmedi,41,15,18,3,23,12
+K0489,NBA 2K27,F1,Son favori korundu,113,39,46,12,67,27
+K0490,NBA 2K27,F1,Son favori değişti,15,8,8,2,7,6
+K0491,NBA 2K27,F1,"0–5 fark + F1 1,85–2,10",4,3,1,1,3,2
+K0492,NBA 2K27,F1,"0–5 fark + F1 2,10–2,30",14,5,6,1,8,4
+K0493,NBA 2K27,F1,"0–5 fark + F1 2,30–2,50",19,5,11,1,8,4
+K0494,NBA 2K27,F1,"0–5 fark + F1 ≥2,50",11,1,7,0,4,1
+K0495,NBA 2K27,F1,"0–5 fark + F1 ≥2,10",44,11,24,2,20,9
+K0496,NBA 2K27,F1,"0–5 fark + F1 <2,30",18,8,7,2,11,6
+K0497,NBA 2K27,F1,"0–5 fark + F1 ≥2,30",30,6,18,1,12,5
+K0498,NBA 2K27,F1,0–5 fark + F2 aşağıda,25,6,15,3,10,3
+K0499,NBA 2K27,F1,0–5 fark + F2 yukarıda,23,8,10,0,13,8
+K0500,NBA 2K27,F1,0–5 fark + Favori sabit,25,9,5,0,20,9
+K0501,NBA 2K27,F1,0–5 fark + Favori değişti,6,2,3,0,3,2
+K0502,NBA 2K27,F1,0–5 fark + Önceki fiyat düştü,17,6,3,0,14,6
+K0503,NBA 2K27,F1,0–5 fark + Önceki fiyat düşmedi,14,5,5,0,9,5
+K0504,NBA 2K27,F1,0–5 fark + Son favori korundu,28,8,8,0,20,8
+K0505,NBA 2K27,F1,0–5 fark + Son favori değişti,3,3,0,0,3,3
+K0506,NBA 2K27,F1,"6–10 fark + F1 1,85–2,10",11,3,5,2,6,1
+K0507,NBA 2K27,F1,"6–10 fark + F1 2,10–2,30",18,10,11,6,7,4
+K0508,NBA 2K27,F1,"6–10 fark + F1 2,30–2,50",9,3,7,2,2,1
+K0509,NBA 2K27,F1,"6–10 fark + F1 ≥2,50",3,2,2,1,1,1
+K0510,NBA 2K27,F1,"6–10 fark + F1 ≥2,10",30,15,20,9,10,6
+K0511,NBA 2K27,F1,"6–10 fark + F1 <2,30",29,13,16,8,13,5
+K0512,NBA 2K27,F1,"6–10 fark + F1 ≥2,30",12,5,9,3,3,2
+K0513,NBA 2K27,F1,6–10 fark + F2 aşağıda,23,11,15,6,8,5
+K0514,NBA 2K27,F1,6–10 fark + F2 yukarıda,18,7,10,5,8,2
+K0515,NBA 2K27,F1,6–10 fark + Favori sabit,27,12,11,5,16,7
+K0516,NBA 2K27,F1,6–10 fark + Favori değişti,1,0,1,0,0,0
+K0517,NBA 2K27,F1,6–10 fark + Önceki fiyat düştü,24,11,11,5,13,6
+K0518,NBA 2K27,F1,6–10 fark + Önceki fiyat düşmedi,4,1,1,0,3,1
+K0519,NBA 2K27,F1,6–10 fark + Son favori korundu,25,10,11,5,14,5
+K0520,NBA 2K27,F1,6–10 fark + Son favori değişti,3,2,1,0,2,2
+K0521,NBA 2K27,F1,"11–15 fark + F1 1,85–2,10",11,4,5,1,6,3
+K0522,NBA 2K27,F1,"11–15 fark + F1 2,10–2,30",13,4,10,2,3,2
+K0523,NBA 2K27,F1,"11–15 fark + F1 2,30–2,50",5,1,3,0,2,1
+K0524,NBA 2K27,F1,"11–15 fark + F1 ≥2,50",1,0,0,0,1,0
+K0525,NBA 2K27,F1,"11–15 fark + F1 ≥2,10",19,5,13,2,6,3
+K0526,NBA 2K27,F1,"11–15 fark + F1 <2,30",24,8,15,3,9,5
+K0527,NBA 2K27,F1,"11–15 fark + F1 ≥2,30",6,1,3,0,3,1
+K0528,NBA 2K27,F1,11–15 fark + F2 aşağıda,15,6,9,2,6,4
+K0529,NBA 2K27,F1,11–15 fark + F2 yukarıda,15,3,9,1,6,2
+K0530,NBA 2K27,F1,11–15 fark + Favori sabit,18,7,6,1,12,6
+K0531,NBA 2K27,F1,11–15 fark + Favori değişti,2,0,2,0,0,0
+K0532,NBA 2K27,F1,11–15 fark + Önceki fiyat düştü,13,5,5,1,8,4
+K0533,NBA 2K27,F1,11–15 fark + Önceki fiyat düşmedi,7,2,3,0,4,2
+K0534,NBA 2K27,F1,11–15 fark + Son favori korundu,18,7,7,1,11,6
+K0535,NBA 2K27,F1,11–15 fark + Son favori değişti,2,0,1,0,1,0
+K0536,NBA 2K27,F1,"16+ fark + F1 1,85–2,10",30,9,21,5,9,4
+K0537,NBA 2K27,F1,"16+ fark + F1 2,10–2,30",21,3,13,1,8,2
+K0538,NBA 2K27,F1,"16+ fark + F1 2,30–2,50",11,5,6,3,5,2
+K0539,NBA 2K27,F1,"16+ fark + F1 ≥2,50",2,2,1,1,1,1
+K0540,NBA 2K27,F1,"16+ fark + F1 <2,10",31,10,22,6,9,4
+K0541,NBA 2K27,F1,"16+ fark + F1 ≥2,10",34,10,20,5,14,5
+K0542,NBA 2K27,F1,"16+ fark + F1 <2,30",52,13,35,7,17,6
+K0543,NBA 2K27,F1,"16+ fark + F1 ≥2,30",13,7,7,4,6,3
+K0544,NBA 2K27,F1,16+ fark + F2 aşağıda,24,7,16,5,8,2
+K0545,NBA 2K27,F1,16+ fark + F2 yukarıda,41,13,26,6,15,7
+K0546,NBA 2K27,F1,16+ fark + Favori sabit,40,13,22,7,18,6
+K0547,NBA 2K27,F1,16+ fark + Favori değişti,9,4,4,1,5,3
+K0548,NBA 2K27,F1,16+ fark + Önceki fiyat düştü,33,10,17,5,16,5
+K0549,NBA 2K27,F1,16+ fark + Önceki fiyat düşmedi,16,7,9,3,7,4
+K0550,NBA 2K27,F1,16+ fark + Son favori korundu,42,14,20,6,22,8
+K0551,NBA 2K27,F1,16+ fark + Son favori değişti,7,3,6,2,1,1
+K0552,NBA 2K27,F1,"6–15 fark + F1 1,85–2,10",22,7,10,3,12,4
+K0553,NBA 2K27,F1,"6–15 fark + F1 2,10–2,30",31,14,21,8,10,6
+K0554,NBA 2K27,F1,"6–15 fark + F1 2,30–2,50",14,4,10,2,4,2
+K0555,NBA 2K27,F1,"6–15 fark + F1 ≥2,50",4,2,2,1,2,1
+K0556,NBA 2K27,F1,"6–15 fark + F1 ≥2,10",49,20,33,11,16,9
+K0557,NBA 2K27,F1,"6–15 fark + F1 <2,30",53,21,31,11,22,10
+K0558,NBA 2K27,F1,"6–15 fark + F1 ≥2,30",18,6,12,3,6,3
+K0559,NBA 2K27,F1,6–15 fark + F2 aşağıda,38,17,24,8,14,9
+K0560,NBA 2K27,F1,6–15 fark + F2 yukarıda,33,10,19,6,14,4
+K0561,NBA 2K27,F1,6–15 fark + Favori sabit,45,19,17,6,28,13
+K0562,NBA 2K27,F1,6–15 fark + Favori değişti,3,0,3,0,0,0
+K0563,NBA 2K27,F1,6–15 fark + Önceki fiyat düştü,37,16,16,6,21,10
+K0564,NBA 2K27,F1,6–15 fark + Önceki fiyat düşmedi,11,3,4,0,7,3
+K0565,NBA 2K27,F1,6–15 fark + Son favori korundu,43,17,18,6,25,11
+K0566,NBA 2K27,F1,6–15 fark + Son favori değişti,5,2,2,0,3,2
+K0567,NBA 2K27,F1,"6+ fark + F1 1,85–2,10",52,16,31,8,21,8
+K0568,NBA 2K27,F1,"6+ fark + F1 2,10–2,30",52,17,34,9,18,8
+K0569,NBA 2K27,F1,"6+ fark + F1 2,30–2,50",25,9,16,5,9,4
+K0570,NBA 2K27,F1,"6+ fark + F1 ≥2,50",6,4,3,2,3,2
+K0571,NBA 2K27,F1,"6+ fark + F1 <2,10",53,17,32,9,21,8
+K0572,NBA 2K27,F1,"6+ fark + F1 ≥2,10",83,30,53,16,30,14
+K0573,NBA 2K27,F1,"6+ fark + F1 <2,30",105,34,66,18,39,16
+K0574,NBA 2K27,F1,"6+ fark + F1 ≥2,30",31,13,19,7,12,6
+K0575,NBA 2K27,F1,6+ fark + F2 aşağıda,62,24,40,13,22,11
+K0576,NBA 2K27,F1,6+ fark + F2 yukarıda,74,23,45,12,29,11
+K0577,NBA 2K27,F1,6+ fark + Favori sabit,85,32,39,13,46,19
+K0578,NBA 2K27,F1,6+ fark + Favori değişti,12,4,7,1,5,3
+K0579,NBA 2K27,F1,6+ fark + Önceki fiyat düştü,70,26,33,11,37,15
+K0580,NBA 2K27,F1,6+ fark + Önceki fiyat düşmedi,27,10,13,3,14,7
+K0581,NBA 2K27,F1,6+ fark + Son favori korundu,85,31,38,12,47,19
+K0582,NBA 2K27,F1,6+ fark + Son favori değişti,12,5,8,2,4,3
+K0583,NBA 2K27,F1,"0–10 fark + F1 1,85–2,10",15,6,6,3,9,3
+K0584,NBA 2K27,F1,"0–10 fark + F1 2,10–2,30",32,15,17,7,15,8
+K0585,NBA 2K27,F1,"0–10 fark + F1 2,30–2,50",28,8,18,3,10,5
+K0586,NBA 2K27,F1,"0–10 fark + F1 ≥2,50",14,3,9,1,5,2
+K0587,NBA 2K27,F1,"0–10 fark + F1 ≥2,10",74,26,44,11,30,15
+K0588,NBA 2K27,F1,"0–10 fark + F1 <2,30",47,21,23,10,24,11
+K0589,NBA 2K27,F1,"0–10 fark + F1 ≥2,30",42,11,27,4,15,7
+K0590,NBA 2K27,F1,0–10 fark + F2 aşağıda,48,17,30,9,18,8
+K0591,NBA 2K27,F1,0–10 fark + F2 yukarıda,41,15,20,5,21,10
+K0592,NBA 2K27,F1,0–10 fark + Favori sabit,52,21,16,5,36,16
+K0593,NBA 2K27,F1,0–10 fark + Favori değişti,7,2,4,0,3,2
+K0594,NBA 2K27,F1,0–10 fark + Önceki fiyat düştü,41,17,14,5,27,12
+K0595,NBA 2K27,F1,0–10 fark + Önceki fiyat düşmedi,18,6,6,0,12,6
+K0596,NBA 2K27,F1,0–10 fark + Son favori korundu,53,18,19,5,34,13
+K0597,NBA 2K27,F1,0–10 fark + Son favori değişti,6,5,1,0,5,5
+K0598,NBA 2K27,F1,"11+ fark + F1 1,85–2,10",41,13,26,6,15,7
+K0599,NBA 2K27,F1,"11+ fark + F1 2,10–2,30",34,7,23,3,11,4
+K0600,NBA 2K27,F1,"11+ fark + F1 2,30–2,50",16,6,9,3,7,3
+K0601,NBA 2K27,F1,"11+ fark + F1 ≥2,50",3,2,1,1,2,1
+K0602,NBA 2K27,F1,"11+ fark + F1 <2,10",42,14,27,7,15,7
+K0603,NBA 2K27,F1,"11+ fark + F1 ≥2,10",53,15,33,7,20,8
+K0604,NBA 2K27,F1,"11+ fark + F1 <2,30",76,21,50,10,26,11
+K0605,NBA 2K27,F1,"11+ fark + F1 ≥2,30",19,8,10,4,9,4
+K0606,NBA 2K27,F1,11+ fark + F2 aşağıda,39,13,25,7,14,6
+K0607,NBA 2K27,F1,11+ fark + F2 yukarıda,56,16,35,7,21,9
+K0608,NBA 2K27,F1,11+ fark + Favori sabit,58,20,28,8,30,12
+K0609,NBA 2K27,F1,11+ fark + Favori değişti,11,4,6,1,5,3
+K0610,NBA 2K27,F1,11+ fark + Önceki fiyat düştü,46,15,22,6,24,9
+K0611,NBA 2K27,F1,11+ fark + Önceki fiyat düşmedi,23,9,12,3,11,6
+K0612,NBA 2K27,F1,11+ fark + Son favori korundu,60,21,27,7,33,14
+K0613,NBA 2K27,F1,11+ fark + Son favori değişti,9,3,7,2,2,1
+K0614,NBA 2K27,F1,"F1 1,85–2,10 + F2 aşağıda",21,7,13,4,8,3
+K0615,NBA 2K27,F1,"F1 1,85–2,10 + F2 yukarıda",35,12,19,5,16,7
+K0616,NBA 2K27,F1,"F1 1,85–2,10 + Favori sabit",36,12,14,3,22,9
+K0617,NBA 2K27,F1,"F1 1,85–2,10 + Favori değişti",4,1,2,0,2,1
+K0618,NBA 2K27,F1,"F1 1,85–2,10 + Önceki fiyat düştü",30,8,11,1,19,7
+K0619,NBA 2K27,F1,"F1 1,85–2,10 + Önceki fiyat düşmedi",10,5,5,2,5,3
+K0620,NBA 2K27,F1,"F1 1,85–2,10 + Son favori korundu",38,13,14,3,24,10
+K0621,NBA 2K27,F1,"F1 1,85–2,10 + Son favori değişti",2,0,2,0,0,0
+K0622,NBA 2K27,F1,"F1 2,10–2,30 + F2 aşağıda",31,12,20,7,11,5
+K0623,NBA 2K27,F1,"F1 2,10–2,30 + F2 yukarıda",35,10,20,3,15,7
+K0624,NBA 2K27,F1,"F1 2,10–2,30 + Favori sabit",42,18,17,7,25,11
+K0625,NBA 2K27,F1,"F1 2,10–2,30 + Favori değişti",6,1,5,0,1,1
+K0626,NBA 2K27,F1,"F1 2,10–2,30 + Önceki fiyat düştü",37,16,15,7,22,9
+K0627,NBA 2K27,F1,"F1 2,10–2,30 + Önceki fiyat düşmedi",11,3,7,0,4,3
+K0628,NBA 2K27,F1,"F1 2,10–2,30 + Son favori korundu",42,16,19,7,23,9
+K0629,NBA 2K27,F1,"F1 2,10–2,30 + Son favori değişti",6,3,3,0,3,3
+K0630,NBA 2K27,F1,"F1 2,30–2,50 + F2 aşağıda",24,8,15,3,9,5
+K0631,NBA 2K27,F1,"F1 2,30–2,50 + F2 yukarıda",20,6,12,3,8,3
+K0632,NBA 2K27,F1,"F1 2,30–2,50 + Favori sabit",22,7,9,1,13,6
+K0633,NBA 2K27,F1,"F1 2,30–2,50 + Favori değişti",5,3,1,1,4,2
+K0634,NBA 2K27,F1,"F1 2,30–2,50 + Önceki fiyat düştü",14,6,8,2,6,4
+K0635,NBA 2K27,F1,"F1 2,30–2,50 + Önceki fiyat düşmedi",13,4,2,0,11,4
+K0636,NBA 2K27,F1,"F1 2,30–2,50 + Son favori korundu",22,6,9,1,13,5
+K0637,NBA 2K27,F1,"F1 2,30–2,50 + Son favori değişti",5,4,1,1,4,3
+K0638,NBA 2K27,F1,"F1 ≥2,50 + F2 aşağıda",10,2,6,1,4,1
+K0639,NBA 2K27,F1,"F1 ≥2,50 + F2 yukarıda",7,3,4,1,3,2
+K0640,NBA 2K27,F1,"F1 ≥2,50 + Favori sabit",9,3,3,1,6,2
+K0641,NBA 2K27,F1,"F1 ≥2,50 + Favori değişti",3,1,2,0,1,1
+K0642,NBA 2K27,F1,"F1 ≥2,50 + Önceki fiyat düştü",5,1,1,0,4,1
+K0643,NBA 2K27,F1,"F1 ≥2,50 + Önceki fiyat düşmedi",7,3,4,1,3,2
+K0644,NBA 2K27,F1,"F1 ≥2,50 + Son favori korundu",10,3,3,0,7,3
+K0645,NBA 2K27,F1,"F1 ≥2,50 + Son favori değişti",2,1,2,1,0,0
+K0646,NBA 2K27,F1,"F1 <2,10 + F2 aşağıda",22,8,14,5,8,3
+K0647,NBA 2K27,F1,"F1 <2,10 + Favori sabit",37,13,15,4,22,9
+K0648,NBA 2K27,F1,"F1 <2,10 + Önceki fiyat düştü",31,9,12,2,19,7
+K0649,NBA 2K27,F1,"F1 <2,10 + Son favori korundu",39,14,15,4,24,10
+K0650,NBA 2K27,F1,"F1 ≥2,10 + F2 aşağıda",65,22,41,11,24,11
+K0651,NBA 2K27,F1,"F1 ≥2,10 + F2 yukarıda",62,19,36,7,26,12
+K0652,NBA 2K27,F1,"F1 ≥2,10 + Favori sabit",73,28,29,9,44,19
+K0653,NBA 2K27,F1,"F1 ≥2,10 + Favori değişti",14,5,8,1,6,4
+K0654,NBA 2K27,F1,"F1 ≥2,10 + Önceki fiyat düştü",56,23,24,9,32,14
+K0655,NBA 2K27,F1,"F1 ≥2,10 + Önceki fiyat düşmedi",31,10,13,1,18,9
+K0656,NBA 2K27,F1,"F1 ≥2,10 + Son favori korundu",74,25,31,8,43,17
+K0657,NBA 2K27,F1,"F1 ≥2,10 + Son favori değişti",13,8,6,2,7,6
+K0658,NBA 2K27,F1,"F1 <2,30 + F2 aşağıda",53,20,34,12,19,8
+K0659,NBA 2K27,F1,"F1 <2,30 + F2 yukarıda",70,22,39,8,31,14
+K0660,NBA 2K27,F1,"F1 <2,30 + Favori sabit",79,31,32,11,47,20
+K0661,NBA 2K27,F1,"F1 <2,30 + Favori değişti",10,2,7,0,3,2
+K0662,NBA 2K27,F1,"F1 <2,30 + Önceki fiyat düştü",68,25,27,9,41,16
+K0663,NBA 2K27,F1,"F1 <2,30 + Önceki fiyat düşmedi",21,8,12,2,9,6
+K0664,NBA 2K27,F1,"F1 <2,30 + Son favori korundu",81,30,34,11,47,19
+K0665,NBA 2K27,F1,"F1 <2,30 + Son favori değişti",8,3,5,0,3,3
+K0666,NBA 2K27,F1,"F1 ≥2,30 + F2 aşağıda",34,10,21,4,13,6
+K0667,NBA 2K27,F1,"F1 ≥2,30 + F2 yukarıda",27,9,16,4,11,5
+K0668,NBA 2K27,F1,"F1 ≥2,30 + Favori sabit",31,10,12,2,19,8
+K0669,NBA 2K27,F1,"F1 ≥2,30 + Favori değişti",8,4,3,1,5,3
+K0670,NBA 2K27,F1,"F1 ≥2,30 + Önceki fiyat düştü",19,7,9,2,10,5
+K0671,NBA 2K27,F1,"F1 ≥2,30 + Önceki fiyat düşmedi",20,7,6,1,14,6
+K0672,NBA 2K27,F1,"F1 ≥2,30 + Son favori korundu",32,9,12,1,20,8
+K0673,NBA 2K27,F1,"F1 ≥2,30 + Son favori değişti",7,5,3,2,4,3
+K0674,NBA 2K27,F1,F2 aşağıda + Favori sabit,56,23,26,9,30,14
+K0675,NBA 2K27,F1,F2 aşağıda + Favori değişti,8,0,6,0,2,0
+K0676,NBA 2K27,F1,F2 aşağıda + Önceki fiyat düştü,47,19,22,8,25,11
+K0677,NBA 2K27,F1,F2 aşağıda + Önceki fiyat düşmedi,17,4,10,1,7,3
+K0678,NBA 2K27,F1,F2 aşağıda + Son favori korundu,60,22,29,9,31,13
+K0679,NBA 2K27,F1,F2 aşağıda + Son favori değişti,4,1,3,0,1,1
+K0680,NBA 2K27,F1,F2 yukarıda + Favori sabit,54,18,18,4,36,14
+K0681,NBA 2K27,F1,F2 yukarıda + Favori değişti,10,6,4,1,6,5
+K0682,NBA 2K27,F1,F2 yukarıda + Önceki fiyat düştü,40,13,14,3,26,10
+K0683,NBA 2K27,F1,F2 yukarıda + Önceki fiyat düşmedi,24,11,8,2,16,9
+K0684,NBA 2K27,F1,F2 yukarıda + Son favori korundu,53,17,17,3,36,14
+K0685,NBA 2K27,F1,F2 yukarıda + Son favori değişti,11,7,5,2,6,5
+K0686,NBA 2K27,F2,Tümü,194,59,111,39,83,20
+K0687,NBA 2K27,F2,0–5 fark,50,17,23,9,27,8
+K0688,NBA 2K27,F2,6–10 fark,44,14,28,9,16,5
+K0689,NBA 2K27,F2,11–15 fark,33,7,17,4,16,3
+K0690,NBA 2K27,F2,16+ fark,67,21,43,17,24,4
+K0691,NBA 2K27,F2,6–15 fark,77,21,45,13,32,8
+K0692,NBA 2K27,F2,6+ fark,144,42,88,30,56,12
+K0693,NBA 2K27,F2,0–10 fark,94,31,51,18,43,13
+K0694,NBA 2K27,F2,11+ fark,100,28,60,21,40,7
+K0695,NBA 2K27,F2,"F1 <1,85",12,2,4,1,8,1
+K0696,NBA 2K27,F2,"F1 1,85–2,10",56,18,31,13,25,5
+K0697,NBA 2K27,F2,"F1 2,10–2,30",69,26,42,17,27,9
+K0698,NBA 2K27,F2,"F1 2,30–2,50",41,10,25,7,16,3
+K0699,NBA 2K27,F2,"F1 ≥2,50",16,3,9,1,7,2
+K0700,NBA 2K27,F2,"F1 <2,10",68,20,35,14,33,6
+K0701,NBA 2K27,F2,"F1 ≥2,10",126,39,76,25,50,14
+K0702,NBA 2K27,F2,"F1 <2,30",137,46,77,31,60,15
+K0703,NBA 2K27,F2,"F1 ≥2,30",57,13,34,8,23,5
+K0704,NBA 2K27,F2,F2 aşağıda,103,29,61,20,42,9
+K0705,NBA 2K27,F2,F2 yukarıda,91,30,50,19,41,11
+K0706,NBA 2K27,F2,Favori sabit,118,35,43,16,75,19
+K0707,NBA 2K27,F2,Favori değişti,17,6,9,5,8,1
+K0708,NBA 2K27,F2,Önceki fiyat düştü,91,30,34,14,57,16
+K0709,NBA 2K27,F2,Önceki fiyat düşmedi,44,11,18,7,26,4
+K0710,NBA 2K27,F2,Son favori korundu,121,37,45,17,76,20
+K0711,NBA 2K27,F2,Son favori değişti,14,4,7,4,7,0
+K0712,NBA 2K27,F2,"0–5 fark + F1 <1,85",4,0,0,0,4,0
+K0713,NBA 2K27,F2,"0–5 fark + F1 1,85–2,10",6,1,2,1,4,0
+K0714,NBA 2K27,F2,"0–5 fark + F1 2,10–2,30",13,6,5,3,8,3
+K0715,NBA 2K27,F2,"0–5 fark + F1 2,30–2,50",17,7,10,4,7,3
+K0716,NBA 2K27,F2,"0–5 fark + F1 ≥2,50",10,3,6,1,4,2
+K0717,NBA 2K27,F2,"0–5 fark + F1 <2,10",10,1,2,1,8,0
+K0718,NBA 2K27,F2,"0–5 fark + F1 ≥2,10",40,16,21,8,19,8
+K0719,NBA 2K27,F2,"0–5 fark + F1 <2,30",23,7,7,4,16,3
+K0720,NBA 2K27,F2,"0–5 fark + F1 ≥2,30",27,10,16,5,11,5
+K0721,NBA 2K27,F2,0–5 fark + F2 aşağıda,31,9,16,5,15,4
+K0722,NBA 2K27,F2,0–5 fark + F2 yukarıda,19,8,7,4,12,4
+K0723,NBA 2K27,F2,0–5 fark + Favori sabit,29,9,5,2,24,7
+K0724,NBA 2K27,F2,0–5 fark + Favori değişti,6,3,3,2,3,1
+K0725,NBA 2K27,F2,0–5 fark + Önceki fiyat düştü,20,7,3,2,17,5
+K0726,NBA 2K27,F2,0–5 fark + Önceki fiyat düşmedi,15,5,5,2,10,3
+K0727,NBA 2K27,F2,0–5 fark + Son favori korundu,32,12,8,4,24,8
+K0728,NBA 2K27,F2,0–5 fark + Son favori değişti,3,0,0,0,3,0
+K0729,NBA 2K27,F2,"6–10 fark + F1 1,85–2,10",11,6,5,3,6,3
+K0730,NBA 2K27,F2,"6–10 fark + F1 2,10–2,30",21,7,14,5,7,2
+K0731,NBA 2K27,F2,"6–10 fark + F1 2,30–2,50",9,1,7,1,2,0
+K0732,NBA 2K27,F2,"6–10 fark + F1 ≥2,50",3,0,2,0,1,0
+K0733,NBA 2K27,F2,"6–10 fark + F1 ≥2,10",33,8,23,6,10,2
+K0734,NBA 2K27,F2,"6–10 fark + F1 <2,30",32,13,19,8,13,5
+K0735,NBA 2K27,F2,"6–10 fark + F1 ≥2,30",12,1,9,1,3,0
+K0736,NBA 2K27,F2,6–10 fark + F2 aşağıda,26,8,18,6,8,2
+K0737,NBA 2K27,F2,6–10 fark + F2 yukarıda,18,6,10,3,8,3
+K0738,NBA 2K27,F2,6–10 fark + Favori sabit,28,9,12,4,16,5
+K0739,NBA 2K27,F2,6–10 fark + Favori değişti,1,0,1,0,0,0
+K0740,NBA 2K27,F2,6–10 fark + Önceki fiyat düştü,24,9,11,4,13,5
+K0741,NBA 2K27,F2,6–10 fark + Önceki fiyat düşmedi,5,0,2,0,3,0
+K0742,NBA 2K27,F2,6–10 fark + Son favori korundu,26,9,12,4,14,5
+K0743,NBA 2K27,F2,6–10 fark + Son favori değişti,3,0,1,0,2,0
+K0744,NBA 2K27,F2,"11–15 fark + F1 <1,85",3,1,0,0,3,1
+K0745,NBA 2K27,F2,"11–15 fark + F1 1,85–2,10",11,1,5,0,6,1
+K0746,NBA 2K27,F2,"11–15 fark + F1 2,10–2,30",13,4,9,3,4,1
+K0747,NBA 2K27,F2,"11–15 fark + F1 2,30–2,50",5,1,3,1,2,0
+K0748,NBA 2K27,F2,"11–15 fark + F1 ≥2,50",1,0,0,0,1,0
+K0749,NBA 2K27,F2,"11–15 fark + F1 <2,10",14,2,5,0,9,2
+K0750,NBA 2K27,F2,"11–15 fark + F1 ≥2,10",19,5,12,4,7,1
+K0751,NBA 2K27,F2,"11–15 fark + F1 <2,30",27,6,14,3,13,3
+K0752,NBA 2K27,F2,"11–15 fark + F1 ≥2,30",6,1,3,1,3,0
+K0753,NBA 2K27,F2,11–15 fark + F2 aşağıda,19,4,9,2,10,2
+K0754,NBA 2K27,F2,11–15 fark + F2 yukarıda,14,3,8,2,6,1
+K0755,NBA 2K27,F2,11–15 fark + Favori sabit,21,4,5,1,16,3
+K0756,NBA 2K27,F2,11–15 fark + Favori değişti,2,1,2,1,0,0
+K0757,NBA 2K27,F2,11–15 fark + Önceki fiyat düştü,14,3,4,1,10,2
+K0758,NBA 2K27,F2,11–15 fark + Önceki fiyat düşmedi,9,2,3,1,6,1
+K0759,NBA 2K27,F2,11–15 fark + Son favori korundu,21,4,6,1,15,3
+K0760,NBA 2K27,F2,11–15 fark + Son favori değişti,2,1,1,1,1,0
+K0761,NBA 2K27,F2,"16+ fark + F1 <1,85",5,1,4,1,1,0
+K0762,NBA 2K27,F2,"16+ fark + F1 1,85–2,10",28,10,19,9,9,1
+K0763,NBA 2K27,F2,"16+ fark + F1 2,10–2,30",22,9,14,6,8,3
+K0764,NBA 2K27,F2,"16+ fark + F1 2,30–2,50",10,1,5,1,5,0
+K0765,NBA 2K27,F2,"16+ fark + F1 ≥2,50",2,0,1,0,1,0
+K0766,NBA 2K27,F2,"16+ fark + F1 <2,10",33,11,23,10,10,1
+K0767,NBA 2K27,F2,"16+ fark + F1 ≥2,10",34,10,20,7,14,3
+K0768,NBA 2K27,F2,"16+ fark + F1 <2,30",55,20,37,16,18,4
+K0769,NBA 2K27,F2,"16+ fark + F1 ≥2,30",12,1,6,1,6,0
+K0770,NBA 2K27,F2,16+ fark + F2 aşağıda,27,8,18,7,9,1
+K0771,NBA 2K27,F2,16+ fark + F2 yukarıda,40,13,25,10,15,3
+K0772,NBA 2K27,F2,16+ fark + Favori sabit,40,13,21,9,19,4
+K0773,NBA 2K27,F2,16+ fark + Favori değişti,8,2,3,2,5,0
+K0774,NBA 2K27,F2,16+ fark + Önceki fiyat düştü,33,11,16,7,17,4
+K0775,NBA 2K27,F2,16+ fark + Önceki fiyat düşmedi,15,4,8,4,7,0
+K0776,NBA 2K27,F2,16+ fark + Son favori korundu,42,12,19,8,23,4
+K0777,NBA 2K27,F2,16+ fark + Son favori değişti,6,3,5,3,1,0
+K0778,NBA 2K27,F2,"6–15 fark + F1 1,85–2,10",22,7,10,3,12,4
+K0779,NBA 2K27,F2,"6–15 fark + F1 2,10–2,30",34,11,23,8,11,3
+K0780,NBA 2K27,F2,"6–15 fark + F1 2,30–2,50",14,2,10,2,4,0
+K0781,NBA 2K27,F2,"6–15 fark + F1 ≥2,50",4,0,2,0,2,0
+K0782,NBA 2K27,F2,"6–15 fark + F1 <2,10",25,8,10,3,15,5
+K0783,NBA 2K27,F2,"6–15 fark + F1 ≥2,10",52,13,35,10,17,3
+K0784,NBA 2K27,F2,"6–15 fark + F1 <2,30",59,19,33,11,26,8
+K0785,NBA 2K27,F2,"6–15 fark + F1 ≥2,30",18,2,12,2,6,0
+K0786,NBA 2K27,F2,6–15 fark + F2 aşağıda,45,12,27,8,18,4
+K0787,NBA 2K27,F2,6–15 fark + F2 yukarıda,32,9,18,5,14,4
+K0788,NBA 2K27,F2,6–15 fark + Favori sabit,49,13,17,5,32,8
+K0789,NBA 2K27,F2,6–15 fark + Favori değişti,3,1,3,1,0,0
+K0790,NBA 2K27,F2,6–15 fark + Önceki fiyat düştü,38,12,15,5,23,7
+K0791,NBA 2K27,F2,6–15 fark + Önceki fiyat düşmedi,14,2,5,1,9,1
+K0792,NBA 2K27,F2,6–15 fark + Son favori korundu,47,13,18,5,29,8
+K0793,NBA 2K27,F2,6–15 fark + Son favori değişti,5,1,2,1,3,0
+K0794,NBA 2K27,F2,"6+ fark + F1 <1,85",8,2,4,1,4,1
+K0795,NBA 2K27,F2,"6+ fark + F1 1,85–2,10",50,17,29,12,21,5
+K0796,NBA 2K27,F2,"6+ fark + F1 2,10–2,30",56,20,37,14,19,6
+K0797,NBA 2K27,F2,"6+ fark + F1 2,30–2,50",24,3,15,3,9,0
+K0798,NBA 2K27,F2,"6+ fark + F1 ≥2,50",6,0,3,0,3,0
+K0799,NBA 2K27,F2,"6+ fark + F1 <2,10",58,19,33,13,25,6
+K0800,NBA 2K27,F2,"6+ fark + F1 ≥2,10",86,23,55,17,31,6
+K0801,NBA 2K27,F2,"6+ fark + F1 <2,30",114,39,70,27,44,12
+K0802,NBA 2K27,F2,"6+ fark + F1 ≥2,30",30,3,18,3,12,0
+K0803,NBA 2K27,F2,6+ fark + F2 aşağıda,72,20,45,15,27,5
+K0804,NBA 2K27,F2,6+ fark + F2 yukarıda,72,22,43,15,29,7
+K0805,NBA 2K27,F2,6+ fark + Favori sabit,89,26,38,14,51,12
+K0806,NBA 2K27,F2,6+ fark + Favori değişti,11,3,6,3,5,0
+K0807,NBA 2K27,F2,6+ fark + Önceki fiyat düştü,71,23,31,12,40,11
+K0808,NBA 2K27,F2,6+ fark + Önceki fiyat düşmedi,29,6,13,5,16,1
+K0809,NBA 2K27,F2,6+ fark + Son favori korundu,89,25,37,13,52,12
+K0810,NBA 2K27,F2,6+ fark + Son favori değişti,11,4,7,4,4,0
+K0811,NBA 2K27,F2,"0–10 fark + F1 1,85–2,10",17,7,7,4,10,3
+K0812,NBA 2K27,F2,"0–10 fark + F1 2,10–2,30",34,13,19,8,15,5
+K0813,NBA 2K27,F2,"0–10 fark + F1 2,30–2,50",26,8,17,5,9,3
+K0814,NBA 2K27,F2,"0–10 fark + F1 ≥2,50",13,3,8,1,5,2
+K0815,NBA 2K27,F2,"0–10 fark + F1 <2,10",21,7,7,4,14,3
+K0816,NBA 2K27,F2,"0–10 fark + F1 ≥2,10",73,24,44,14,29,10
+K0817,NBA 2K27,F2,"0–10 fark + F1 <2,30",55,20,26,12,29,8
+K0818,NBA 2K27,F2,"0–10 fark + F1 ≥2,30",39,11,25,6,14,5
+K0819,NBA 2K27,F2,0–10 fark + F2 aşağıda,57,17,34,11,23,6
+K0820,NBA 2K27,F2,0–10 fark + F2 yukarıda,37,14,17,7,20,7
+K0821,NBA 2K27,F2,0–10 fark + Favori sabit,57,18,17,6,40,12
+K0822,NBA 2K27,F2,0–10 fark + Favori değişti,7,3,4,2,3,1
+K0823,NBA 2K27,F2,0–10 fark + Önceki fiyat düştü,44,16,14,6,30,10
+K0824,NBA 2K27,F2,0–10 fark + Önceki fiyat düşmedi,20,5,7,2,13,3
+K0825,NBA 2K27,F2,0–10 fark + Son favori korundu,58,21,20,8,38,13
+K0826,NBA 2K27,F2,0–10 fark + Son favori değişti,6,0,1,0,5,0
+K0827,NBA 2K27,F2,"11+ fark + F1 1,85–2,10",39,11,24,9,15,2
+K0828,NBA 2K27,F2,"11+ fark + F1 2,10–2,30",35,13,23,9,12,4
+K0829,NBA 2K27,F2,"11+ fark + F1 2,30–2,50",15,2,8,2,7,0
+K0830,NBA 2K27,F2,"11+ fark + F1 ≥2,50",3,0,1,0,2,0
+K0831,NBA 2K27,F2,"11+ fark + F1 <2,10",47,13,28,10,19,3
+K0832,NBA 2K27,F2,"11+ fark + F1 ≥2,10",53,15,32,11,21,4
+K0833,NBA 2K27,F2,"11+ fark + F1 <2,30",82,26,51,19,31,7
+K0834,NBA 2K27,F2,"11+ fark + F1 ≥2,30",18,2,9,2,9,0
+K0835,NBA 2K27,F2,11+ fark + F2 aşağıda,46,12,27,9,19,3
+K0836,NBA 2K27,F2,11+ fark + F2 yukarıda,54,16,33,12,21,4
+K0837,NBA 2K27,F2,11+ fark + Favori sabit,61,17,26,10,35,7
+K0838,NBA 2K27,F2,11+ fark + Favori değişti,10,3,5,3,5,0
+K0839,NBA 2K27,F2,11+ fark + Önceki fiyat düştü,47,14,20,8,27,6
+K0840,NBA 2K27,F2,11+ fark + Önceki fiyat düşmedi,24,6,11,5,13,1
+K0841,NBA 2K27,F2,11+ fark + Son favori korundu,63,16,25,9,38,7
+K0842,NBA 2K27,F2,11+ fark + Son favori değişti,8,4,6,4,2,0
+K0843,NBA 2K27,F2,"F1 <1,85 + Favori sabit",10,1,2,0,8,1
+K0844,NBA 2K27,F2,"F1 <1,85 + Önceki fiyat düştü",8,1,2,0,6,1
+K0845,NBA 2K27,F2,"F1 <1,85 + Önceki fiyat düşmedi",2,0,0,0,2,0
+K0846,NBA 2K27,F2,"F1 1,85–2,10 + F2 aşağıda",21,7,12,5,9,2
+K0847,NBA 2K27,F2,"F1 1,85–2,10 + F2 yukarıda",35,11,19,8,16,3
+K0848,NBA 2K27,F2,"F1 1,85–2,10 + Favori sabit",35,13,12,8,23,5
+K0849,NBA 2K27,F2,"F1 1,85–2,10 + Favori değişti",5,2,3,2,2,0
+K0850,NBA 2K27,F2,"F1 1,85–2,10 + Önceki fiyat düştü",30,12,10,8,20,4
+K0851,NBA 2K27,F2,"F1 1,85–2,10 + Önceki fiyat düşmedi",10,3,5,2,5,1
+K0852,NBA 2K27,F2,"F1 1,85–2,10 + Son favori korundu",38,13,13,8,25,5
+K0853,NBA 2K27,F2,"F1 1,85–2,10 + Son favori değişti",2,2,2,2,0,0
+K0854,NBA 2K27,F2,"F1 2,10–2,30 + F2 aşağıda",36,12,24,9,12,3
+K0855,NBA 2K27,F2,"F1 2,10–2,30 + F2 yukarıda",33,14,18,8,15,6
+K0856,NBA 2K27,F2,"F1 2,10–2,30 + Favori sabit",43,14,17,5,26,9
+K0857,NBA 2K27,F2,"F1 2,10–2,30 + Favori değişti",5,3,4,3,1,0
+K0858,NBA 2K27,F2,"F1 2,10–2,30 + Önceki fiyat düştü",36,13,14,4,22,9
+K0859,NBA 2K27,F2,"F1 2,10–2,30 + Önceki fiyat düşmedi",12,4,7,4,5,0
+K0860,NBA 2K27,F2,"F1 2,10–2,30 + Son favori korundu",42,15,18,6,24,9
+K0861,NBA 2K27,F2,"F1 2,10–2,30 + Son favori değişti",6,2,3,2,3,0
+K0862,NBA 2K27,F2,"F1 2,30–2,50 + F2 aşağıda",24,7,15,5,9,2
+K0863,NBA 2K27,F2,"F1 2,30–2,50 + F2 yukarıda",17,3,10,2,7,1
+K0864,NBA 2K27,F2,"F1 2,30–2,50 + Favori sabit",21,5,9,3,12,2
+K0865,NBA 2K27,F2,"F1 2,30–2,50 + Favori değişti",4,1,0,0,4,1
+K0866,NBA 2K27,F2,"F1 2,30–2,50 + Önceki fiyat düştü",12,2,7,2,5,0
+K0867,NBA 2K27,F2,"F1 2,30–2,50 + Önceki fiyat düşmedi",13,4,2,1,11,3
+K0868,NBA 2K27,F2,"F1 2,30–2,50 + Son favori korundu",21,6,9,3,12,3
+K0869,NBA 2K27,F2,"F1 2,30–2,50 + Son favori değişti",4,0,0,0,4,0
+K0870,NBA 2K27,F2,"F1 ≥2,50 + F2 aşağıda",10,1,6,0,4,1
+K0871,NBA 2K27,F2,"F1 ≥2,50 + F2 yukarıda",6,2,3,1,3,1
+K0872,NBA 2K27,F2,"F1 ≥2,50 + Favori sabit",9,2,3,0,6,2
+K0873,NBA 2K27,F2,"F1 ≥2,50 + Favori değişti",3,0,2,0,1,0
+K0874,NBA 2K27,F2,"F1 ≥2,50 + Önceki fiyat düştü",5,2,1,0,4,2
+K0875,NBA 2K27,F2,"F1 ≥2,50 + Önceki fiyat düşmedi",7,0,4,0,3,0
+K0876,NBA 2K27,F2,"F1 ≥2,50 + Son favori korundu",10,2,3,0,7,2
+K0877,NBA 2K27,F2,"F1 ≥2,50 + Son favori değişti",2,0,2,0,0,0
+K0878,NBA 2K27,F2,"F1 <2,10 + F2 aşağıda",33,9,16,6,17,3
+K0879,NBA 2K27,F2,"F1 <2,10 + Favori sabit",45,14,14,8,31,6
+K0880,NBA 2K27,F2,"F1 <2,10 + Önceki fiyat düştü",38,13,12,8,26,5
+K0881,NBA 2K27,F2,"F1 <2,10 + Önceki fiyat düşmedi",12,3,5,2,7,1
+K0882,NBA 2K27,F2,"F1 <2,10 + Son favori korundu",48,14,15,8,33,6
+K0883,NBA 2K27,F2,"F1 ≥2,10 + F2 aşağıda",70,20,45,14,25,6
+K0884,NBA 2K27,F2,"F1 ≥2,10 + F2 yukarıda",56,19,31,11,25,8
+K0885,NBA 2K27,F2,"F1 ≥2,10 + Favori sabit",73,21,29,8,44,13
+K0886,NBA 2K27,F2,"F1 ≥2,10 + Favori değişti",12,4,6,3,6,1
+K0887,NBA 2K27,F2,"F1 ≥2,10 + Önceki fiyat düştü",53,17,22,6,31,11
+K0888,NBA 2K27,F2,"F1 ≥2,10 + Önceki fiyat düşmedi",32,8,13,5,19,3
+K0889,NBA 2K27,F2,"F1 ≥2,10 + Son favori korundu",73,23,30,9,43,14
+K0890,NBA 2K27,F2,"F1 ≥2,10 + Son favori değişti",12,2,5,2,7,0
+K0891,NBA 2K27,F2,"F1 <2,30 + F2 aşağıda",69,21,40,15,29,6
+K0892,NBA 2K27,F2,"F1 <2,30 + F2 yukarıda",68,25,37,16,31,9
+K0893,NBA 2K27,F2,"F1 <2,30 + Favori sabit",88,28,31,13,57,15
+K0894,NBA 2K27,F2,"F1 <2,30 + Favori değişti",10,5,7,5,3,0
+K0895,NBA 2K27,F2,"F1 <2,30 + Önceki fiyat düştü",74,26,26,12,48,14
+K0896,NBA 2K27,F2,"F1 <2,30 + Önceki fiyat düşmedi",24,7,12,6,12,1
+K0897,NBA 2K27,F2,"F1 <2,30 + Son favori korundu",90,29,33,14,57,15
+K0898,NBA 2K27,F2,"F1 <2,30 + Son favori değişti",8,4,5,4,3,0
+K0899,NBA 2K27,F2,"F1 ≥2,30 + F2 aşağıda",34,8,21,5,13,3
+K0900,NBA 2K27,F2,"F1 ≥2,30 + F2 yukarıda",23,5,13,3,10,2
+K0901,NBA 2K27,F2,"F1 ≥2,30 + Favori sabit",30,7,12,3,18,4
+K0902,NBA 2K27,F2,"F1 ≥2,30 + Favori değişti",7,1,2,0,5,1
+K0903,NBA 2K27,F2,"F1 ≥2,30 + Önceki fiyat düştü",17,4,8,2,9,2
+K0904,NBA 2K27,F2,"F1 ≥2,30 + Önceki fiyat düşmedi",20,4,6,1,14,3
+K0905,NBA 2K27,F2,"F1 ≥2,30 + Son favori korundu",31,8,12,3,19,5
+K0906,NBA 2K27,F2,"F1 ≥2,30 + Son favori değişti",6,0,2,0,4,0
+K0907,NBA 2K27,F2,F2 aşağıda + Favori sabit,66,16,26,8,40,8
+K0908,NBA 2K27,F2,F2 aşağıda + Favori değişti,9,5,7,4,2,1
+K0909,NBA 2K27,F2,F2 aşağıda + Önceki fiyat düştü,54,14,22,7,32,7
+K0910,NBA 2K27,F2,F2 aşağıda + Önceki fiyat düşmedi,21,7,11,5,10,2
+K0911,NBA 2K27,F2,F2 aşağıda + Son favori korundu,71,20,30,11,41,9
+K0912,NBA 2K27,F2,F2 aşağıda + Son favori değişti,4,1,3,1,1,0
+K0913,NBA 2K27,F2,F2 yukarıda + Favori sabit,52,19,17,8,35,11
+K0914,NBA 2K27,F2,F2 yukarıda + Favori değişti,8,1,2,1,6,0
+K0915,NBA 2K27,F2,F2 yukarıda + Önceki fiyat düştü,37,16,12,7,25,9
+K0916,NBA 2K27,F2,F2 yukarıda + Önceki fiyat düşmedi,23,4,7,2,16,2
+K0917,NBA 2K27,F2,F2 yukarıda + Son favori korundu,50,17,15,6,35,11
+K0918,NBA 2K27,F2,F2 yukarıda + Son favori değişti,10,3,4,3,6,0
+K0919,EuroLeague,F1,Tümü,132,62,41,21,91,41
+K0920,EuroLeague,F1,0–5 fark,35,12,9,4,26,8
+K0921,EuroLeague,F1,6–10 fark,29,14,8,4,21,10
+K0922,EuroLeague,F1,11–15 fark,23,14,9,5,14,9
+K0923,EuroLeague,F1,16+ fark,45,22,15,8,30,14
+K0924,EuroLeague,F1,6–15 fark,52,28,17,9,35,19
+K0925,EuroLeague,F1,6+ fark,97,50,32,17,65,33
+K0926,EuroLeague,F1,0–10 fark,64,26,17,8,47,18
+K0927,EuroLeague,F1,11+ fark,68,36,24,13,44,23
+K0928,EuroLeague,F1,"F1 <1,85",23,11,6,3,17,8
+K0929,EuroLeague,F1,"F1 1,85–2,10",65,32,21,10,44,22
+K0930,EuroLeague,F1,"F1 2,10–2,30",32,13,11,7,21,6
+K0931,EuroLeague,F1,"F1 2,30–2,50",11,5,3,1,8,4
+K0932,EuroLeague,F1,"F1 ≥2,50",1,1,0,0,1,1
+K0933,EuroLeague,F1,"F1 <2,10",88,43,27,13,61,30
+K0934,EuroLeague,F1,"F1 ≥2,10",44,19,14,8,30,11
+K0935,EuroLeague,F1,"F1 <2,30",120,56,38,20,82,36
+K0936,EuroLeague,F1,"F1 ≥2,30",12,6,3,1,9,5
+K0937,EuroLeague,F1,F2 aşağıda,63,31,23,13,40,18
+K0938,EuroLeague,F1,F2 yukarıda,69,31,18,8,51,23
+K0939,EuroLeague,F1,Favori sabit,83,40,8,5,75,35
+K0940,EuroLeague,F1,Favori değişti,18,8,2,2,16,6
+K0941,EuroLeague,F1,Önceki fiyat düştü,64,35,7,5,57,30
+K0942,EuroLeague,F1,Önceki fiyat düşmedi,37,13,3,2,34,11
+K0943,EuroLeague,F1,Son favori korundu,91,43,9,6,82,37
+K0944,EuroLeague,F1,Son favori değişti,10,5,1,1,9,4
+K0945,EuroLeague,F1,"0–5 fark + F1 <1,85",1,1,1,1,0,0
+K0946,EuroLeague,F1,"0–5 fark + F1 1,85–2,10",13,6,4,2,9,4
+K0947,EuroLeague,F1,"0–5 fark + F1 2,10–2,30",15,3,3,1,12,2
+K0948,EuroLeague,F1,"0–5 fark + F1 2,30–2,50",5,1,1,0,4,1
+K0949,EuroLeague,F1,"0–5 fark + F1 <2,10",14,7,5,3,9,4
+K0950,EuroLeague,F1,"0–5 fark + F1 ≥2,10",21,5,4,1,17,4
+K0951,EuroLeague,F1,"0–5 fark + F1 <2,30",29,10,8,4,21,6
+K0952,EuroLeague,F1,"0–5 fark + F1 ≥2,30",6,2,1,0,5,2
+K0953,EuroLeague,F1,0–5 fark + F2 aşağıda,17,6,6,2,11,4
+K0954,EuroLeague,F1,0–5 fark + F2 yukarıda,18,6,3,2,15,4
+K0955,EuroLeague,F1,0–5 fark + Favori sabit,23,9,1,1,22,8
+K0956,EuroLeague,F1,0–5 fark + Favori değişti,4,0,0,0,4,0
+K0957,EuroLeague,F1,0–5 fark + Önceki fiyat düştü,15,7,1,1,14,6
+K0958,EuroLeague,F1,0–5 fark + Önceki fiyat düşmedi,12,2,0,0,12,2
+K0959,EuroLeague,F1,0–5 fark + Son favori korundu,23,7,1,1,22,6
+K0960,EuroLeague,F1,0–5 fark + Son favori değişti,4,2,0,0,4,2
+K0961,EuroLeague,F1,"6–10 fark + F1 <1,85",1,1,0,0,1,1
+K0962,EuroLeague,F1,"6–10 fark + F1 1,85–2,10",18,7,5,1,13,6
+K0963,EuroLeague,F1,"6–10 fark + F1 2,10–2,30",6,3,2,2,4,1
+K0964,EuroLeague,F1,"6–10 fark + F1 2,30–2,50",4,3,1,1,3,2
+K0965,EuroLeague,F1,"6–10 fark + F1 <2,10",19,8,5,1,14,7
+K0966,EuroLeague,F1,"6–10 fark + F1 ≥2,10",10,6,3,3,7,3
+K0967,EuroLeague,F1,"6–10 fark + F1 <2,30",25,11,7,3,18,8
+K0968,EuroLeague,F1,6–10 fark + F2 aşağıda,18,8,7,4,11,4
+K0969,EuroLeague,F1,6–10 fark + F2 yukarıda,11,6,1,0,10,6
+K0970,EuroLeague,F1,6–10 fark + Favori sabit,21,11,2,1,19,10
+K0971,EuroLeague,F1,6–10 fark + Favori değişti,3,1,1,1,2,0
+K0972,EuroLeague,F1,6–10 fark + Önceki fiyat düştü,17,10,2,1,15,9
+K0973,EuroLeague,F1,6–10 fark + Önceki fiyat düşmedi,7,2,1,1,6,1
+K0974,EuroLeague,F1,6–10 fark + Son favori korundu,23,12,3,2,20,10
+K0975,EuroLeague,F1,6–10 fark + Son favori değişti,1,0,0,0,1,0
+K0976,EuroLeague,F1,"11–15 fark + F1 <1,85",2,1,1,0,1,1
+K0977,EuroLeague,F1,"11–15 fark + F1 1,85–2,10",11,7,4,3,7,4
+K0978,EuroLeague,F1,"11–15 fark + F1 2,10–2,30",8,5,3,2,5,3
+K0979,EuroLeague,F1,"11–15 fark + F1 2,30–2,50",2,1,1,0,1,1
+K0980,EuroLeague,F1,"11–15 fark + F1 <2,10",13,8,5,3,8,5
+K0981,EuroLeague,F1,"11–15 fark + F1 ≥2,10",10,6,4,2,6,4
+K0982,EuroLeague,F1,"11–15 fark + F1 <2,30",21,13,8,5,13,8
+K0983,EuroLeague,F1,11–15 fark + F2 aşağıda,8,6,3,3,5,3
+K0984,EuroLeague,F1,11–15 fark + F2 yukarıda,15,8,6,2,9,6
+K0985,EuroLeague,F1,11–15 fark + Favori sabit,10,5,1,0,9,5
+K0986,EuroLeague,F1,11–15 fark + Favori değişti,6,5,1,1,5,4
+K0987,EuroLeague,F1,11–15 fark + Son favori korundu,12,7,1,0,11,7
+K0988,EuroLeague,F1,11–15 fark + Son favori değişti,4,3,1,1,3,2
+K0989,EuroLeague,F1,"16+ fark + F1 <1,85",19,8,4,2,15,6
+K0990,EuroLeague,F1,"16+ fark + F1 1,85–2,10",23,12,8,4,15,8
+K0991,EuroLeague,F1,"16+ fark + F1 2,10–2,30",3,2,3,2,0,0
+K0992,EuroLeague,F1,"16+ fark + F1 <2,10",42,20,12,6,30,14
+K0993,EuroLeague,F1,16+ fark + F2 aşağıda,20,11,7,4,13,7
+K0994,EuroLeague,F1,16+ fark + F2 yukarıda,25,11,8,4,17,7
+K0995,EuroLeague,F1,16+ fark + Favori sabit,29,15,4,3,25,12
+K0996,EuroLeague,F1,16+ fark + Favori değişti,5,2,0,0,5,2
+K0997,EuroLeague,F1,16+ fark + Önceki fiyat düştü,22,13,3,3,19,10
+K0998,EuroLeague,F1,16+ fark + Önceki fiyat düşmedi,12,4,1,0,11,4
+K0999,EuroLeague,F1,16+ fark + Son favori korundu,33,17,4,3,29,14
+K1000,EuroLeague,F1,16+ fark + Son favori değişti,1,0,0,0,1,0
+K1001,EuroLeague,F1,"6–15 fark + F1 <1,85",3,2,1,0,2,2
+K1002,EuroLeague,F1,"6–15 fark + F1 1,85–2,10",29,14,9,4,20,10
+K1003,EuroLeague,F1,"6–15 fark + F1 2,10–2,30",14,8,5,4,9,4
+K1004,EuroLeague,F1,"6–15 fark + F1 2,30–2,50",6,4,2,1,4,3
+K1005,EuroLeague,F1,"6–15 fark + F1 <2,10",32,16,10,4,22,12
+K1006,EuroLeague,F1,"6–15 fark + F1 ≥2,10",20,12,7,5,13,7
+K1007,EuroLeague,F1,"6–15 fark + F1 <2,30",46,24,15,8,31,16
+K1008,EuroLeague,F1,6–15 fark + F2 aşağıda,26,14,10,7,16,7
+K1009,EuroLeague,F1,6–15 fark + F2 yukarıda,26,14,7,2,19,12
+K1010,EuroLeague,F1,6–15 fark + Favori sabit,31,16,3,1,28,15
+K1011,EuroLeague,F1,6–15 fark + Favori değişti,9,6,2,2,7,4
+K1012,EuroLeague,F1,6–15 fark + Önceki fiyat düştü,27,15,3,1,24,14
+K1013,EuroLeague,F1,6–15 fark + Önceki fiyat düşmedi,13,7,2,2,11,5
+K1014,EuroLeague,F1,6–15 fark + Son favori korundu,35,19,4,2,31,17
+K1015,EuroLeague,F1,6–15 fark + Son favori değişti,5,3,1,1,4,2
+K1016,EuroLeague,F1,"6+ fark + F1 <1,85",22,10,5,2,17,8
+K1017,EuroLeague,F1,"6+ fark + F1 1,85–2,10",52,26,17,8,35,18
+K1018,EuroLeague,F1,"6+ fark + F1 2,10–2,30",17,10,8,6,9,4
+K1019,EuroLeague,F1,"6+ fark + F1 <2,10",74,36,22,10,52,26
+K1020,EuroLeague,F1,"6+ fark + F1 ≥2,10",23,14,10,7,13,7
+K1021,EuroLeague,F1,"6+ fark + F1 <2,30",91,46,30,16,61,30
+K1022,EuroLeague,F1,6+ fark + F2 aşağıda,46,25,17,11,29,14
+K1023,EuroLeague,F1,6+ fark + F2 yukarıda,51,25,15,6,36,19
+K1024,EuroLeague,F1,6+ fark + Favori sabit,60,31,7,4,53,27
+K1025,EuroLeague,F1,6+ fark + Favori değişti,14,8,2,2,12,6
+K1026,EuroLeague,F1,6+ fark + Önceki fiyat düştü,49,28,6,4,43,24
+K1027,EuroLeague,F1,6+ fark + Önceki fiyat düşmedi,25,11,3,2,22,9
+K1028,EuroLeague,F1,6+ fark + Son favori korundu,68,36,8,5,60,31
+K1029,EuroLeague,F1,6+ fark + Son favori değişti,6,3,1,1,5,2
+K1030,EuroLeague,F1,"0–10 fark + F1 <1,85",2,2,1,1,1,1
+K1031,EuroLeague,F1,"0–10 fark + F1 1,85–2,10",31,13,9,3,22,10
+K1032,EuroLeague,F1,"0–10 fark + F1 2,10–2,30",21,6,5,3,16,3
+K1033,EuroLeague,F1,"0–10 fark + F1 2,30–2,50",9,4,2,1,7,3
+K1034,EuroLeague,F1,"0–10 fark + F1 <2,10",33,15,10,4,23,11
+K1035,EuroLeague,F1,"0–10 fark + F1 ≥2,10",31,11,7,4,24,7
+K1036,EuroLeague,F1,"0–10 fark + F1 <2,30",54,21,15,7,39,14
+K1037,EuroLeague,F1,"0–10 fark + F1 ≥2,30",10,5,2,1,8,4
+K1038,EuroLeague,F1,0–10 fark + F2 aşağıda,35,14,13,6,22,8
+K1039,EuroLeague,F1,0–10 fark + F2 yukarıda,29,12,4,2,25,10
+K1040,EuroLeague,F1,0–10 fark + Favori sabit,44,20,3,2,41,18
+K1041,EuroLeague,F1,0–10 fark + Favori değişti,7,1,1,1,6,0
+K1042,EuroLeague,F1,0–10 fark + Önceki fiyat düştü,32,17,3,2,29,15
+K1043,EuroLeague,F1,0–10 fark + Önceki fiyat düşmedi,19,4,1,1,18,3
+K1044,EuroLeague,F1,0–10 fark + Son favori korundu,46,19,4,3,42,16
+K1045,EuroLeague,F1,0–10 fark + Son favori değişti,5,2,0,0,5,2
+K1046,EuroLeague,F1,"11+ fark + F1 <1,85",21,9,5,2,16,7
+K1047,EuroLeague,F1,"11+ fark + F1 1,85–2,10",34,19,12,7,22,12
+K1048,EuroLeague,F1,"11+ fark + F1 2,10–2,30",11,7,6,4,5,3
+K1049,EuroLeague,F1,"11+ fark + F1 <2,10",55,28,17,9,38,19
+K1050,EuroLeague,F1,"11+ fark + F1 ≥2,10",13,8,7,4,6,4
+K1051,EuroLeague,F1,"11+ fark + F1 <2,30",66,35,23,13,43,22
+K1052,EuroLeague,F1,11+ fark + F2 aşağıda,28,17,10,7,18,10
+K1053,EuroLeague,F1,11+ fark + F2 yukarıda,40,19,14,6,26,13
+K1054,EuroLeague,F1,11+ fark + Favori sabit,39,20,5,3,34,17
+K1055,EuroLeague,F1,11+ fark + Favori değişti,11,7,1,1,10,6
+K1056,EuroLeague,F1,11+ fark + Önceki fiyat düştü,32,18,4,3,28,15
+K1057,EuroLeague,F1,11+ fark + Önceki fiyat düşmedi,18,9,2,1,16,8
+K1058,EuroLeague,F1,11+ fark + Son favori korundu,45,24,5,3,40,21
+K1059,EuroLeague,F1,11+ fark + Son favori değişti,5,3,1,1,4,2
+K1060,EuroLeague,F1,"F1 <1,85 + F2 aşağıda",10,4,2,1,8,3
+K1061,EuroLeague,F1,"F1 <1,85 + F2 yukarıda",13,7,4,2,9,5
+K1062,EuroLeague,F1,"F1 <1,85 + Favori sabit",16,8,1,1,15,7
+K1063,EuroLeague,F1,"F1 <1,85 + Favori değişti",2,1,0,0,2,1
+K1064,EuroLeague,F1,"F1 <1,85 + Önceki fiyat düştü",15,8,1,1,14,7
+K1065,EuroLeague,F1,"F1 <1,85 + Önceki fiyat düşmedi",3,1,0,0,3,1
+K1066,EuroLeague,F1,"F1 <1,85 + Son favori korundu",17,9,1,1,16,8
+K1067,EuroLeague,F1,"F1 1,85–2,10 + F2 aşağıda",32,19,12,6,20,13
+K1068,EuroLeague,F1,"F1 1,85–2,10 + F2 yukarıda",33,13,9,4,24,9
+K1069,EuroLeague,F1,"F1 1,85–2,10 + Favori sabit",41,20,5,2,36,18
+K1070,EuroLeague,F1,"F1 1,85–2,10 + Favori değişti",8,4,0,0,8,4
+K1071,EuroLeague,F1,"F1 1,85–2,10 + Önceki fiyat düştü",30,17,4,2,26,15
+K1072,EuroLeague,F1,"F1 1,85–2,10 + Önceki fiyat düşmedi",19,7,1,0,18,7
+K1073,EuroLeague,F1,"F1 1,85–2,10 + Son favori korundu",49,24,5,2,44,22
+K1074,EuroLeague,F1,"F1 2,10–2,30 + F2 aşağıda",15,6,7,5,8,1
+K1075,EuroLeague,F1,"F1 2,10–2,30 + F2 yukarıda",17,7,4,2,13,5
+K1076,EuroLeague,F1,"F1 2,10–2,30 + Favori sabit",17,6,1,1,16,5
+K1077,EuroLeague,F1,"F1 2,10–2,30 + Favori değişti",7,3,2,2,5,1
+K1078,EuroLeague,F1,"F1 2,10–2,30 + Önceki fiyat düştü",13,5,1,1,12,4
+K1079,EuroLeague,F1,"F1 2,10–2,30 + Önceki fiyat düşmedi",11,4,2,2,9,2
+K1080,EuroLeague,F1,"F1 2,10–2,30 + Son favori korundu",17,5,2,2,15,3
+K1081,EuroLeague,F1,"F1 2,10–2,30 + Son favori değişti",7,4,1,1,6,3
+K1082,EuroLeague,F1,"F1 2,30–2,50 + F2 aşağıda",6,2,2,1,4,1
+K1083,EuroLeague,F1,"F1 2,30–2,50 + F2 yukarıda",5,3,1,0,4,3
+K1084,EuroLeague,F1,"F1 2,30–2,50 + Favori sabit",8,5,1,1,7,4
+K1085,EuroLeague,F1,"F1 2,30–2,50 + Favori değişti",1,0,0,0,1,0
+K1086,EuroLeague,F1,"F1 2,30–2,50 + Önceki fiyat düştü",5,4,1,1,4,3
+K1087,EuroLeague,F1,"F1 2,30–2,50 + Önceki fiyat düşmedi",4,1,0,0,4,1
+K1088,EuroLeague,F1,"F1 2,30–2,50 + Son favori korundu",7,4,1,1,6,3
+K1089,EuroLeague,F1,"F1 2,30–2,50 + Son favori değişti",2,1,0,0,2,1
+K1090,EuroLeague,F1,"F1 <2,10 + F2 aşağıda",42,23,14,7,28,16
+K1091,EuroLeague,F1,"F1 <2,10 + F2 yukarıda",46,20,13,6,33,14
+K1092,EuroLeague,F1,"F1 <2,10 + Favori sabit",57,28,6,3,51,25
+K1093,EuroLeague,F1,"F1 <2,10 + Favori değişti",10,5,0,0,10,5
+K1094,EuroLeague,F1,"F1 <2,10 + Önceki fiyat düştü",45,25,5,3,40,22
+K1095,EuroLeague,F1,"F1 <2,10 + Önceki fiyat düşmedi",22,8,1,0,21,8
+K1096,EuroLeague,F1,"F1 <2,10 + Son favori korundu",66,33,6,3,60,30
+K1097,EuroLeague,F1,"F1 ≥2,10 + F2 aşağıda",21,8,9,6,12,2
+K1098,EuroLeague,F1,"F1 ≥2,10 + F2 yukarıda",23,11,5,2,18,9
+K1099,EuroLeague,F1,"F1 ≥2,10 + Favori sabit",26,12,2,2,24,10
+K1100,EuroLeague,F1,"F1 ≥2,10 + Favori değişti",8,3,2,2,6,1
+K1101,EuroLeague,F1,"F1 ≥2,10 + Önceki fiyat düştü",19,10,2,2,17,8
+K1102,EuroLeague,F1,"F1 ≥2,10 + Önceki fiyat düşmedi",15,5,2,2,13,3
+K1103,EuroLeague,F1,"F1 ≥2,10 + Son favori korundu",25,10,3,3,22,7
+K1104,EuroLeague,F1,"F1 ≥2,10 + Son favori değişti",9,5,1,1,8,4
+K1105,EuroLeague,F1,"F1 <2,30 + F2 aşağıda",57,29,21,12,36,17
+K1106,EuroLeague,F1,"F1 <2,30 + F2 yukarıda",63,27,17,8,46,19
+K1107,EuroLeague,F1,"F1 <2,30 + Favori sabit",74,34,7,4,67,30
+K1108,EuroLeague,F1,"F1 <2,30 + Favori değişti",17,8,2,2,15,6
+K1109,EuroLeague,F1,"F1 <2,30 + Önceki fiyat düştü",58,30,6,4,52,26
+K1110,EuroLeague,F1,"F1 <2,30 + Önceki fiyat düşmedi",33,12,3,2,30,10
+K1111,EuroLeague,F1,"F1 <2,30 + Son favori korundu",83,38,8,5,75,33
+K1112,EuroLeague,F1,"F1 <2,30 + Son favori değişti",8,4,1,1,7,3
+K1113,EuroLeague,F1,"F1 ≥2,30 + F2 yukarıda",6,4,1,0,5,4
+K1114,EuroLeague,F1,"F1 ≥2,30 + Favori sabit",9,6,1,1,8,5
+K1115,EuroLeague,F1,"F1 ≥2,30 + Önceki fiyat düştü",6,5,1,1,5,4
+K1116,EuroLeague,F1,"F1 ≥2,30 + Son favori korundu",8,5,1,1,7,4
+K1117,EuroLeague,F1,F2 aşağıda + Favori sabit,41,19,4,3,37,16
+K1118,EuroLeague,F1,F2 aşağıda + Favori değişti,5,4,2,2,3,2
+K1119,EuroLeague,F1,F2 aşağıda + Önceki fiyat düştü,34,17,4,3,30,14
+K1120,EuroLeague,F1,F2 aşağıda + Önceki fiyat düşmedi,12,6,2,2,10,4
+K1121,EuroLeague,F1,F2 aşağıda + Son favori korundu,45,22,5,4,40,18
+K1122,EuroLeague,F1,F2 aşağıda + Son favori değişti,1,1,1,1,0,0
+K1123,EuroLeague,F1,F2 yukarıda + Favori sabit,42,21,4,2,38,19
+K1124,EuroLeague,F1,F2 yukarıda + Favori değişti,13,4,0,0,13,4
+K1125,EuroLeague,F1,F2 yukarıda + Önceki fiyat düştü,30,18,3,2,27,16
+K1126,EuroLeague,F1,F2 yukarıda + Önceki fiyat düşmedi,25,7,1,0,24,7
+K1127,EuroLeague,F1,F2 yukarıda + Son favori korundu,46,21,4,2,42,19
+K1128,EuroLeague,F1,F2 yukarıda + Son favori değişti,9,4,0,0,9,4
+K1129,EuroLeague,F2,Tümü,136,40,37,9,99,31
+K1130,EuroLeague,F2,0–5 fark,35,11,8,1,27,10
+K1131,EuroLeague,F2,6–10 fark,34,13,10,3,24,10
+K1132,EuroLeague,F2,11–15 fark,24,4,8,2,16,2
+K1133,EuroLeague,F2,16+ fark,43,12,11,3,32,9
+K1134,EuroLeague,F2,6–15 fark,58,17,18,5,40,12
+K1135,EuroLeague,F2,6+ fark,101,29,29,8,72,21
+K1136,EuroLeague,F2,0–10 fark,69,24,18,4,51,20
+K1137,EuroLeague,F2,11+ fark,67,16,19,5,48,11
+K1138,EuroLeague,F2,"F1 <1,85",39,13,11,2,28,11
+K1139,EuroLeague,F2,"F1 1,85–2,10",59,17,15,6,44,11
+K1140,EuroLeague,F2,"F1 2,10–2,30",26,8,8,1,18,7
+K1141,EuroLeague,F2,"F1 2,30–2,50",11,2,3,0,8,2
+K1142,EuroLeague,F2,"F1 ≥2,50",1,0,0,0,1,0
+K1143,EuroLeague,F2,"F1 <2,10",98,30,26,8,72,22
+K1144,EuroLeague,F2,"F1 ≥2,10",38,10,11,1,27,9
+K1145,EuroLeague,F2,"F1 <2,30",124,38,34,9,90,29
+K1146,EuroLeague,F2,"F1 ≥2,30",12,2,3,0,9,2
+K1147,EuroLeague,F2,F2 aşağıda,58,13,20,3,38,10
+K1148,EuroLeague,F2,F2 yukarıda,78,27,17,6,61,21
+K1149,EuroLeague,F2,Favori sabit,91,27,8,2,83,25
+K1150,EuroLeague,F2,Favori değişti,16,5,1,0,15,5
+K1151,EuroLeague,F2,Önceki fiyat düştü,71,19,7,1,64,18
+K1152,EuroLeague,F2,Önceki fiyat düşmedi,36,13,2,1,34,12
+K1153,EuroLeague,F2,Son favori korundu,96,28,8,2,88,26
+K1154,EuroLeague,F2,Son favori değişti,11,4,1,0,10,4
+K1155,EuroLeague,F2,"0–5 fark + F1 <1,85",5,2,2,0,3,2
+K1156,EuroLeague,F2,"0–5 fark + F1 1,85–2,10",12,5,2,1,10,4
+K1157,EuroLeague,F2,"0–5 fark + F1 2,10–2,30",12,3,3,0,9,3
+K1158,EuroLeague,F2,"0–5 fark + F1 2,30–2,50",5,1,1,0,4,1
+K1159,EuroLeague,F2,"0–5 fark + F1 <2,10",17,7,4,1,13,6
+K1160,EuroLeague,F2,"0–5 fark + F1 ≥2,10",18,4,4,0,14,4
+K1161,EuroLeague,F2,"0–5 fark + F1 <2,30",29,10,7,1,22,9
+K1162,EuroLeague,F2,"0–5 fark + F1 ≥2,30",6,1,1,0,5,1
+K1163,EuroLeague,F2,0–5 fark + F2 aşağıda,17,4,5,1,12,3
+K1164,EuroLeague,F2,0–5 fark + F2 yukarıda,18,7,3,0,15,7
+K1165,EuroLeague,F2,0–5 fark + Favori sabit,24,7,1,0,23,7
+K1166,EuroLeague,F2,0–5 fark + Favori değişti,4,3,0,0,4,3
+K1167,EuroLeague,F2,0–5 fark + Önceki fiyat düştü,16,3,1,0,15,3
+K1168,EuroLeague,F2,0–5 fark + Önceki fiyat düşmedi,12,7,0,0,12,7
+K1169,EuroLeague,F2,0–5 fark + Son favori korundu,24,9,1,0,23,9
+K1170,EuroLeague,F2,0–5 fark + Son favori değişti,4,1,0,0,4,1
+K1171,EuroLeague,F2,"6–10 fark + F1 <1,85",10,4,4,1,6,3
+K1172,EuroLeague,F2,"6–10 fark + F1 1,85–2,10",16,5,5,2,11,3
+K1173,EuroLeague,F2,"6–10 fark + F1 2,10–2,30",4,3,0,0,4,3
+K1174,EuroLeague,F2,"6–10 fark + F1 2,30–2,50",4,1,1,0,3,1
+K1175,EuroLeague,F2,"6–10 fark + F1 <2,10",26,9,9,3,17,6
+K1176,EuroLeague,F2,"6–10 fark + F1 ≥2,10",8,4,1,0,7,4
+K1177,EuroLeague,F2,"6–10 fark + F1 <2,30",30,12,9,3,21,9
+K1178,EuroLeague,F2,6–10 fark + F2 aşağıda,19,6,9,2,10,4
+K1179,EuroLeague,F2,6–10 fark + F2 yukarıda,15,7,1,1,14,6
+K1180,EuroLeague,F2,6–10 fark + Favori sabit,25,9,2,0,23,9
+K1181,EuroLeague,F2,6–10 fark + Favori değişti,1,1,0,0,1,1
+K1182,EuroLeague,F2,6–10 fark + Önceki fiyat düştü,21,8,2,0,19,8
+K1183,EuroLeague,F2,6–10 fark + Önceki fiyat düşmedi,5,2,0,0,5,2
+K1184,EuroLeague,F2,"11–15 fark + F1 <1,85",5,0,1,0,4,0
+K1185,EuroLeague,F2,"11–15 fark + F1 1,85–2,10",10,2,4,1,6,1
+K1186,EuroLeague,F2,"11–15 fark + F1 2,10–2,30",7,2,2,1,5,1
+K1187,EuroLeague,F2,"11–15 fark + F1 2,30–2,50",2,0,1,0,1,0
+K1188,EuroLeague,F2,"11–15 fark + F1 <2,10",15,2,5,1,10,1
+K1189,EuroLeague,F2,"11–15 fark + F1 ≥2,10",9,2,3,1,6,1
+K1190,EuroLeague,F2,"11–15 fark + F1 <2,30",22,4,7,2,15,2
+K1191,EuroLeague,F2,11–15 fark + F2 aşağıda,7,0,3,0,4,0
+K1192,EuroLeague,F2,11–15 fark + F2 yukarıda,17,4,5,2,12,2
+K1193,EuroLeague,F2,11–15 fark + Favori sabit,13,2,2,1,11,1
+K1194,EuroLeague,F2,11–15 fark + Favori değişti,6,1,1,0,5,1
+K1195,EuroLeague,F2,11–15 fark + Önceki fiyat düştü,12,2,2,1,10,1
+K1196,EuroLeague,F2,11–15 fark + Önceki fiyat düşmedi,7,1,1,0,6,1
+K1197,EuroLeague,F2,11–15 fark + Son favori korundu,15,2,2,1,13,1
+K1198,EuroLeague,F2,11–15 fark + Son favori değişti,4,1,1,0,3,1
+K1199,EuroLeague,F2,"16+ fark + F1 <1,85",19,7,4,1,15,6
+K1200,EuroLeague,F2,"16+ fark + F1 1,85–2,10",21,5,4,2,17,3
+K1201,EuroLeague,F2,"16+ fark + F1 2,10–2,30",3,0,3,0,0,0
+K1202,EuroLeague,F2,"16+ fark + F1 <2,10",40,12,8,3,32,9
+K1203,EuroLeague,F2,16+ fark + F2 aşağıda,15,3,3,0,12,3
+K1204,EuroLeague,F2,16+ fark + F2 yukarıda,28,9,8,3,20,6
+K1205,EuroLeague,F2,16+ fark + Favori sabit,29,9,3,1,26,8
+K1206,EuroLeague,F2,16+ fark + Favori değişti,5,0,0,0,5,0
+K1207,EuroLeague,F2,16+ fark + Önceki fiyat düştü,22,6,2,0,20,6
+K1208,EuroLeague,F2,16+ fark + Önceki fiyat düşmedi,12,3,1,1,11,2
+K1209,EuroLeague,F2,16+ fark + Son favori korundu,32,8,3,1,29,7
+K1210,EuroLeague,F2,16+ fark + Son favori değişti,2,1,0,0,2,1
+K1211,EuroLeague,F2,"6–15 fark + F1 <1,85",15,4,5,1,10,3
+K1212,EuroLeague,F2,"6–15 fark + F1 1,85–2,10",26,7,9,3,17,4
+K1213,EuroLeague,F2,"6–15 fark + F1 2,10–2,30",11,5,2,1,9,4
+K1214,EuroLeague,F2,"6–15 fark + F1 2,30–2,50",6,1,2,0,4,1
+K1215,EuroLeague,F2,"6–15 fark + F1 <2,10",41,11,14,4,27,7
+K1216,EuroLeague,F2,"6–15 fark + F1 ≥2,10",17,6,4,1,13,5
+K1217,EuroLeague,F2,"6–15 fark + F1 <2,30",52,16,16,5,36,11
+K1218,EuroLeague,F2,6–15 fark + F2 aşağıda,26,6,12,2,14,4
+K1219,EuroLeague,F2,6–15 fark + F2 yukarıda,32,11,6,3,26,8
+K1220,EuroLeague,F2,6–15 fark + Favori sabit,38,11,4,1,34,10
+K1221,EuroLeague,F2,6–15 fark + Favori değişti,7,2,1,0,6,2
+K1222,EuroLeague,F2,6–15 fark + Önceki fiyat düştü,33,10,4,1,29,9
+K1223,EuroLeague,F2,6–15 fark + Önceki fiyat düşmedi,12,3,1,0,11,3
+K1224,EuroLeague,F2,6–15 fark + Son favori korundu,40,11,4,1,36,10
+K1225,EuroLeague,F2,6–15 fark + Son favori değişti,5,2,1,0,4,2
+K1226,EuroLeague,F2,"6+ fark + F1 <1,85",34,11,9,2,25,9
+K1227,EuroLeague,F2,"6+ fark + F1 1,85–2,10",47,12,13,5,34,7
+K1228,EuroLeague,F2,"6+ fark + F1 2,10–2,30",14,5,5,1,9,4
+K1229,EuroLeague,F2,"6+ fark + F1 <2,10",81,23,22,7,59,16
+K1230,EuroLeague,F2,"6+ fark + F1 ≥2,10",20,6,7,1,13,5
+K1231,EuroLeague,F2,"6+ fark + F1 <2,30",95,28,27,8,68,20
+K1232,EuroLeague,F2,6+ fark + F2 aşağıda,41,9,15,2,26,7
+K1233,EuroLeague,F2,6+ fark + F2 yukarıda,60,20,14,6,46,14
+K1234,EuroLeague,F2,6+ fark + Favori sabit,67,20,7,2,60,18
+K1235,EuroLeague,F2,6+ fark + Favori değişti,12,2,1,0,11,2
+K1236,EuroLeague,F2,6+ fark + Önceki fiyat düştü,55,16,6,1,49,15
+K1237,EuroLeague,F2,6+ fark + Önceki fiyat düşmedi,24,6,2,1,22,5
+K1238,EuroLeague,F2,6+ fark + Son favori korundu,72,19,7,2,65,17
+K1239,EuroLeague,F2,6+ fark + Son favori değişti,7,3,1,0,6,3
+K1240,EuroLeague,F2,"0–10 fark + F1 <1,85",15,6,6,1,9,5
+K1241,EuroLeague,F2,"0–10 fark + F1 1,85–2,10",28,10,7,3,21,7
+K1242,EuroLeague,F2,"0–10 fark + F1 2,10–2,30",16,6,3,0,13,6
+K1243,EuroLeague,F2,"0–10 fark + F1 2,30–2,50",9,2,2,0,7,2
+K1244,EuroLeague,F2,"0–10 fark + F1 <2,10",43,16,13,4,30,12
+K1245,EuroLeague,F2,"0–10 fark + F1 ≥2,10",26,8,5,0,21,8
+K1246,EuroLeague,F2,"0–10 fark + F1 <2,30",59,22,16,4,43,18
+K1247,EuroLeague,F2,"0–10 fark + F1 ≥2,30",10,2,2,0,8,2
+K1248,EuroLeague,F2,0–10 fark + F2 aşağıda,36,10,14,3,22,7
+K1249,EuroLeague,F2,0–10 fark + F2 yukarıda,33,14,4,1,29,13
+K1250,EuroLeague,F2,0–10 fark + Favori sabit,49,16,3,0,46,16
+K1251,EuroLeague,F2,0–10 fark + Favori değişti,5,4,0,0,5,4
+K1252,EuroLeague,F2,0–10 fark + Önceki fiyat düştü,37,11,3,0,34,11
+K1253,EuroLeague,F2,0–10 fark + Önceki fiyat düşmedi,17,9,0,0,17,9
+K1254,EuroLeague,F2,0–10 fark + Son favori korundu,49,18,3,0,46,18
+K1255,EuroLeague,F2,0–10 fark + Son favori değişti,5,2,0,0,5,2
+K1256,EuroLeague,F2,"11+ fark + F1 <1,85",24,7,5,1,19,6
+K1257,EuroLeague,F2,"11+ fark + F1 1,85–2,10",31,7,8,3,23,4
+K1258,EuroLeague,F2,"11+ fark + F1 2,10–2,30",10,2,5,1,5,1
+K1259,EuroLeague,F2,"11+ fark + F1 <2,10",55,14,13,4,42,10
+K1260,EuroLeague,F2,"11+ fark + F1 ≥2,10",12,2,6,1,6,1
+K1261,EuroLeague,F2,"11+ fark + F1 <2,30",65,16,18,5,47,11
+K1262,EuroLeague,F2,11+ fark + F2 aşağıda,22,3,6,0,16,3
+K1263,EuroLeague,F2,11+ fark + F2 yukarıda,45,13,13,5,32,8
+K1264,EuroLeague,F2,11+ fark + Favori sabit,42,11,5,2,37,9
+K1265,EuroLeague,F2,11+ fark + Favori değişti,11,1,1,0,10,1
+K1266,EuroLeague,F2,11+ fark + Önceki fiyat düştü,34,8,4,1,30,7
+K1267,EuroLeague,F2,11+ fark + Önceki fiyat düşmedi,19,4,2,1,17,3
+K1268,EuroLeague,F2,11+ fark + Son favori korundu,47,10,5,2,42,8
+K1269,EuroLeague,F2,11+ fark + Son favori değişti,6,2,1,0,5,2
+K1270,EuroLeague,F2,"F1 <1,85 + F2 aşağıda",12,5,4,1,8,4
+K1271,EuroLeague,F2,"F1 <1,85 + F2 yukarıda",27,8,7,1,20,7
+K1272,EuroLeague,F2,"F1 <1,85 + Favori sabit",29,11,2,0,27,11
+K1273,EuroLeague,F2,"F1 <1,85 + Favori değişti",1,0,0,0,1,0
+K1274,EuroLeague,F2,"F1 <1,85 + Önceki fiyat düştü",24,8,2,0,22,8
+K1275,EuroLeague,F2,"F1 <1,85 + Önceki fiyat düşmedi",6,3,0,0,6,3
+K1276,EuroLeague,F2,"F1 <1,85 + Son favori korundu",29,10,2,0,27,10
+K1277,EuroLeague,F2,"F1 <1,85 + Son favori değişti",1,1,0,0,1,1
+K1278,EuroLeague,F2,"F1 1,85–2,10 + F2 aşağıda",28,5,9,2,19,3
+K1279,EuroLeague,F2,"F1 1,85–2,10 + F2 yukarıda",31,12,6,4,25,8
+K1280,EuroLeague,F2,"F1 1,85–2,10 + Favori sabit",39,11,4,2,35,9
+K1281,EuroLeague,F2,"F1 1,85–2,10 + Favori değişti",8,1,0,0,8,1
+K1282,EuroLeague,F2,"F1 1,85–2,10 + Önceki fiyat düştü",29,8,3,1,26,7
+K1283,EuroLeague,F2,"F1 1,85–2,10 + Önceki fiyat düşmedi",18,4,1,1,17,3
+K1284,EuroLeague,F2,"F1 1,85–2,10 + Son favori korundu",45,12,4,2,41,10
+K1285,EuroLeague,F2,"F1 1,85–2,10 + Son favori değişti",2,0,0,0,2,0
+K1286,EuroLeague,F2,"F1 2,10–2,30 + F2 aşağıda",12,1,5,0,7,1
+K1287,EuroLeague,F2,"F1 2,10–2,30 + F2 yukarıda",14,7,3,1,11,6
+K1288,EuroLeague,F2,"F1 2,10–2,30 + Favori sabit",14,3,1,0,13,3
+K1289,EuroLeague,F2,"F1 2,10–2,30 + Favori değişti",6,4,1,0,5,4
+K1290,EuroLeague,F2,"F1 2,10–2,30 + Önceki fiyat düştü",12,2,1,0,11,2
+K1291,EuroLeague,F2,"F1 2,10–2,30 + Önceki fiyat düşmedi",8,5,1,0,7,5
+K1292,EuroLeague,F2,"F1 2,10–2,30 + Son favori korundu",14,4,1,0,13,4
+K1293,EuroLeague,F2,"F1 2,10–2,30 + Son favori değişti",6,3,1,0,5,3
+K1294,EuroLeague,F2,"F1 2,30–2,50 + F2 aşağıda",6,2,2,0,4,2
+K1295,EuroLeague,F2,"F1 2,30–2,50 + F2 yukarıda",5,0,1,0,4,0
+K1296,EuroLeague,F2,"F1 2,30–2,50 + Favori sabit",8,2,1,0,7,2
+K1297,EuroLeague,F2,"F1 2,30–2,50 + Favori değişti",1,0,0,0,1,0
+K1298,EuroLeague,F2,"F1 2,30–2,50 + Önceki fiyat düştü",5,1,1,0,4,1
+K1299,EuroLeague,F2,"F1 2,30–2,50 + Önceki fiyat düşmedi",4,1,0,0,4,1
+K1300,EuroLeague,F2,"F1 2,30–2,50 + Son favori korundu",7,2,1,0,6,2
+K1301,EuroLeague,F2,"F1 2,30–2,50 + Son favori değişti",2,0,0,0,2,0
+K1302,EuroLeague,F2,"F1 <2,10 + F2 aşağıda",40,10,13,3,27,7
+K1303,EuroLeague,F2,"F1 <2,10 + F2 yukarıda",58,20,13,5,45,15
+K1304,EuroLeague,F2,"F1 <2,10 + Favori sabit",68,22,6,2,62,20
+K1305,EuroLeague,F2,"F1 <2,10 + Favori değişti",9,1,0,0,9,1
+K1306,EuroLeague,F2,"F1 <2,10 + Önceki fiyat düştü",53,16,5,1,48,15
+K1307,EuroLeague,F2,"F1 <2,10 + Önceki fiyat düşmedi",24,7,1,1,23,6
+K1308,EuroLeague,F2,"F1 <2,10 + Son favori korundu",74,22,6,2,68,20
+K1309,EuroLeague,F2,"F1 <2,10 + Son favori değişti",3,1,0,0,3,1
+K1310,EuroLeague,F2,"F1 ≥2,10 + F2 aşağıda",18,3,7,0,11,3
+K1311,EuroLeague,F2,"F1 ≥2,10 + F2 yukarıda",20,7,4,1,16,6
+K1312,EuroLeague,F2,"F1 ≥2,10 + Favori sabit",23,5,2,0,21,5
+K1313,EuroLeague,F2,"F1 ≥2,10 + Favori değişti",7,4,1,0,6,4
+K1314,EuroLeague,F2,"F1 ≥2,10 + Önceki fiyat düştü",18,3,2,0,16,3
+K1315,EuroLeague,F2,"F1 ≥2,10 + Önceki fiyat düşmedi",12,6,1,0,11,6
+K1316,EuroLeague,F2,"F1 ≥2,10 + Son favori korundu",22,6,2,0,20,6
+K1317,EuroLeague,F2,"F1 ≥2,10 + Son favori değişti",8,3,1,0,7,3
+K1318,EuroLeague,F2,"F1 <2,30 + F2 aşağıda",52,11,18,3,34,8
+K1319,EuroLeague,F2,"F1 <2,30 + F2 yukarıda",72,27,16,6,56,21
+K1320,EuroLeague,F2,"F1 <2,30 + Favori sabit",82,25,7,2,75,23
+K1321,EuroLeague,F2,"F1 <2,30 + Favori değişti",15,5,1,0,14,5
+K1322,EuroLeague,F2,"F1 <2,30 + Önceki fiyat düştü",65,18,6,1,59,17
+K1323,EuroLeague,F2,"F1 <2,30 + Önceki fiyat düşmedi",32,12,2,1,30,11
+K1324,EuroLeague,F2,"F1 <2,30 + Son favori korundu",88,26,7,2,81,24
+K1325,EuroLeague,F2,"F1 <2,30 + Son favori değişti",9,4,1,0,8,4
+K1326,EuroLeague,F2,"F1 ≥2,30 + F2 yukarıda",6,0,1,0,5,0
+K1327,EuroLeague,F2,"F1 ≥2,30 + Favori sabit",9,2,1,0,8,2
+K1328,EuroLeague,F2,"F1 ≥2,30 + Önceki fiyat düştü",6,1,1,0,5,1
+K1329,EuroLeague,F2,"F1 ≥2,30 + Son favori korundu",8,2,1,0,7,2
+K1330,EuroLeague,F2,F2 aşağıda + Favori sabit,38,10,3,0,35,10
+K1331,EuroLeague,F2,F2 aşağıda + Favori değişti,4,0,1,0,3,0
+K1332,EuroLeague,F2,F2 aşağıda + Önceki fiyat düştü,30,7,3,0,27,7
+K1333,EuroLeague,F2,F2 aşağıda + Önceki fiyat düşmedi,12,3,1,0,11,3
+K1334,EuroLeague,F2,F2 aşağıda + Son favori korundu,40,10,3,0,37,10
+K1335,EuroLeague,F2,F2 aşağıda + Son favori değişti,2,0,1,0,1,0
+K1336,EuroLeague,F2,F2 yukarıda + Favori sabit,53,17,5,2,48,15
+K1337,EuroLeague,F2,F2 yukarıda + Favori değişti,12,5,0,0,12,5
+K1338,EuroLeague,F2,F2 yukarıda + Önceki fiyat düştü,41,12,4,1,37,11
+K1339,EuroLeague,F2,F2 yukarıda + Önceki fiyat düşmedi,24,10,1,1,23,9
+K1340,EuroLeague,F2,F2 yukarıda + Son favori korundu,56,18,5,2,51,16
+K1341,EuroLeague,F2,F2 yukarıda + Son favori değişti,9,4,0,0,9,4

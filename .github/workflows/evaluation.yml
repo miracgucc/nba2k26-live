@@ -1,0 +1,26 @@
+name: Frozen rule comparison
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7 21 9 1 *'
+    - cron: '17 0,6,12,18 10-12 1 *'
+permissions:
+  contents: write
+concurrency:
+  group: frozen-evaluation-20270110
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install pandas
+      - name: Check embargo and publish aggregates
+        run: |
+          git config user.name "CyberLeague evaluation"
+          git config user.email "evaluation@nba2k26.local"
+          python publish_evaluation.py

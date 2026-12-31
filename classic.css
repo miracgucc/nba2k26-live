@@ -85,3 +85,4 @@ header[data-testid=stHeader]{background:transparent;height:2.4rem}
 .st-key-tools [data-testid=stHorizontalBlock]:not(:has([aria-label="Açık oranlar"])):has([data-testid=stColumn]:nth-child(2):empty){grid-template-columns:1fr 1fr}
 }
 .st-key-tools [data-testid=stButton],.st-key-tools button{width:100%}
+@media(max-width:760px){.st-key-sections [role=radiogroup]{grid-template-columns:repeat(3,1fr)}}

@@ -78,7 +78,7 @@ def movement_rows(lg, games, index):
             if not old or not new:
                 continue
             price = cur["odds"].get(old)
-            yield dict(id=r.id,dakika=m,degisti=int(old!=new),isabet=int(new==r.sonuc),
+            yield dict(id=r.id,dakika=m,yeni=new,degisti=int(old!=new),isabet=int(new==r.sonuc),
                        fark=price-prev["odds"][old] if price else None)
 
 
