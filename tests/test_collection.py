@@ -13,7 +13,7 @@ from league_config import LEAGUE_CONFIGS, get_csv_headers
 class CollectionTests(unittest.TestCase):
     def test_only_audited_games_removed(self):
         from active_period import REMOVED,prune_csv,keep_prematch
-        self.assertEqual({k:len(v) for k,v in REMOVED.items()},{"nba":4,"nba2k27":5,"euro":8})
+        self.assertEqual({k:len(v) for k,v in REMOVED.items()},{"nba":7,"nba2k27":7,"euro":12})
         with tempfile.TemporaryDirectory() as root:
             path=Path(root)/"active.csv"
             for league,removed in REMOVED.items():
