@@ -12,6 +12,7 @@ import requests
 import streamlit as st
 
 from check_health import stale
+from active_period import START
 from league_config import LEAGUE_CONFIGS
 
 st.set_page_config(page_title="CyberLeague | Basketbol", page_icon="🏀", initial_sidebar_state="collapsed", layout="wide")
@@ -152,19 +153,17 @@ def health_panel(rev):
                     "stationary":"Sabit saat","jump":"Saat atladı","reverse":"Saat geriledi"}),hide_index=True)
             st.caption("Tam, üç kritik dakikada yeterli oran bulunan maç sayısıdır. Kilit ve eksik nedenleri dakika bazındadır. Sabit saat oyun duraklaması da olabilir.")
         daily = []
-        show_old = st.checkbox("20 Aralık öncesi sonuç arşivini göster",key=league+"_archive")
-        st.caption("Canlı dakika arşivi 20 Aralık 2026’da başladı. Daha eski sonuçlar tarama kaybı sayılmaz.")
+        st.caption("Aktif maç ve dakika arşivi 21 Aralık 2026’dan itibaren gösterilir.")
         for day,d in sorted(quality["days"].items(),reverse=True):
-            if day < "2026-12-20" and not show_old:
+            if day < START:
                 continue
-            current = day >= "2026-12-20"
             total = d["total"]
-            daily.append({"Tarih":day,"Biten":total,"Kullanılabilir":d["covered"] if current else None,
-                          "Kullanılabilir %":round(100*d["covered"]/total,1) if current else None,
+            daily.append({"Tarih":day,"Biten":total,"Kullanılabilir":d["covered"],
+                          "Kullanılabilir %":round(100*d["covered"]/total,1),
                           "Kapanış taraması %":round(100*d["scanned"]/total,1) if day>"2026-12-22" and "scanned" in d else None,
                           "Taranmayan kapanış":total-d["scanned"] if day>"2026-12-22" and "scanned" in d else None,
                           "Tarandı, oran yetersiz":d.get("insufficient_close") if day>"2026-12-22" else None,
-                          "Onarılan dakika":sum(len(x["fixed"]) for x in d.get("details",[])) if current else None})
+                          "Onarılan dakika":sum(len(x["fixed"]) for x in d.get("details",[]))})
         st.dataframe(pd.DataFrame(daily),hide_index=True)
         st.caption("Tarama yüzdesi son 34 saniyede saatli gözlem bulunan maçları gösterir. Ham arşiv 22 Aralık içinde başladığından önceki ve kısmi günler için hesaplanmaz. Kullanılabilirlik için en az iki geçerli kapanış oranı gerekir.")
         if daily:
@@ -183,7 +182,7 @@ def health_panel(rev):
                         for k,v in x.get("alerts",{}).items()) or "—",
                     "Skor notu":"Q2 başlangıç tekrarı hariç tutuldu" if x.get("q2_isolated") else "—",
                     "Son geçerli oran saati":clock(x["last"]),"İlk yetersiz gözlem":clock(x["closed"]),
-                    "Eksik kritik dakikalar":mins(x["gaps"]) if day>="2026-12-20" else "—",
+                    "Eksik kritik dakikalar":mins(x["gaps"]),
                     "Onarılan dakikalar":mins(x["fixed"])} for x in d["details"]])
                 st.dataframe(summary,hide_index=True)
                 st.caption("Saatler maç süresidir. İlk yetersiz gözlem, son geçerli orandan sonraki ilk yetersiz taramadır. Kesin kapanış anı bilinmez. Erken oranlar kapanış yerine kullanılmaz.")
@@ -211,7 +210,8 @@ def dashboard():
     frames = {}
     for key in ["matches","log"]:
         try:
-            frames[key] = pd.read_csv(io.BytesIO(load_file(cfg["files"][key+"_cloud"],rev)))
+            frame = pd.read_csv(io.BytesIO(load_file(cfg["files"][key+"_cloud"],rev)))
+            frames[key] = frame[frame["date"].astype(str).str[:10]>=START].copy()
         except (requests.RequestException,ValueError):
             st.warning("Arşiv dosyası alınamadı.")
     scan = None

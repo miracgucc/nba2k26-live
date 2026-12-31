@@ -1,4 +1,5 @@
 import csv
+from active_period import START
 import http.client
 import json
 import os
@@ -301,7 +302,7 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
 
             date_start = g.get("dateStart", now)
             game_time = datetime.fromtimestamp(date_start, tz=TR_TZ).strftime("%Y-%m-%d %H:%M")
-            if league == "nba" and days_back >= 250 and game_time < "2026-02-01":
+            if game_time < START:
                 continue
             home_team = g.get("opp1", "").strip()
             away_team = g.get("opp2", "").strip()
@@ -392,6 +393,7 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
             "top_scorer_points",
         ]
         all_matches.extend(new_games)
+        all_matches = [row for row in all_matches if row["date"][:10] >= START]
         all_matches = sorted(all_matches, key=lambda x: str(x.get("date", "")))
         tmp_path = f"{matches_csv_path}.{os.getpid()}.tmp"
         with open(tmp_path, "w", encoding="utf-8", newline="") as f:

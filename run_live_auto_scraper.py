@@ -21,6 +21,7 @@ TR_TZ = timezone(timedelta(hours=3))
 
 from observations_store import record_scan
 from quality_watch import clock_check
+from active_period import START,prune_csv
 from league_config import get_csv_headers, get_league_config
 import pandas as pd
 
@@ -749,6 +750,8 @@ def load_prematch_result_total_history() -> dict:
                     d = json.load(f)
                     if isinstance(d, dict):
                         for k, v in d.items():
+                            if v.get("capturedAt",START)[:10] < START:
+                                continue
                             if k not in merged or len(v.get("resultTotalOdds", {})) >= len(merged[k].get("resultTotalOdds", {})):
                                 merged[k] = v
             except Exception:
@@ -881,6 +884,7 @@ def merge_cloud_backups(league: str = "nba"):
                         tmp_dl = f"{remote_dst}.{threading.get_ident()}.tmp"
                         with open(tmp_dl, "wb") as wf:
                             wf.write(raw_bytes)
+                        prune_csv(tmp_dl)
                         os.replace(tmp_dl, remote_dst)
             except Exception:
                 pass
@@ -900,7 +904,7 @@ def merge_cloud_backups(league: str = "nba"):
             if os.path.exists(sym_src) and os.path.getsize(sym_src) > 0:
                 try:
                     with open(sym_src, "r", encoding="utf-8") as f:
-                        c_rows = list(csv.DictReader(f))
+                        c_rows = [r for r in csv.DictReader(f) if r["date"][:10]>=START]
                     if c_rows:
                         _upsert_symmetry_log_rows_unlocked(c_rows, league=league, from_cloud_merge=True)
                 except Exception:
@@ -917,6 +921,7 @@ def merge_cloud_backups(league: str = "nba"):
         if m_frames:
             try:
                 df_merged = pd.concat(m_frames, ignore_index=True)
+                df_merged = df_merged[df_merged["date"].astype(str).str[:10]>=START].copy()
                 if "game_id" in df_merged.columns and "total_score" in df_merged.columns:
                     df_merged["game_id"] = df_merged["game_id"].astype(str).str.strip()
                     df_merged = df_merged[df_merged["game_id"].str.startswith("CB-")].copy()

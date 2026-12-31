@@ -11,6 +11,29 @@ from league_config import LEAGUE_CONFIGS, get_csv_headers
 
 
 class CollectionTests(unittest.TestCase):
+    def test_active_period(self):
+        from active_period import prune_csv
+        from cloud_collector import coverage
+        with tempfile.TemporaryDirectory() as tmp:
+            file=Path(tmp)/"live.csv"
+            header=b"\xef\xbb\xbfgame_id,date,name\r\n"
+            old=b"x,2026-12-20 23:59,X\r\n"
+            keep=b'y,2026-12-21 00:00,"A,\r\nB"\r\nz,2027-01-01,C\n'
+            file.write_bytes(header+old+keep)
+            self.assertEqual(prune_csv(file),1)
+            self.assertEqual(prune_csv(file),0)
+            self.assertEqual(file.read_bytes(),header+keep)
+            file.write_bytes(header+old+b"x,invalid,X")
+            with self.assertRaises(ValueError):
+                prune_csv(file)
+            self.assertEqual(file.read_bytes(),header+old+b"x,invalid,X")
+        for cfg in LEAGUE_CONFIGS.values():
+            matches=[dict(game_id=str(i),date=f"2026-12-{i}") for i in (20,21)]
+            rows=[dict(game_id="20",date="2026-12-20",check_time="Q1 - Minute 1")]
+            result=coverage(cfg,matches,rows)
+            self.assertEqual(list(result["days"]),["2026-12-21"])
+            self.assertFalse(result["awaiting_result"])
+
     def test_rotation_needs_fresh_quiet_leagues(self):
         import cloud_collector as cloud
         import time

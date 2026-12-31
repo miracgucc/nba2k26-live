@@ -3,6 +3,7 @@ import csv
 from datetime import datetime
 from quality_watch import describe,daily
 import standby
+from active_period import START,prune_csv
 from collections import Counter,defaultdict
 from archive_repair import repair,usable
 import json
@@ -100,6 +101,8 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
     counts = Counter((r["game_id"],r["check_time"]) for r in rows)
     n = cfg["decision_min"]
     for r in rows:
+        if r.get("date",START)[:10] < START:
+            continue
         gid = r["game_id"]
         seen.add(gid)
         m = scraper._extract_minute_num(r["check_time"])
@@ -109,6 +112,8 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
             minutes[gid].add(m)
     duplicates = {gid for (gid,t),num in counts.items() if num>1}
     for match in matches:
+        if match["date"][:10] < START:
+            continue
         gid = match["game_id"]
         if gid in complete:
             continue
@@ -133,9 +138,7 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
                 prev = (h,a)
             except (ValueError,KeyError,TypeError):
                 bad = True
-        if day < "2026-12-20":
-            reason = "Arşiv öncesi"
-        elif gid in duplicates or bad or info.get("bad_score") and n not in minutes[gid]:
+        if gid in duplicates or bad or info.get("bad_score") and n not in minutes[gid]:
             reason = "Mükerrer kayıt" if gid in duplicates else "Skor kontrolü gerekli"
         elif n in minutes[gid]:
             d["covered"] += 1
@@ -149,13 +152,12 @@ def coverage(cfg, matches, rows, games=None, fixes=None):
         else:
             reason = "Kapanış tarandı · iki geçerli oran yok"
             d["insufficient_close"] += 1
-        if day >= "2026-12-20":
-            if gid not in seen:
-                d["missed_games"].append(gid)
-            elif n not in minutes[gid]:
-                d["missing_close"].append(gid)
-            if gaps:
-                d["missing_minutes"][gid] = gaps
+        if gid not in seen:
+            d["missed_games"].append(gid)
+        elif n not in minutes[gid]:
+            d["missing_close"].append(gid)
+        if gaps:
+            d["missing_minutes"][gid] = gaps
         d["scanned"] += int(bool(info.get("scanned")))
         d["details"].append(dict(id=gid,reason=reason,gaps=gaps,last=info.get("last"),q2_isolated=isolated,
             scanned=bool(info.get("scanned")),
@@ -209,6 +211,7 @@ def restore():
     git("read-tree",previous,index=True)
     for seed,cloud in PAIRS.items():
         shutil.copyfile(cloud,seed)
+        print("Active period",seed,"removed",prune_csv(seed),flush=True)
     return previous
 
 
