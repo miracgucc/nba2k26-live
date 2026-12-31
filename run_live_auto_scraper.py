@@ -21,7 +21,7 @@ TR_TZ = timezone(timedelta(hours=3))
 
 from observations_store import record_scan
 from quality_watch import clock_check
-from active_period import START,prune_csv
+from active_period import START,prune_csv,REMOVED,keep_prematch
 from league_config import get_csv_headers, get_league_config
 import pandas as pd
 
@@ -750,7 +750,7 @@ def load_prematch_result_total_history() -> dict:
                     d = json.load(f)
                     if isinstance(d, dict):
                         for k, v in d.items():
-                            if v.get("capturedAt",START)[:10] < START:
+                            if not keep_prematch(k,v) or v.get("capturedAt",START)[:10] < START:
                                 continue
                             if k not in merged or len(v.get("resultTotalOdds", {})) >= len(merged[k].get("resultTotalOdds", {})):
                                 merged[k] = v
@@ -763,7 +763,7 @@ def _save_prematch_result_total_snapshot(g_obj: dict):
     """Persist pre-match (-10 min) 1./2. Sonuç + Toplam odds the moment a match opens on the site."""
     gid = str(g_obj.get("id", "")).strip()
     rt_odds = g_obj.get("resultTotalOdds") or {}
-    if not gid or not rt_odds:
+    if not gid or not rt_odds or not keep_prematch(gid,g_obj):
         return
     with _FILE_LOCK:
         hist = load_prematch_result_total_history()
@@ -884,7 +884,7 @@ def merge_cloud_backups(league: str = "nba"):
                         tmp_dl = f"{remote_dst}.{threading.get_ident()}.tmp"
                         with open(tmp_dl, "wb") as wf:
                             wf.write(raw_bytes)
-                        prune_csv(tmp_dl)
+                        prune_csv(tmp_dl,league)
                         os.replace(tmp_dl, remote_dst)
             except Exception:
                 pass
@@ -904,7 +904,8 @@ def merge_cloud_backups(league: str = "nba"):
             if os.path.exists(sym_src) and os.path.getsize(sym_src) > 0:
                 try:
                     with open(sym_src, "r", encoding="utf-8") as f:
-                        c_rows = [r for r in csv.DictReader(f) if r["date"][:10]>=START]
+                        c_rows = [r for r in csv.DictReader(f) if r["date"][:10]>=START
+                                  and r["game_id"] not in REMOVED[league]]
                     if c_rows:
                         _upsert_symmetry_log_rows_unlocked(c_rows, league=league, from_cloud_merge=True)
                 except Exception:
@@ -921,7 +922,8 @@ def merge_cloud_backups(league: str = "nba"):
         if m_frames:
             try:
                 df_merged = pd.concat(m_frames, ignore_index=True)
-                df_merged = df_merged[df_merged["date"].astype(str).str[:10]>=START].copy()
+                df_merged = df_merged[(df_merged["date"].astype(str).str[:10]>=START)
+                                      & ~df_merged["game_id"].isin(REMOVED[league])].copy()
                 if "game_id" in df_merged.columns and "total_score" in df_merged.columns:
                     df_merged["game_id"] = df_merged["game_id"].astype(str).str.strip()
                     df_merged = df_merged[df_merged["game_id"].str.startswith("CB-")].copy()
@@ -1006,6 +1008,8 @@ def _scrape_single_league(domain: str, league: str = "nba", force_manual: bool =
 
     for data in api_games:
         game_id_str = f"CB-{data.get('id')}"
+        if game_id_str in REMOVED[league]:
+            continue
         team1 = str(data.get("team1", "")).strip()
         team2 = str(data.get("team2", "")).strip()
         if not (_is_valid_cyber_match(team1) and _is_valid_cyber_match(team2)):

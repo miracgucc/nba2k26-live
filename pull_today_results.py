@@ -1,5 +1,5 @@
 import csv
-from active_period import START
+from active_period import START,REMOVED
 import http.client
 import json
 import os
@@ -295,7 +295,7 @@ def pull_today_results(only_tracked=False, days_back=1, league="nba") -> int:
     for g in all_raw_games:
         try:
             game_id = f"CB-{g['id']}"
-            if game_id in existing_ids:
+            if game_id in existing_ids or game_id in REMOVED[league]:
                 continue
             if only_tracked and game_id not in tracked_ids:
                 continue

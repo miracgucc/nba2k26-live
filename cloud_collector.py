@@ -3,7 +3,7 @@ import csv
 from datetime import datetime
 from quality_watch import describe,daily
 import standby
-from active_period import START,prune_csv
+from active_period import START,prune_csv,keep_prematch
 from collections import Counter,defaultdict
 from archive_repair import repair,usable
 import json
@@ -209,9 +209,17 @@ def restore():
         raise RuntimeError("Incomplete cloud archive")
     git("checkout",previous,"--",*files)
     git("read-tree",previous,index=True)
-    for seed,cloud in PAIRS.items():
-        shutil.copyfile(cloud,seed)
-        print("Active period",seed,"removed",prune_csv(seed),flush=True)
+    for lg,cfg in LEAGUE_CONFIGS.items():
+        for kind in ("log","matches"):
+            seed = cfg["files"][kind+"_seed"]
+            shutil.copyfile(PAIRS[seed],seed)
+            print("Active period",seed,"removed",prune_csv(seed,lg),flush=True)
+    history = Path("prematch_result_total_history.json")
+    if history.exists():
+        records = json.loads(history.read_bytes())
+        kept = {k:v for k,v in records.items() if keep_prematch(k,v)}
+        if len(kept)!=len(records):
+            history.write_text(json.dumps(kept,ensure_ascii=False),encoding="utf8")
     return previous
 
 

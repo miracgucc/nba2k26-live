@@ -12,7 +12,7 @@ import requests
 import streamlit as st
 
 from check_health import stale
-from active_period import START
+from active_period import START,REMOVED
 from league_config import LEAGUE_CONFIGS
 
 st.set_page_config(page_title="CyberLeague | Basketbol", page_icon="🏀", initial_sidebar_state="collapsed", layout="wide")
@@ -211,7 +211,8 @@ def dashboard():
     for key in ["matches","log"]:
         try:
             frame = pd.read_csv(io.BytesIO(load_file(cfg["files"][key+"_cloud"],rev)))
-            frames[key] = frame[frame["date"].astype(str).str[:10]>=START].copy()
+            frames[key] = frame[(frame["date"].astype(str).str[:10]>=START)
+                                & ~frame["game_id"].isin(REMOVED[league])].copy()
         except (requests.RequestException,ValueError):
             st.warning("Arşiv dosyası alınamadı.")
     scan = None

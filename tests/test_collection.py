@@ -11,6 +11,23 @@ from league_config import LEAGUE_CONFIGS, get_csv_headers
 
 
 class CollectionTests(unittest.TestCase):
+    def test_only_audited_games_removed(self):
+        from active_period import REMOVED,prune_csv,keep_prematch
+        self.assertEqual({k:len(v) for k,v in REMOVED.items()},{"nba":4,"nba2k27":5,"euro":8})
+        with tempfile.TemporaryDirectory() as root:
+            path=Path(root)/"active.csv"
+            for league,removed in REMOVED.items():
+                for gid in removed:
+                    self.assertFalse(keep_prematch(gid[3:],dict(league=league)))
+                for repeat in (1,3):
+                    header=b"game_id,date,notes\r\n"
+                    kept=b"CB-555,2026-12-27,locked\r\nCB-556,2026-12-27,missing\r\n"
+                    rows=b"".join(f"{gid},2026-12-27,gap\r\n".encode() for gid in removed)
+                    path.write_bytes(header+rows*repeat+kept)
+                    self.assertEqual(prune_csv(path,league),repeat*len(removed))
+                    self.assertEqual(path.read_bytes(),header+kept)
+                    self.assertEqual(prune_csv(path,league),0)
+
     def test_active_period(self):
         from active_period import prune_csv
         from cloud_collector import coverage
