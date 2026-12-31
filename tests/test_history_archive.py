@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime
-from history_archive import normalize, separate_repeats, TR, windows
+from history_archive import normalize, separate_repeats, TR, windows, combined_results
 
 
 class ArchiveTests(unittest.TestCase):
@@ -29,6 +29,21 @@ class ArchiveTests(unittest.TestCase):
         kept,aliases=separate_repeats([row,duplicate,tomorrow])
         self.assertEqual(kept,[row,tomorrow])
         self.assertEqual(aliases,[dict(game_id="other",date=duplicate["date"],kept_id=row["game_id"])])
+
+    def test_view_appends_completed_matches_once_for_each_league(self):
+        import pandas as pd
+        from active_period import REMOVED
+        row=normalize("nba",self.g)
+        history=pd.DataFrame([row])
+        for lg,excluded in REMOVED.items():
+            new=dict(row,game_id="CB-456",date="2026-12-21 00:00")
+            later=dict(new,game_id="CB-789",date="2027-01-01 01:00")
+            current=pd.DataFrame([new,new,dict(new,game_id=next(iter(excluded))),
+                                  dict(later,total_score=None)]).drop(columns="ot_periods")
+            self.assertEqual(list(combined_results(lg,history,current).game_id),["CB-456","CB-123"])
+            current=pd.concat([current,pd.DataFrame([later])],ignore_index=True)
+            self.assertEqual(list(combined_results(lg,history,current).game_id),["CB-789","CB-456","CB-123"])
+            self.assertEqual(len(history),1)
 
     def test_reject_invalid(self):
         with self.assertRaises(ValueError):

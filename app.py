@@ -13,6 +13,7 @@ import streamlit as st
 
 from check_health import stale
 from active_period import START,REMOVED
+from history_archive import combined_results
 from league_config import LEAGUE_CONFIGS
 
 st.set_page_config(page_title="CyberLeague | Basketbol", page_icon="🏀", initial_sidebar_state="collapsed", layout="wide")
@@ -194,19 +195,28 @@ def health_panel(rev):
             st.write("Sonuç bekleyenler · "+", ".join(quality["awaiting_result"]))
 
 
-@st.fragment(run_every=30)
 @st.cache_data
 def historical_data(lg):
     return pd.read_csv(BASE/"history_2026"/f"{lg}.csv")
 
 
 def historical_panel():
-    data=historical_data(league)
+    history=historical_data(league)
     st.subheader(f"{names[league]} · Geçmiş sonuçlar")
-    st.caption("1 Ocak – 20 Aralık 2026 · Türkiye saati. Bu arşiv yalnızca maç ve çeyrek sonuçlarını içerir. "
-               "21 Aralık ve sonrasını Maç sonuçları bölümünde bulabilirsin.")
+    cache_key=f"historical_snapshot_{league}"
+    try:
+        current=pd.read_csv(io.BytesIO(load_file(cfg["files"]["matches_cloud"],revision())))
+        data=combined_results(league,history,current)
+        checked=datetime.now(TR).strftime("%d.%m.%Y %H:%M:%S")
+        st.session_state[cache_key]=(data,checked)
+    except (requests.RequestException,ValueError,UnicodeError):
+        data,checked=st.session_state.get(cache_key,(history,None))
+        st.warning("Güncel sonuçlar alınamadı. "+("Son başarılı görünüm korunuyor." if checked else
+                   "Yalnızca 20 Aralık 2026 sonuna kadarki arşiv gösteriliyor."))
+    st.caption(f"1 Ocak 2026’dan itibaren · Türkiye saati · Son kontrol {checked or '—'} · "
+               "Bu sekme açıkken yeni sonuçlar 30 saniyede bir kontrol edilir.")
     st.caption(f"İlk kayıt {data.date.min()} · Son kayıt {data.date.max()} · "
-               f"Kayıt bulunan gün {data.date.str[:10].nunique()} / 354. Kayıtsız günler için maç sayısı bilinmiyor.")
+               f"Kayıt bulunan gün {data.date.str[:10].nunique()}. Kayıtsız günler için maç sayısı bilinmiyor.")
     aliases=pd.read_csv(BASE/"history_2026"/"aliases.csv")
     aliases=aliases[aliases.league==league]
     if not aliases.empty:
@@ -217,11 +227,13 @@ def historical_panel():
                 "date":"Alternatif saat","game_id":"Ayrılan kod","kept_id":"Arşivdeki kod"}),hide_index=True)
     months=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"]
     a,b=st.columns(2)
-    month=a.selectbox("Ay",["Tümü"]+months,key=league+"_history_month")
+    periods=sorted(data.date.str[:7].unique(),reverse=True)
+    month=a.selectbox("Ay",["Tümü"]+periods,key=league+"_history_month",
+                      format_func=lambda x:x if x=="Tümü" else f"{months[int(x[5:7])-1]} {x[:4]}")
     team=b.selectbox("Takım",["Tümü"]+sorted(set(data.home_team)|set(data.away_team)),
                      format_func=lambda x:x.replace(" (cyber)",""),key=league+"_history_team")
     if month!="Tümü":
-        data=data[data.date.str[5:7]==f"{months.index(month)+1:02d}"]
+        data=data[data.date.str[:7]==month]
     if team!="Tümü":
         data=data[(data.home_team==team)|(data.away_team==team)]
     if search:
@@ -242,9 +254,10 @@ def historical_panel():
     limit=st.radio("Son kayıtlar",[25,100,500,"Tümü"],horizontal=True)
     archive(data,"matches",limit)
     st.download_button("Seçili geçmiş sonuçları indir · CSV",data.to_csv(index=False).encode("utf-8-sig"),
-                       f"{league}_gecmis_2026.csv","text/csv")
+                       f"{league}_gecmis.csv","text/csv")
 
 
+@st.fragment(run_every=30)
 def dashboard():
     if page=="Geçmiş sonuçlar":
         historical_panel()

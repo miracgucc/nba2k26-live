@@ -4,13 +4,38 @@ import json
 import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from active_period import START
+from active_period import START,REMOVED
 from league_config import LEAGUE_CONFIGS
 
 FIRST = date(2026,1,1)
 END = date.fromisoformat(START)
 TR = timezone(timedelta(hours=3))
 ROOT = Path(__file__).resolve().parent/"history_2026"
+
+
+def combined_results(lg,history,current):
+    """Read-only view. Keep live coverage and the frozen study independent."""
+    import pandas as pd
+    required = {"date","game_id","home_team","away_team","home_total","away_total",
+                "total_score","margin","is_ot"} | {f"{s}_q{i}" for s in ("home","away") for i in range(1,5)}
+    if not required.issubset(current.columns):
+        raise ValueError("Incomplete live result schema")
+    frame=current.reindex(columns=history.columns).copy()
+    frame["game_id"]=frame.game_id.astype("string").str.strip()
+    frame["date"]=frame.date.astype("string").str.strip()
+    for col in required-{"game_id","date","home_team","away_team"}:
+        frame[col]=pd.to_numeric(frame[col],errors="coerce")
+    frame=frame.dropna(subset=list(required))
+    frame=frame.loc[(frame.date.str[:10]>=START) & (frame.game_id!="")
+                    & ~frame.game_id.isin(REMOVED[lg]) & (frame.total_score>0)
+                    & (frame.home_total+frame.away_total==frame.total_score)]
+    frame=frame.drop_duplicates("game_id",keep="last")
+    if not current.empty and frame.empty and not current.game_id.isin(REMOVED[lg]).all():
+        raise ValueError("No complete live rows")
+    for col in required-{"game_id","date","home_team","away_team"}:
+        frame[col]=frame[col].astype(int)
+    result=pd.concat([history.loc[history.date.str[:10]<START],frame],ignore_index=True)
+    return result.drop_duplicates("game_id",keep="last").sort_values("date",ascending=False,ignore_index=True)
 
 
 def windows():
