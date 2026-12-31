@@ -49,7 +49,7 @@ with st.container(key="leagues"):
     league = st.radio("Lig", list(names),format_func=names.get,horizontal=True,label_visibility="collapsed")
 cfg = LEAGUE_CONFIGS[league]
 with st.container(key="sections"):
-    page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Dakika kayıtları","Analizler","Bağımsız test"],horizontal=True,label_visibility="collapsed")
+    page = st.radio("Bölüm", ["Canlı takip","Maç sonuçları","Geçmiş sonuçlar","Dakika kayıtları","Analizler","Bağımsız test"],horizontal=True,label_visibility="collapsed")
 with st.container(key="tools"):
     a,b,c,e = st.columns([4,2,1.8,1.6],vertical_alignment="center")
     search = a.text_input("Takım ara",placeholder="Takım ara",label_visibility="collapsed").strip().casefold() if page!="Bağımsız test" else ""
@@ -195,7 +195,60 @@ def health_panel(rev):
 
 
 @st.fragment(run_every=30)
+@st.cache_data
+def historical_data(lg):
+    return pd.read_csv(BASE/"history_2026"/f"{lg}.csv")
+
+
+def historical_panel():
+    data=historical_data(league)
+    st.subheader(f"{names[league]} · Geçmiş sonuçlar")
+    st.caption("1 Ocak – 20 Aralık 2026 · Türkiye saati. Bu arşiv yalnızca maç ve çeyrek sonuçlarını içerir. "
+               "21 Aralık ve sonrasını Maç sonuçları bölümünde bulabilirsin.")
+    st.caption(f"İlk kayıt {data.date.min()} · Son kayıt {data.date.max()} · "
+               f"Kayıt bulunan gün {data.date.str[:10].nunique()} / 354. Kayıtsız günler için maç sayısı bilinmiyor.")
+    aliases=pd.read_csv(BASE/"history_2026"/"aliases.csv")
+    aliases=aliases[aliases.league==league]
+    if not aliases.empty:
+        with st.expander(f"Çift sayımı önlemek için ayrılan kayıtlar · {len(aliases)}"):
+            st.caption("Aynı gün, aynı takımlar, aynı çeyrek ve maç skorları için en erken saat kullanıldı. "
+                       "Farklı kodlu olası tekrarlar aşağıda korunuyor.")
+            st.dataframe(aliases[["date","game_id","kept_id"]].rename(columns={
+                "date":"Alternatif saat","game_id":"Ayrılan kod","kept_id":"Arşivdeki kod"}),hide_index=True)
+    months=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"]
+    a,b=st.columns(2)
+    month=a.selectbox("Ay",["Tümü"]+months,key=league+"_history_month")
+    team=b.selectbox("Takım",["Tümü"]+sorted(set(data.home_team)|set(data.away_team)),
+                     format_func=lambda x:x.replace(" (cyber)",""),key=league+"_history_team")
+    if month!="Tümü":
+        data=data[data.date.str[5:7]==f"{months.index(month)+1:02d}"]
+    if team!="Tümü":
+        data=data[(data.home_team==team)|(data.away_team==team)]
+    if search:
+        data=data[(data.home_team+" "+data.away_team).str.casefold().str.contains(search,regex=False)]
+    if data.empty:
+        st.info("Seçilen dönem ve takım için sonuç kaydı yok.")
+        return
+    stats=[("Maç",f"{len(data):,}".replace(",",".")),("Ortalama toplam",f"{data.total_score.mean():.1f}"),
+           ("Ortalama fark",f"{data.margin.abs().mean():.1f}"),("Uzatmalı maç",int(data.is_ot.sum()))]
+    tiles="".join(f'<div><small>{label}</small><b>{value}</b></div>' for label,value in stats)
+    st.markdown(f'<div class="tiles">{tiles}</div>',unsafe_allow_html=True)
+    with st.expander("Aylık dağılım ve çeyrek ortalamaları"):
+        summary=data.assign(Ay=data.date.str[:7],**{f"Q{i}":data[f"home_q{i}"]+data[f"away_q{i}"] for i in range(1,5)})
+        table=summary.groupby("Ay").agg({"game_id":"size","Q1":"mean","Q2":"mean","Q3":"mean","Q4":"mean",
+                                         "total_score":"mean","is_ot":"sum"}).round(1)
+        st.dataframe(table.rename(columns={"game_id":"Maç","total_score":"Ort. toplam","is_ot":"Uzatma"}))
+        st.caption("Çeyrekler iki takımın sayı toplamıdır. Maç ortalamasına uzatmalar dahildir.")
+    limit=st.radio("Son kayıtlar",[25,100,500,"Tümü"],horizontal=True)
+    archive(data,"matches",limit)
+    st.download_button("Seçili geçmiş sonuçları indir · CSV",data.to_csv(index=False).encode("utf-8-sig"),
+                       f"{league}_gecmis_2026.csv","text/csv")
+
+
 def dashboard():
+    if page=="Geçmiş sonuçlar":
+        historical_panel()
+        return
     if page=="Bağımsız test":
         from evaluation_ui import render
         render(league,revision,load_file)
