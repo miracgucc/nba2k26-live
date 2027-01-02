@@ -1,0 +1,496 @@
+game_id,date,home_team,away_team,home_q1,away_q1,home_q2,away_q2,home_q3,away_q3,home_q4,away_q4,ot_home,ot_away,home_total,away_total,winner,total_score,margin,is_ot,top_scorer,top_scorer_points
+CB-781336633,2026-12-21 00:05,Baskonia (cyber),KK Partizan (cyber),19,24,18,20,27,27,17,17,0,0,81,88,KK Partizan (cyber),169,-7,0,Player Cyber,33
+CB-781341686,2026-12-21 00:35,Olimpia Milano (cyber),Virtus Bologna (cyber),19,16,17,19,19,25,14,24,0,0,69,84,Virtus Bologna (cyber),153,-15,0,Player Cyber,38
+CB-781346004,2026-12-21 01:05,Barcelona (cyber),Baskonia (cyber),15,13,18,6,29,14,11,17,0,0,73,50,Barcelona (cyber),123,23,0,Player Cyber,26
+CB-781354500,2026-12-21 02:05,Olimpia Milano (cyber),Olympiacos SFP Pireus (cyber),19,12,21,18,15,14,19,21,0,0,74,65,Olimpia Milano (cyber),139,9,0,Player Cyber,31
+CB-781358508,2026-12-21 02:35,Maccabi Tel Aviv (cyber),Hapoel Tel Aviv (cyber),21,14,25,22,15,20,14,26,0,0,75,82,Hapoel Tel Aviv (cyber),157,-7,0,Player Cyber,28
+CB-781371007,2026-12-21 04:05,Valencia (cyber),Panathinaikos (cyber),13,22,19,27,23,20,28,15,0,0,83,84,Panathinaikos (cyber),167,-1,0,Player Cyber,25
+CB-781375121,2026-12-21 04:35,Dubai (cyber),Baskonia (cyber),19,19,24,18,18,11,22,22,0,0,83,70,Dubai (cyber),153,13,0,Player Cyber,29
+CB-781378686,2026-12-21 05:05,Olimpia Milano (cyber),Virtus Bologna (cyber),27,15,16,21,17,26,14,22,0,0,74,84,Virtus Bologna (cyber),158,-10,0,Player Cyber,29
+CB-781382490,2026-12-21 05:35,Valencia (cyber),Panathinaikos (cyber),24,21,16,19,16,13,23,33,0,0,79,86,Panathinaikos (cyber),165,-7,0,Player Cyber,27
+CB-781386077,2026-12-21 06:05,Baskonia (cyber),Olympiacos SFP Pireus (cyber),20,20,17,21,9,23,14,21,0,0,60,85,Olympiacos SFP Pireus (cyber),145,-25,0,Player Cyber,32
+CB-781389673,2026-12-21 06:35,Olimpia Milano (cyber),Virtus Bologna (cyber),11,12,21,18,25,5,20,10,0,0,77,45,Olimpia Milano (cyber),122,32,0,Player Cyber,19
+CB-781396968,2026-12-21 07:35,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),13,24,14,20,13,26,24,14,0,0,64,84,Real Madrid Baloncesto (cyber),148,-20,0,Player Cyber,21
+CB-781400525,2026-12-21 08:05,Olimpia Milano (cyber),Paris (cyber),14,12,14,22,11,26,18,14,0,0,57,74,Paris (cyber),131,-17,0,Player Cyber,23
+CB-781404345,2026-12-21 08:35,Baskonia (cyber),Crvena Zvezda (cyber),14,22,21,23,26,19,17,21,0,0,78,85,Crvena Zvezda (cyber),163,-7,0,Player Cyber,26
+CB-781408290,2026-12-21 09:05,Barcelona (cyber),Baskonia (cyber),24,15,26,12,18,11,12,23,0,0,80,61,Barcelona (cyber),141,19,0,Player Cyber,22
+CB-781412403,2026-12-21 09:35,Olimpia Milano (cyber),Paris (cyber),26,18,24,20,13,16,27,21,0,0,90,75,Olimpia Milano (cyber),165,15,0,Player Cyber,37
+CB-781416408,2026-12-21 10:05,Olimpia Milano (cyber),Valencia (cyber),9,19,22,17,24,7,23,28,0,0,78,71,Olimpia Milano (cyber),149,7,0,Player Cyber,26
+CB-781421033,2026-12-21 10:35,Real Madrid Baloncesto (cyber),Baskonia (cyber),24,19,25,14,28,14,19,28,0,0,96,75,Real Madrid Baloncesto (cyber),171,21,0,Player Cyber,24
+CB-781986285,2026-12-23 17:35,KK Partizan (cyber),Panathinaikos (cyber),7,18,14,18,18,21,26,19,0,0,65,76,Panathinaikos (cyber),141,-11,0,Player Cyber,20
+CB-781991236,2026-12-23 18:05,Virtus Bologna (cyber),Barcelona (cyber),15,18,20,25,11,26,17,20,0,0,63,89,Barcelona (cyber),152,-26,0,Player Cyber,38
+CB-781996765,2026-12-23 18:35,Baskonia (cyber),Olimpia Milano (cyber),22,28,23,14,12,19,16,20,0,0,73,81,Olimpia Milano (cyber),154,-8,0,Player Cyber,32
+CB-782002365,2026-12-23 19:05,ASVEL Lyon-Villeurbanne (cyber),Olympiacos SFP Pireus (cyber),15,26,2,21,18,26,12,19,0,0,47,92,Olympiacos SFP Pireus (cyber),139,-45,0,Player Cyber,30
+CB-782008466,2026-12-23 19:35,Virtus Bologna (cyber),Dubai (cyber),18,20,20,20,15,24,23,19,0,0,76,83,Dubai (cyber),159,-7,0,Player Cyber,21
+CB-782014172,2026-12-23 20:05,Real Madrid Baloncesto (cyber),Baskonia (cyber),17,17,29,22,14,8,18,28,0,0,78,75,Real Madrid Baloncesto (cyber),153,3,0,Player Cyber,25
+CB-782026035,2026-12-23 21:05,Dubai (cyber),Bayern Munich (cyber),18,10,15,14,19,12,17,24,0,0,69,60,Dubai (cyber),129,9,0,Player Cyber,20
+CB-782032451,2026-12-23 21:35,ASVEL Lyon-Villeurbanne (cyber),Barcelona (cyber),4,19,13,13,7,14,20,16,0,0,44,62,Barcelona (cyber),106,-18,0,Player Cyber,32
+CB-782038867,2026-12-23 22:05,Baskonia (cyber),KK Partizan (cyber),15,26,16,21,18,11,27,22,0,0,76,80,KK Partizan (cyber),156,-4,0,Player Cyber,37
+CB-782045669,2026-12-23 22:35,Valencia (cyber),Olympiacos SFP Pireus (cyber),14,20,13,22,22,15,27,20,0,0,76,77,Olympiacos SFP Pireus (cyber),153,-1,0,Player Cyber,29
+CB-782053338,2026-12-23 23:05,Olimpia Milano (cyber),Bayern Munich (cyber),24,16,7,10,23,18,23,12,0,0,77,56,Olimpia Milano (cyber),133,21,0,Player Cyber,35
+CB-782059493,2026-12-23 23:35,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),17,10,19,22,25,5,20,22,0,0,81,59,Real Madrid Baloncesto (cyber),140,22,0,Player Cyber,20
+CB-782064606,2026-12-24 00:05,Dubai (cyber),Barcelona (cyber),14,16,8,27,21,22,20,15,0,0,63,80,Barcelona (cyber),143,-17,0,Player Cyber,26
+CB-782069172,2026-12-24 00:35,Panathinaikos (cyber),Bayern Munich (cyber),23,14,18,18,26,17,23,13,0,0,90,62,Panathinaikos (cyber),152,28,0,Player Cyber,21
+CB-782073413,2026-12-24 01:05,Valencia (cyber),Olympiacos SFP Pireus (cyber),13,16,12,22,9,18,19,26,0,0,53,82,Olympiacos SFP Pireus (cyber),135,-29,0,Player Cyber,31
+CB-782077784,2026-12-24 01:35,Dubai (cyber),Anadolu Efes (cyber),30,23,18,23,13,17,16,16,0,0,77,79,Anadolu Efes (cyber),156,-2,0,Player Cyber,21
+CB-782081821,2026-12-24 02:05,Real Madrid Baloncesto (cyber),Maccabi Tel Aviv (cyber),20,11,23,13,20,8,14,18,0,0,77,50,Real Madrid Baloncesto (cyber),127,27,0,Player Cyber,38
+CB-782085786,2026-12-24 02:35,Olimpia Milano (cyber),Valencia (cyber),15,12,23,20,17,16,19,17,0,0,74,65,Olimpia Milano (cyber),139,9,0,Player Cyber,23
+CB-782090061,2026-12-24 03:05,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),18,19,21,19,20,14,8,30,0,0,67,82,Virtus Bologna (cyber),149,-15,0,Player Cyber,25
+CB-782095103,2026-12-24 03:35,Dubai (cyber),Olympiacos SFP Pireus (cyber),19,15,16,11,18,18,25,13,0,0,78,57,Dubai (cyber),135,21,0,Player Cyber,34
+CB-782099582,2026-12-24 04:05,Maccabi Tel Aviv (cyber),Olimpia Milano (cyber),20,24,18,24,16,15,16,16,0,0,70,79,Olimpia Milano (cyber),149,-9,0,Player Cyber,23
+CB-782103573,2026-12-24 04:35,Real Madrid Baloncesto (cyber),Baskonia (cyber),23,17,19,18,29,15,23,15,0,0,94,65,Real Madrid Baloncesto (cyber),159,29,0,Player Cyber,35
+CB-782107484,2026-12-24 05:05,Dubai (cyber),Olympiacos SFP Pireus (cyber),13,24,9,16,11,10,10,18,0,0,43,68,Olympiacos SFP Pireus (cyber),111,-25,0,Player Cyber,30
+CB-782111427,2026-12-24 05:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),17,18,21,20,26,17,17,17,0,0,81,72,Hapoel Tel Aviv (cyber),153,9,0,Player Cyber,30
+CB-782115098,2026-12-24 06:05,Valencia (cyber),Baskonia (cyber),20,15,20,18,23,18,18,19,0,0,81,70,Valencia (cyber),151,11,0,Player Cyber,21
+CB-782118948,2026-12-24 06:35,Dubai (cyber),KK Partizan (cyber),27,24,20,17,17,24,23,15,0,0,87,80,Dubai (cyber),167,7,0,Player Cyber,38
+CB-782122607,2026-12-24 07:05,Hapoel Tel Aviv (cyber),Anadolu Efes (cyber),22,21,18,20,20,8,17,17,0,0,77,66,Hapoel Tel Aviv (cyber),143,11,0,Player Cyber,36
+CB-782126398,2026-12-24 07:35,Paris (cyber),Maccabi Tel Aviv (cyber),12,19,18,19,15,27,24,17,0,0,69,82,Maccabi Tel Aviv (cyber),151,-13,0,Player Cyber,33
+CB-782130211,2026-12-24 08:05,Dubai (cyber),KK Partizan (cyber),17,27,24,20,21,9,18,22,0,0,80,78,Dubai (cyber),158,2,0,Player Cyber,27
+CB-782134082,2026-12-24 08:35,Virtus Bologna (cyber),Crvena Zvezda (cyber),23,21,12,14,13,11,15,6,0,0,63,52,Virtus Bologna (cyber),115,11,0,Player Cyber,18
+CB-782137946,2026-12-24 09:05,Paris (cyber),Maccabi Tel Aviv (cyber),26,20,20,18,18,8,21,13,0,0,85,59,Paris (cyber),144,26,0,Player Cyber,37
+CB-782142761,2026-12-24 09:35,Bayern Munich (cyber),Olympiacos SFP Pireus (cyber),12,23,12,23,19,20,27,17,0,0,70,83,Olympiacos SFP Pireus (cyber),153,-13,0,Player Cyber,31
+CB-782147722,2026-12-24 10:05,Barcelona (cyber),Hapoel Tel Aviv (cyber),17,17,17,19,16,18,20,16,15,16,85,86,Hapoel Tel Aviv (cyber),171,-1,1,Player Cyber,21
+CB-782152325,2026-12-24 10:35,Dubai (cyber),Olimpia Milano (cyber),21,25,12,12,12,4,18,16,0,0,63,57,Dubai (cyber),120,6,0,Player Cyber,33
+CB-782156944,2026-12-24 11:05,Paris (cyber),Virtus Bologna (cyber),25,13,23,26,19,21,16,17,0,0,83,77,Paris (cyber),160,6,0,Player Cyber,35
+CB-782161467,2026-12-24 11:35,Hapoel Tel Aviv (cyber),Valencia (cyber),21,17,14,19,19,29,21,12,0,0,75,77,Valencia (cyber),152,-2,0,Player Cyber,23
+CB-782165650,2026-12-24 12:05,Baskonia (cyber),Barcelona (cyber),17,27,22,18,9,20,14,20,0,0,62,85,Barcelona (cyber),147,-23,0,Player Cyber,37
+CB-782170242,2026-12-24 12:35,Paris (cyber),KK Partizan (cyber),25,22,23,23,11,12,13,15,16,8,88,80,Paris (cyber),168,8,1,Player Cyber,23
+CB-782174592,2026-12-24 13:05,Maccabi Tel Aviv (cyber),Crvena Zvezda (cyber),23,11,13,10,7,16,18,14,0,0,61,51,Maccabi Tel Aviv (cyber),112,10,0,Player Cyber,35
+CB-782179492,2026-12-24 13:35,Fenerbahce (cyber),Monaco (cyber),19,13,20,17,20,14,22,27,0,0,81,71,Fenerbahce (cyber),152,10,0,Player Cyber,20
+CB-782183951,2026-12-24 14:05,Dubai (cyber),Virtus Bologna (cyber),17,22,21,18,8,17,24,19,0,0,70,76,Virtus Bologna (cyber),146,-6,0,Player Cyber,33
+CB-782189183,2026-12-24 14:35,Barcelona (cyber),Baskonia (cyber),23,12,23,16,15,18,21,12,0,0,82,58,Barcelona (cyber),140,24,0,Player Cyber,18
+CB-782194611,2026-12-24 15:05,Olimpia Milano (cyber),Valencia (cyber),15,24,19,25,26,15,25,26,0,0,85,90,Valencia (cyber),175,-5,0,Player Cyber,38
+CB-782199745,2026-12-24 15:35,Virtus Bologna (cyber),Zalgiris (cyber),16,18,22,20,17,22,25,16,0,0,80,76,Virtus Bologna (cyber),156,4,0,Player Cyber,18
+CB-782204814,2026-12-24 16:05,Dubai (cyber),Olympiacos SFP Pireus (cyber),23,18,17,16,17,18,24,22,0,0,81,74,Dubai (cyber),155,7,0,Player Cyber,29
+CB-782209842,2026-12-24 16:35,Baskonia (cyber),Bayern Munich (cyber),17,18,15,18,16,30,14,12,0,0,62,78,Bayern Munich (cyber),140,-16,0,Player Cyber,37
+CB-782214280,2026-12-24 17:05,Virtus Bologna (cyber),Panathinaikos (cyber),20,18,22,18,23,16,17,21,0,0,82,73,Virtus Bologna (cyber),155,9,0,Player Cyber,23
+CB-782219410,2026-12-24 17:35,Maccabi Tel Aviv (cyber),Paris (cyber),21,14,20,16,22,27,18,12,0,0,81,69,Maccabi Tel Aviv (cyber),150,12,0,Player Cyber,20
+CB-782224139,2026-12-24 18:05,Dubai (cyber),KK Partizan (cyber),14,24,20,17,15,25,14,24,0,0,63,90,KK Partizan (cyber),153,-27,0,Player Cyber,31
+CB-782229499,2026-12-24 18:35,Barcelona (cyber),Baskonia (cyber),13,17,16,17,11,8,19,28,0,0,59,70,Baskonia (cyber),129,-11,0,Player Cyber,36
+CB-782234352,2026-12-24 19:05,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),2,19,14,23,11,12,8,16,0,0,35,70,Maccabi Tel Aviv (cyber),105,-35,0,Player Cyber,38
+CB-782239538,2026-12-24 19:35,Virtus Bologna (cyber),Hapoel Tel Aviv (cyber),11,23,18,19,18,22,10,22,0,0,57,86,Hapoel Tel Aviv (cyber),143,-29,0,Player Cyber,22
+CB-782244209,2026-12-24 20:05,KK Partizan (cyber),Baskonia (cyber),18,18,19,20,17,15,20,27,0,0,74,80,Baskonia (cyber),154,-6,0,Player Cyber,26
+CB-782249114,2026-12-24 20:35,Paris (cyber),Dubai (cyber),15,20,13,11,27,27,20,17,9,9,94,96,Dubai (cyber),190,-2,1,Player Cyber,20
+CB-782253679,2026-12-24 21:05,Virtus Bologna (cyber),Zalgiris (cyber),9,17,18,15,16,23,19,21,0,0,62,76,Zalgiris (cyber),138,-14,0,Player Cyber,24
+CB-782258420,2026-12-24 21:35,KK Partizan (cyber),Baskonia (cyber),28,17,16,28,22,19,20,18,0,0,86,82,KK Partizan (cyber),168,4,0,Player Cyber,19
+CB-782262675,2026-12-24 22:05,Paris (cyber),Crvena Zvezda (cyber),20,23,10,16,24,15,24,19,0,0,78,73,Paris (cyber),151,5,0,Player Cyber,30
+CB-782266979,2026-12-24 22:35,Virtus Bologna (cyber),Anadolu Efes (cyber),10,22,13,12,16,15,23,26,0,0,62,75,Anadolu Efes (cyber),137,-13,0,Player Cyber,30
+CB-782271178,2026-12-24 23:05,Baskonia (cyber),KK Partizan (cyber),7,21,10,29,14,26,20,23,0,0,51,99,KK Partizan (cyber),150,-48,0,Player Cyber,31
+CB-782276264,2026-12-24 23:35,Dubai (cyber),Barcelona (cyber),17,12,13,18,15,22,24,20,0,0,69,72,Barcelona (cyber),141,-3,0,Player Cyber,26
+CB-782279964,2026-12-25 00:05,Maccabi Tel Aviv (cyber),Paris (cyber),23,19,13,21,13,17,27,10,0,0,76,67,Maccabi Tel Aviv (cyber),143,9,0,Player Cyber,28
+CB-782283657,2026-12-25 00:35,Baskonia (cyber),Monaco (cyber),11,15,12,16,14,17,22,20,0,0,59,68,Monaco (cyber),127,-9,0,Player Cyber,22
+CB-782287310,2026-12-25 01:05,Virtus Bologna (cyber),Olimpia Milano (cyber),25,22,16,22,17,13,23,22,0,0,81,79,Virtus Bologna (cyber),160,2,0,Player Cyber,21
+CB-782291380,2026-12-25 01:35,Dubai (cyber),Olympiacos SFP Pireus (cyber),6,19,23,18,15,13,10,11,0,0,54,61,Olympiacos SFP Pireus (cyber),115,-7,0,Player Cyber,27
+CB-782295188,2026-12-25 02:05,Fenerbahce (cyber),Monaco (cyber),13,17,19,15,11,17,11,14,0,0,54,63,Monaco (cyber),117,-9,0,Player Cyber,20
+CB-782298795,2026-12-25 02:35,Paris (cyber),Anadolu Efes (cyber),33,13,21,12,15,18,16,17,0,0,85,60,Paris (cyber),145,25,0,Player Cyber,20
+CB-782302590,2026-12-25 03:05,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),24,11,23,9,26,11,15,18,0,0,88,49,Real Madrid Baloncesto (cyber),137,39,0,Player Cyber,28
+CB-782306449,2026-12-25 03:35,Hapoel Tel Aviv (cyber),Valencia (cyber),16,21,8,27,4,24,28,16,0,0,56,88,Valencia (cyber),144,-32,0,Player Cyber,26
+CB-782309942,2026-12-25 04:05,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),28,13,16,26,9,20,23,19,0,0,76,78,Panathinaikos (cyber),154,-2,0,Player Cyber,36
+CB-782313449,2026-12-25 04:35,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),7,22,9,12,16,21,14,13,0,0,46,68,Dubai (cyber),114,-22,0,Player Cyber,33
+CB-782317003,2026-12-25 05:05,Olimpia Milano (cyber),Olympiacos SFP Pireus (cyber),22,16,4,24,16,11,11,28,0,0,53,79,Olympiacos SFP Pireus (cyber),132,-26,0,Player Cyber,21
+CB-782320950,2026-12-25 05:35,Maccabi Tel Aviv (cyber),Paris (cyber),22,20,19,27,4,25,11,14,0,0,56,86,Paris (cyber),142,-30,0,Player Cyber,31
+CB-782324524,2026-12-25 06:05,Baskonia (cyber),Fenerbahce (cyber),11,17,21,15,26,13,20,18,0,0,78,63,Baskonia (cyber),141,15,0,Player Cyber,22
+CB-782328074,2026-12-25 06:35,Valencia (cyber),Olympiacos SFP Pireus (cyber),23,12,25,23,15,18,26,22,0,0,89,75,Valencia (cyber),164,14,0,Player Cyber,26
+CB-782331715,2026-12-25 07:05,Paris (cyber),Virtus Bologna (cyber),13,17,19,9,26,11,14,20,0,0,72,57,Paris (cyber),129,15,0,Player Cyber,32
+CB-782335369,2026-12-25 07:35,Barcelona (cyber),Baskonia (cyber),21,19,22,18,19,29,19,10,0,0,81,76,Barcelona (cyber),157,5,0,Player Cyber,27
+CB-782339080,2026-12-25 08:05,Dubai (cyber),Maccabi Tel Aviv (cyber),15,17,15,9,13,14,30,27,0,0,73,67,Dubai (cyber),140,6,0,Player Cyber,37
+CB-782343235,2026-12-25 08:35,Bayern Munich (cyber),Olympiacos SFP Pireus (cyber),9,27,18,26,16,19,15,19,0,0,58,91,Olympiacos SFP Pireus (cyber),149,-33,0,Player Cyber,37
+CB-782347008,2026-12-25 09:05,Paris (cyber),Crvena Zvezda (cyber),15,24,23,23,16,20,27,22,0,0,81,89,Crvena Zvezda (cyber),170,-8,0,Player Cyber,35
+CB-782351384,2026-12-25 09:35,Baskonia (cyber),Maccabi Tel Aviv (cyber),27,23,23,13,19,22,20,10,0,0,89,68,Baskonia (cyber),157,21,0,Player Cyber,21
+CB-782355549,2026-12-25 10:05,Bayern Munich (cyber),Olympiacos SFP Pireus (cyber),13,21,15,23,16,19,3,16,0,0,47,79,Olympiacos SFP Pireus (cyber),126,-32,0,Player Cyber,26
+CB-782360413,2026-12-25 10:35,Dubai (cyber),Valencia (cyber),7,21,11,13,20,16,16,19,0,0,54,69,Valencia (cyber),123,-15,0,Player Cyber,22
+CB-782364825,2026-12-25 11:05,Virtus Bologna (cyber),Baskonia (cyber),18,26,22,21,23,17,14,24,0,0,77,88,Baskonia (cyber),165,-11,0,Player Cyber,22
+CB-782370476,2026-12-25 11:35,Paris (cyber),Olimpia Milano (cyber),29,15,23,18,28,20,25,14,0,0,105,67,Paris (cyber),172,38,0,Player Cyber,32
+CB-782375317,2026-12-25 12:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),10,12,10,10,19,26,23,9,0,0,62,57,ASVEL Lyon-Villeurbanne (cyber),119,5,0,Player Cyber,19
+CB-782380653,2026-12-25 12:35,Virtus Bologna (cyber),Baskonia (cyber),12,20,5,15,13,24,14,19,0,0,44,78,Baskonia (cyber),122,-34,0,Player Cyber,21
+CB-782385192,2026-12-25 13:05,Hapoel Tel Aviv (cyber),Valencia (cyber),15,22,20,23,20,21,16,14,0,0,71,80,Valencia (cyber),151,-9,0,Player Cyber,32
+CB-782390548,2026-12-25 13:35,Olimpia Milano (cyber),Bayern Munich (cyber),21,12,19,15,17,12,25,9,0,0,82,48,Olimpia Milano (cyber),130,34,0,Player Cyber,29
+CB-782395372,2026-12-25 14:05,Baskonia (cyber),Barcelona (cyber),18,20,28,19,19,22,21,25,4,14,90,100,Barcelona (cyber),190,-10,1,Player Cyber,25
+CB-782400939,2026-12-25 14:35,Paris (cyber),Maccabi Tel Aviv (cyber),22,24,16,21,15,18,20,17,0,0,73,80,Maccabi Tel Aviv (cyber),153,-7,0,Player Cyber,31
+CB-782406877,2026-12-25 15:05,Olimpia Milano (cyber),Virtus Bologna (cyber),12,13,20,17,10,21,29,15,0,0,71,66,Olimpia Milano (cyber),137,5,0,Player Cyber,21
+CB-782412940,2026-12-25 15:35,Dubai (cyber),Valencia (cyber),16,20,14,12,25,22,11,22,0,0,66,76,Valencia (cyber),142,-10,0,Player Cyber,37
+CB-782418281,2026-12-25 16:05,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),19,14,21,15,23,17,24,16,0,0,87,62,Paris (cyber),149,25,0,Player Cyber,26
+CB-782423541,2026-12-25 16:35,Baskonia (cyber),Barcelona (cyber),18,17,20,17,13,20,12,25,0,0,63,79,Barcelona (cyber),142,-16,0,Player Cyber,18
+CB-782428372,2026-12-25 17:05,Hapoel Tel Aviv (cyber),Panathinaikos (cyber),26,19,13,24,17,20,16,23,0,0,72,86,Panathinaikos (cyber),158,-14,0,Player Cyber,38
+CB-782434342,2026-12-25 17:35,Paris (cyber),Olimpia Milano (cyber),6,28,24,23,19,12,5,21,0,0,54,84,Olimpia Milano (cyber),138,-30,0,Player Cyber,20
+CB-782439059,2026-12-25 18:05,Baskonia (cyber),Real Madrid Baloncesto (cyber),14,29,20,18,13,26,18,30,0,0,65,103,Real Madrid Baloncesto (cyber),168,-38,0,Player Cyber,34
+CB-782444425,2026-12-25 18:35,KK Partizan (cyber),Panathinaikos (cyber),8,20,17,16,32,21,24,32,0,0,81,89,Panathinaikos (cyber),170,-8,0,Player Cyber,32
+CB-782449359,2026-12-25 19:05,Valencia (cyber),Hapoel Tel Aviv (cyber),16,20,14,18,10,25,15,13,0,0,55,76,Hapoel Tel Aviv (cyber),131,-21,0,Player Cyber,19
+CB-782454944,2026-12-25 19:35,Virtus Bologna (cyber),Bayern Munich (cyber),25,14,15,18,24,16,11,15,0,0,75,63,Virtus Bologna (cyber),138,12,0,Player Cyber,30
+CB-782459437,2026-12-25 20:05,Paris (cyber),Anadolu Efes (cyber),21,19,10,20,22,16,17,23,0,0,70,78,Anadolu Efes (cyber),148,-8,0,Player Cyber,35
+CB-782464235,2026-12-25 20:35,ASVEL Lyon-Villeurbanne (cyber),Baskonia (cyber),17,23,18,18,12,20,7,25,0,0,54,86,Baskonia (cyber),140,-32,0,Player Cyber,19
+CB-782468698,2026-12-25 21:05,Hapoel Tel Aviv (cyber),Crvena Zvezda (cyber),19,26,13,24,22,8,19,20,0,0,73,78,Crvena Zvezda (cyber),151,-5,0,Player Cyber,22
+CB-782473143,2026-12-25 21:35,KK Partizan (cyber),Maccabi Tel Aviv (cyber),12,21,22,8,15,18,29,24,0,0,78,71,KK Partizan (cyber),149,7,0,Player Cyber,32
+CB-782477225,2026-12-25 22:05,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),22,16,16,9,16,14,20,16,0,0,74,55,Valencia (cyber),129,19,0,Player Cyber,35
+CB-782481378,2026-12-25 22:35,Paris (cyber),Baskonia (cyber),9,18,19,21,30,27,22,21,0,0,80,87,Baskonia (cyber),167,-7,0,Player Cyber,24
+CB-782485887,2026-12-25 23:05,Hapoel Tel Aviv (cyber),Panathinaikos (cyber),13,20,14,19,14,17,19,16,0,0,60,72,Panathinaikos (cyber),132,-12,0,Player Cyber,32
+CB-782490795,2026-12-25 23:35,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),31,14,19,5,26,17,12,16,0,0,88,52,Real Madrid Baloncesto (cyber),140,36,0,Player Cyber,20
+CB-782495247,2026-12-26 00:05,Baskonia (cyber),Olimpia Milano (cyber),18,23,22,9,21,2,21,19,0,0,82,53,Baskonia (cyber),135,29,0,Player Cyber,23
+CB-782499343,2026-12-26 00:35,Barcelona (cyber),Bayern Munich (cyber),24,18,22,19,9,27,20,19,0,0,75,83,Bayern Munich (cyber),158,-8,0,Player Cyber,36
+CB-782503302,2026-12-26 01:05,Virtus Bologna (cyber),Dubai (cyber),17,17,12,16,17,21,14,23,0,0,60,77,Dubai (cyber),137,-17,0,Player Cyber,23
+CB-782507306,2026-12-26 01:35,Paris (cyber),Olimpia Milano (cyber),24,23,19,14,25,14,19,11,0,0,87,62,Paris (cyber),149,25,0,Player Cyber,19
+CB-782511707,2026-12-26 02:05,Panathinaikos (cyber),Baskonia (cyber),30,18,19,15,24,20,23,11,0,0,96,64,Panathinaikos (cyber),160,32,0,Player Cyber,38
+CB-782515992,2026-12-26 02:35,Dubai (cyber),Bayern Munich (cyber),18,27,17,16,27,13,25,17,0,0,87,73,Dubai (cyber),160,14,0,Player Cyber,25
+CB-782520105,2026-12-26 03:05,KK Partizan (cyber),Maccabi Tel Aviv (cyber),21,12,15,19,23,20,28,18,0,0,87,69,KK Partizan (cyber),156,18,0,Player Cyber,35
+CB-782524259,2026-12-26 03:35,Zalgiris (cyber),Baskonia (cyber),25,19,6,29,19,17,23,15,0,0,73,80,Baskonia (cyber),153,-7,0,Player Cyber,34
+CB-782528078,2026-12-26 04:05,Valencia (cyber),Monaco (cyber),14,14,17,19,21,23,27,16,0,0,79,72,Valencia (cyber),151,7,0,Player Cyber,36
+CB-782531775,2026-12-26 04:35,Barcelona (cyber),Paris (cyber),27,31,7,14,24,19,25,17,0,0,83,81,Barcelona (cyber),164,2,0,Player Cyber,34
+CB-782535470,2026-12-26 05:05,Virtus Bologna (cyber),Fenerbahce (cyber),13,16,13,24,18,16,17,13,0,0,61,69,Fenerbahce (cyber),130,-8,0,Player Cyber,33
+CB-782539241,2026-12-26 05:35,Hapoel Tel Aviv (cyber),Anadolu Efes (cyber),14,26,21,21,19,20,24,22,0,0,78,89,Anadolu Efes (cyber),167,-11,0,Player Cyber,28
+CB-782542772,2026-12-26 06:05,ASVEL Lyon-Villeurbanne (cyber),Panathinaikos (cyber),11,21,13,18,15,21,15,20,0,0,54,80,Panathinaikos (cyber),134,-26,0,Player Cyber,20
+CB-782546362,2026-12-26 06:35,Monaco (cyber),Baskonia (cyber),14,21,15,24,25,8,18,30,0,0,72,83,Baskonia (cyber),155,-11,0,Player Cyber,30
+CB-782550021,2026-12-26 07:05,Dubai (cyber),Olympiacos SFP Pireus (cyber),28,16,14,26,17,19,23,26,0,0,82,87,Olympiacos SFP Pireus (cyber),169,-5,0,Player Cyber,33
+CB-782554267,2026-12-26 07:35,Paris (cyber),Anadolu Efes (cyber),26,25,17,18,21,24,15,22,0,0,79,89,Anadolu Efes (cyber),168,-10,0,Player Cyber,26
+CB-782558335,2026-12-26 08:05,KK Partizan (cyber),Panathinaikos (cyber),18,19,25,31,9,27,23,22,0,0,75,99,Panathinaikos (cyber),174,-24,0,Player Cyber,23
+CB-782563211,2026-12-26 08:35,Dubai (cyber),Valencia (cyber),18,16,13,21,20,16,9,21,0,0,60,74,Valencia (cyber),134,-14,0,Player Cyber,18
+CB-782567364,2026-12-26 09:05,Baskonia (cyber),Maccabi Tel Aviv (cyber),19,17,20,19,14,20,21,21,0,0,74,77,Maccabi Tel Aviv (cyber),151,-3,0,Player Cyber,24
+CB-782572111,2026-12-26 09:35,Hapoel Tel Aviv (cyber),Barcelona (cyber),22,14,19,19,25,16,16,31,0,0,82,80,Hapoel Tel Aviv (cyber),162,2,0,Player Cyber,18
+CB-782576730,2026-12-26 10:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),21,17,14,21,8,29,9,22,0,0,52,89,Anadolu Efes (cyber),141,-37,0,Player Cyber,21
+CB-782581601,2026-12-26 10:35,Baskonia (cyber),Panathinaikos (cyber),21,30,27,16,26,18,21,27,0,0,95,91,Baskonia (cyber),186,4,0,Player Cyber,34
+CB-782586548,2026-12-26 11:05,Valencia (cyber),KK Partizan (cyber),19,26,20,24,21,30,18,7,0,0,78,87,KK Partizan (cyber),165,-9,0,Player Cyber,21
+CB-782591709,2026-12-26 11:35,Virtus Bologna (cyber),Fenerbahce (cyber),21,13,22,12,22,18,7,16,0,0,72,59,Virtus Bologna (cyber),131,13,0,Player Cyber,35
+CB-782596537,2026-12-26 12:05,Baskonia (cyber),Monaco (cyber),26,19,15,23,20,13,22,22,0,0,83,77,Baskonia (cyber),160,6,0,Player Cyber,37
+CB-782601760,2026-12-26 12:35,Olimpia Milano (cyber),Valencia (cyber),24,18,23,22,20,19,23,24,0,0,90,83,Olimpia Milano (cyber),173,7,0,Player Cyber,27
+CB-782606645,2026-12-26 13:05,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),20,17,12,20,13,12,13,16,0,0,58,65,Maccabi Tel Aviv (cyber),123,-7,0,Player Cyber,30
+CB-782611689,2026-12-26 13:35,Fenerbahce (cyber),Baskonia (cyber),20,19,16,19,18,13,25,21,0,0,79,72,Fenerbahce (cyber),151,7,0,Player Cyber,37
+CB-782616711,2026-12-26 14:05,ASVEL Lyon-Villeurbanne (cyber),Barcelona (cyber),11,17,22,21,20,22,11,22,0,0,64,82,Barcelona (cyber),146,-18,0,Player Cyber,24
+CB-782622787,2026-12-26 14:35,Dubai (cyber),Zalgiris (cyber),18,19,28,12,22,17,20,7,0,0,88,55,Dubai (cyber),143,33,0,Player Cyber,30
+CB-782628742,2026-12-26 15:05,Olimpia Milano (cyber),Baskonia (cyber),15,20,17,19,19,24,19,19,0,0,70,82,Baskonia (cyber),152,-12,0,Player Cyber,35
+CB-782634978,2026-12-26 15:35,Virtus Bologna (cyber),Hapoel Tel Aviv (cyber),15,19,12,10,11,19,11,10,0,0,49,58,Hapoel Tel Aviv (cyber),107,-9,0,Player Cyber,28
+CB-782640972,2026-12-26 16:05,Dubai (cyber),Panathinaikos (cyber),14,17,15,23,25,19,14,20,0,0,68,79,Panathinaikos (cyber),147,-11,0,Player Cyber,36
+CB-782647058,2026-12-26 16:35,Baskonia (cyber),Monaco (cyber),10,26,19,21,21,19,18,26,0,0,68,92,Monaco (cyber),160,-24,0,Player Cyber,25
+CB-782652653,2026-12-26 17:05,Virtus Bologna (cyber),Fenerbahce (cyber),17,21,20,15,29,19,12,24,0,0,78,79,Fenerbahce (cyber),157,-1,0,Player Cyber,37
+CB-782658894,2026-12-26 17:35,Dubai (cyber),Barcelona (cyber),12,21,17,30,14,18,18,17,0,0,61,86,Barcelona (cyber),147,-25,0,Player Cyber,35
+CB-782665355,2026-12-26 18:05,Panathinaikos (cyber),Baskonia (cyber),19,15,18,23,18,15,20,22,11,4,86,79,Panathinaikos (cyber),165,7,1,Player Cyber,30
+CB-782675968,2026-12-26 18:35,Maccabi Tel Aviv (cyber),Hapoel Tel Aviv (cyber),19,18,15,9,8,21,6,25,0,0,48,73,Hapoel Tel Aviv (cyber),121,-25,0,Player Cyber,24
+CB-782681709,2026-12-26 19:05,Fenerbahce (cyber),Monaco (cyber),8,17,17,11,19,10,10,22,0,0,54,60,Monaco (cyber),114,-6,0,Player Cyber,36
+CB-782688435,2026-12-26 19:35,Baskonia (cyber),Crvena Zvezda (cyber),13,23,19,21,12,22,22,18,0,0,66,84,Crvena Zvezda (cyber),150,-18,0,Player Cyber,37
+CB-782694294,2026-12-26 20:05,Olimpia Milano (cyber),Virtus Bologna (cyber),23,24,19,23,16,23,20,15,0,0,78,85,Virtus Bologna (cyber),163,-7,0,Player Cyber,28
+CB-782700923,2026-12-26 20:35,KK Partizan (cyber),Maccabi Tel Aviv (cyber),17,26,18,20,26,14,23,13,0,0,84,73,KK Partizan (cyber),157,11,0,Player Cyber,22
+CB-782707203,2026-12-26 21:05,Real Madrid Baloncesto (cyber),Baskonia (cyber),36,15,20,14,29,23,19,22,0,0,104,74,Real Madrid Baloncesto (cyber),178,30,0,Player Cyber,21
+CB-782713562,2026-12-26 21:35,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),31,17,19,17,19,20,21,14,0,0,90,68,Valencia (cyber),158,22,0,Player Cyber,21
+CB-782718713,2026-12-26 22:05,Barcelona (cyber),Hapoel Tel Aviv (cyber),12,10,7,25,17,11,23,21,0,0,59,67,Hapoel Tel Aviv (cyber),126,-8,0,Player Cyber,26
+CB-782724131,2026-12-26 22:35,KK Partizan (cyber),Maccabi Tel Aviv (cyber),19,23,20,16,21,28,23,18,0,0,83,85,Maccabi Tel Aviv (cyber),168,-2,0,Player Cyber,37
+CB-782729654,2026-12-26 23:05,Anadolu Efes (cyber),Baskonia (cyber),23,21,9,13,22,24,29,22,0,0,83,80,Anadolu Efes (cyber),163,3,0,Player Cyber,38
+CB-782735894,2026-12-26 23:35,Barcelona (cyber),Bayern Munich (cyber),27,27,26,13,20,13,19,14,0,0,92,67,Barcelona (cyber),159,25,0,Player Cyber,36
+CB-782740710,2026-12-27 00:05,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),13,22,14,22,10,20,5,21,0,0,42,85,Dubai (cyber),127,-43,0,Player Cyber,35
+CB-782744926,2026-12-27 00:35,Baskonia (cyber),Olimpia Milano (cyber),28,13,20,9,24,14,21,20,0,0,93,56,Baskonia (cyber),149,37,0,Player Cyber,18
+CB-782749043,2026-12-27 01:05,Fenerbahce (cyber),Monaco (cyber),11,21,9,18,4,11,14,22,0,0,38,72,Monaco (cyber),110,-34,0,Player Cyber,22
+CB-782753399,2026-12-27 01:35,Paris (cyber),Real Madrid Baloncesto (cyber),15,31,21,19,23,32,20,15,0,0,79,97,Real Madrid Baloncesto (cyber),176,-18,0,Player Cyber,35
+CB-782757682,2026-12-27 02:05,KK Partizan (cyber),Panathinaikos (cyber),7,19,20,20,19,16,23,28,0,0,69,83,Panathinaikos (cyber),152,-14,0,Player Cyber,38
+CB-782761651,2026-12-27 02:35,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),17,17,21,23,26,9,21,8,0,0,85,57,Valencia (cyber),142,28,0,Player Cyber,38
+CB-782765676,2026-12-27 03:05,Hapoel Tel Aviv (cyber),Crvena Zvezda (cyber),13,22,27,12,19,19,19,10,0,0,78,63,Hapoel Tel Aviv (cyber),141,15,0,Player Cyber,24
+CB-782770968,2026-12-27 03:35,Virtus Bologna (cyber),Fenerbahce (cyber),16,17,15,16,14,18,25,21,0,0,70,72,Fenerbahce (cyber),142,-2,0,Player Cyber,34
+CB-782775176,2026-12-27 04:05,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),18,19,18,17,10,19,27,14,0,0,73,69,Paris (cyber),142,4,0,Player Cyber,28
+CB-782779162,2026-12-27 04:35,Barcelona (cyber),Bayern Munich (cyber),18,20,14,18,24,17,12,25,0,0,68,80,Bayern Munich (cyber),148,-12,0,Player Cyber,25
+CB-782783326,2026-12-27 05:05,Valencia (cyber),Maccabi Tel Aviv (cyber),26,6,23,9,25,22,22,12,0,0,96,49,Valencia (cyber),145,47,0,Player Cyber,36
+CB-782787504,2026-12-27 05:35,Dubai (cyber),Panathinaikos (cyber),15,22,22,27,16,18,13,31,0,0,66,98,Panathinaikos (cyber),164,-32,0,Player Cyber,24
+CB-782791379,2026-12-27 06:05,Olimpia Milano (cyber),Bayern Munich (cyber),17,7,20,22,23,21,9,21,0,0,69,71,Bayern Munich (cyber),140,-2,0,Player Cyber,30
+CB-782795340,2026-12-27 06:35,Paris (cyber),Real Madrid Baloncesto (cyber),18,22,9,32,23,18,29,14,0,0,79,86,Real Madrid Baloncesto (cyber),165,-7,0,Player Cyber,18
+CB-782799185,2026-12-27 07:05,Olympiacos SFP Pireus (cyber),Baskonia (cyber),26,13,34,16,27,11,24,15,0,0,111,55,Olympiacos SFP Pireus (cyber),166,56,0,Player Cyber,28
+CB-782803944,2026-12-27 07:35,Barcelona (cyber),Hapoel Tel Aviv (cyber),19,12,18,20,22,11,25,19,0,0,84,62,Barcelona (cyber),146,22,0,Player Cyber,22
+CB-782808055,2026-12-27 08:05,Paris (cyber),Dubai (cyber),14,21,22,13,15,24,14,21,0,0,65,79,Dubai (cyber),144,-14,0,Player Cyber,18
+CB-782813079,2026-12-27 08:35,Bayern Munich (cyber),Baskonia (cyber),9,18,16,19,17,6,13,19,0,0,55,62,Baskonia (cyber),117,-7,0,Player Cyber,20
+CB-782817455,2026-12-27 09:05,KK Partizan (cyber),Fenerbahce (cyber),18,10,18,26,16,21,28,21,0,0,80,78,KK Partizan (cyber),158,2,0,Player Cyber,38
+CB-782822202,2026-12-27 09:35,Virtus Bologna (cyber),Zalgiris (cyber),4,18,17,9,11,15,15,22,0,0,47,64,Zalgiris (cyber),111,-17,0,Player Cyber,31
+CB-782847015,2026-12-27 12:05,Maccabi Tel Aviv (cyber),Hapoel Tel Aviv (cyber),26,14,14,29,21,18,24,21,0,0,85,82,Maccabi Tel Aviv (cyber),167,3,0,Player Cyber,24
+CB-782852546,2026-12-27 12:35,Dubai (cyber),KK Partizan (cyber),20,22,20,12,15,14,16,19,0,0,71,67,Dubai (cyber),138,4,0,Player Cyber,25
+CB-782857368,2026-12-27 13:05,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),22,20,20,19,22,20,17,6,0,0,81,65,Paris (cyber),146,16,0,Player Cyber,21
+CB-782862332,2026-12-27 13:35,Virtus Bologna (cyber),Fenerbahce (cyber),12,17,22,11,20,22,18,18,0,0,72,68,Virtus Bologna (cyber),140,4,0,Player Cyber,28
+CB-782867607,2026-12-27 14:05,KK Partizan (cyber),Panathinaikos (cyber),17,27,11,28,20,18,28,18,0,0,76,91,Panathinaikos (cyber),167,-15,0,Player Cyber,22
+CB-782874728,2026-12-27 14:35,Bayern Munich (cyber),Olympiacos SFP Pireus (cyber),22,20,13,22,11,27,20,13,0,0,66,82,Olympiacos SFP Pireus (cyber),148,-16,0,Player Cyber,34
+CB-782880706,2026-12-27 15:05,Maccabi Tel Aviv (cyber),Paris (cyber),21,13,24,18,15,14,13,17,0,0,73,62,Maccabi Tel Aviv (cyber),135,11,0,Player Cyber,24
+CB-782887373,2026-12-27 15:35,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),14,17,6,25,17,22,8,14,0,0,45,78,Dubai (cyber),123,-33,0,Player Cyber,35
+CB-782893139,2026-12-27 16:05,Barcelona (cyber),Bayern Munich (cyber),24,15,19,11,26,25,20,25,0,0,89,76,Barcelona (cyber),165,13,0,Player Cyber,19
+CB-782898948,2026-12-27 16:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),16,13,17,11,16,23,16,15,0,0,65,62,Hapoel Tel Aviv (cyber),127,3,0,Player Cyber,29
+CB-782904376,2026-12-27 17:05,Baskonia (cyber),Crvena Zvezda (cyber),26,18,22,23,18,13,20,16,0,0,86,70,Baskonia (cyber),156,16,0,Player Cyber,33
+CB-782911451,2026-12-27 17:35,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),20,22,19,13,21,20,23,20,0,0,83,75,Virtus Bologna (cyber),158,8,0,Player Cyber,19
+CB-782917086,2026-12-27 18:05,Maccabi Tel Aviv (cyber),Olimpia Milano (cyber),21,28,17,14,10,14,22,14,17,9,87,79,Maccabi Tel Aviv (cyber),166,8,1,Player Cyber,35
+CB-782924828,2026-12-27 18:35,KK Partizan (cyber),Baskonia (cyber),16,18,16,20,18,16,22,28,0,0,72,82,Baskonia (cyber),154,-10,0,Player Cyber,23
+CB-782931361,2026-12-27 19:05,Dubai (cyber),Zalgiris (cyber),14,18,17,25,25,15,26,20,0,0,82,78,Dubai (cyber),160,4,0,Player Cyber,20
+CB-782937881,2026-12-27 19:35,Maccabi Tel Aviv (cyber),Paris (cyber),17,20,21,13,19,20,17,17,0,0,74,70,Maccabi Tel Aviv (cyber),144,4,0,Player Cyber,23
+CB-782943604,2026-12-27 20:05,Panathinaikos (cyber),Bayern Munich (cyber),22,22,22,5,27,15,16,17,0,0,87,59,Panathinaikos (cyber),146,28,0,Player Cyber,31
+CB-782950500,2026-12-27 20:35,Baskonia (cyber),Zalgiris (cyber),17,31,23,22,10,27,18,21,0,0,68,101,Zalgiris (cyber),169,-33,0,Player Cyber,23
+CB-782955934,2026-12-27 21:05,Hapoel Tel Aviv (cyber),Valencia (cyber),28,19,10,17,20,6,20,19,0,0,78,61,Hapoel Tel Aviv (cyber),139,17,0,Player Cyber,30
+CB-782962473,2026-12-27 21:35,Paris (cyber),Maccabi Tel Aviv (cyber),17,27,32,8,15,15,14,15,0,0,78,65,Paris (cyber),143,13,0,Player Cyber,26
+CB-782968080,2026-12-27 22:05,Baskonia (cyber),Monaco (cyber),14,21,9,18,15,28,20,14,0,0,58,81,Monaco (cyber),139,-23,0,Player Cyber,32
+CB-782973296,2026-12-27 22:35,Hapoel Tel Aviv (cyber),Barcelona (cyber),27,22,20,20,9,23,11,15,0,0,67,80,Barcelona (cyber),147,-13,0,Player Cyber,28
+CB-782979251,2026-12-27 23:05,Virtus Bologna (cyber),Zalgiris (cyber),13,14,24,17,18,24,17,26,0,0,72,81,Zalgiris (cyber),153,-9,0,Player Cyber,24
+CB-782985232,2026-12-27 23:35,Baskonia (cyber),Maccabi Tel Aviv (cyber),12,30,18,23,22,18,19,14,0,0,71,85,Maccabi Tel Aviv (cyber),156,-14,0,Player Cyber,34
+CB-782989817,2026-12-28 00:05,Dubai (cyber),Hapoel Tel Aviv (cyber),23,19,24,20,20,13,21,18,0,0,88,70,Dubai (cyber),158,18,0,Player Cyber,33
+CB-782994675,2026-12-28 00:35,Olimpia Milano (cyber),Olympiacos SFP Pireus (cyber),10,29,12,26,17,25,10,18,0,0,49,98,Olympiacos SFP Pireus (cyber),147,-49,0,Player Cyber,31
+CB-782999062,2026-12-28 01:05,Paris (cyber),Crvena Zvezda (cyber),25,16,19,14,27,26,16,14,0,0,87,70,Paris (cyber),157,17,0,Player Cyber,20
+CB-783003573,2026-12-28 01:35,ASVEL Lyon-Villeurbanne (cyber),Barcelona (cyber),17,18,22,17,10,20,17,17,0,0,66,72,Barcelona (cyber),138,-6,0,Player Cyber,26
+CB-783007744,2026-12-28 02:05,Baskonia (cyber),KK Partizan (cyber),14,36,27,21,20,23,6,23,0,0,67,103,KK Partizan (cyber),170,-36,0,Player Cyber,27
+CB-783012788,2026-12-28 02:35,Dubai (cyber),Panathinaikos (cyber),16,28,22,22,13,14,12,26,0,0,63,90,Panathinaikos (cyber),153,-27,0,Player Cyber,28
+CB-783016729,2026-12-28 03:05,Valencia (cyber),Maccabi Tel Aviv (cyber),19,22,15,14,11,18,21,21,0,0,66,75,Maccabi Tel Aviv (cyber),141,-9,0,Player Cyber,19
+CB-783021361,2026-12-28 03:35,Olimpia Milano (cyber),Bayern Munich (cyber),29,13,19,18,19,18,16,18,0,0,83,67,Olimpia Milano (cyber),150,16,0,Player Cyber,26
+CB-783025079,2026-12-28 04:05,Hapoel Tel Aviv (cyber),ASVEL Lyon-Villeurbanne (cyber),18,14,14,18,24,13,24,26,0,0,80,71,Hapoel Tel Aviv (cyber),151,9,0,Player Cyber,37
+CB-783029232,2026-12-28 04:35,Baskonia (cyber),Zalgiris (cyber),22,16,21,13,12,19,16,34,0,0,71,82,Zalgiris (cyber),153,-11,0,Player Cyber,20
+CB-783033156,2026-12-28 05:05,Valencia (cyber),Monaco (cyber),17,21,16,13,22,19,20,14,0,0,75,67,Valencia (cyber),142,8,0,Player Cyber,38
+CB-783036961,2026-12-28 05:35,Virtus Bologna (cyber),Bayern Munich (cyber),20,18,18,15,20,18,28,23,0,0,86,74,Virtus Bologna (cyber),160,12,0,Player Cyber,20
+CB-783040533,2026-12-28 06:05,Paris (cyber),Crvena Zvezda (cyber),15,19,21,14,19,16,24,26,0,0,79,75,Paris (cyber),154,4,0,Player Cyber,33
+CB-783044198,2026-12-28 06:35,Valencia (cyber),Monaco (cyber),23,14,16,16,21,22,20,20,0,0,80,72,Valencia (cyber),152,8,0,Player Cyber,22
+CB-783047736,2026-12-28 07:05,Hapoel Tel Aviv (cyber),ASVEL Lyon-Villeurbanne (cyber),23,6,19,18,11,18,15,19,0,0,68,61,Hapoel Tel Aviv (cyber),129,7,0,Player Cyber,20
+CB-783051562,2026-12-28 07:35,Paris (cyber),Dubai (cyber),19,24,6,6,11,19,17,22,0,0,53,71,Dubai (cyber),124,-18,0,Player Cyber,29
+CB-783055312,2026-12-28 08:05,Virtus Bologna (cyber),Olimpia Milano (cyber),19,19,13,14,24,18,18,17,0,0,74,68,Virtus Bologna (cyber),142,6,0,Player Cyber,27
+CB-783059375,2026-12-28 08:35,Baskonia (cyber),Zalgiris (cyber),15,22,10,13,8,23,22,16,0,0,55,74,Zalgiris (cyber),129,-19,0,Player Cyber,34
+CB-783063447,2026-12-28 09:05,Hapoel Tel Aviv (cyber),Valencia (cyber),22,20,21,24,13,18,24,16,0,0,80,78,Hapoel Tel Aviv (cyber),158,2,0,Player Cyber,25
+CB-783067815,2026-12-28 09:35,Maccabi Tel Aviv (cyber),Dubai (cyber),20,21,16,17,10,23,24,22,0,0,70,83,Dubai (cyber),153,-13,0,Player Cyber,29
+CB-783072072,2026-12-28 10:05,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),13,28,11,27,14,17,21,15,0,0,59,87,Real Madrid Baloncesto (cyber),146,-28,0,Player Cyber,19
+CB-783076480,2026-12-28 10:35,Barcelona (cyber),Baskonia (cyber),28,21,18,14,24,24,27,19,0,0,97,78,Barcelona (cyber),175,19,0,Player Cyber,29
+CB-783081376,2026-12-28 11:05,KK Partizan (cyber),Fenerbahce (cyber),11,20,17,18,15,7,17,15,9,4,69,64,KK Partizan (cyber),133,5,1,Player Cyber,20
+CB-783086310,2026-12-28 11:35,Virtus Bologna (cyber),Zalgiris (cyber),16,22,16,26,18,17,23,22,0,0,73,87,Zalgiris (cyber),160,-14,0,Player Cyber,21
+CB-783090779,2026-12-28 12:05,Paris (cyber),Anadolu Efes (cyber),24,27,19,26,21,27,17,22,0,0,81,102,Anadolu Efes (cyber),183,-21,0,Player Cyber,38
+CB-783096025,2026-12-28 12:35,Fenerbahce (cyber),Baskonia (cyber),21,14,16,15,22,21,20,25,0,0,79,75,Fenerbahce (cyber),154,4,0,Player Cyber,21
+CB-783100777,2026-12-28 13:05,Virtus Bologna (cyber),Barcelona (cyber),16,14,21,15,24,24,16,17,0,0,77,70,Virtus Bologna (cyber),147,7,0,Player Cyber,35
+CB-783105614,2026-12-28 13:35,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),19,18,14,9,21,25,15,22,0,0,69,74,Panathinaikos (cyber),143,-5,0,Player Cyber,38
+CB-783110371,2026-12-28 14:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),15,20,17,11,9,23,16,16,0,0,57,70,Anadolu Efes (cyber),127,-13,0,Player Cyber,19
+CB-783115668,2026-12-28 14:35,Dubai (cyber),Barcelona (cyber),23,17,16,8,18,21,17,18,0,0,74,64,Dubai (cyber),138,10,0,Player Cyber,36
+CB-783121371,2026-12-28 15:05,Valencia (cyber),Baskonia (cyber),12,15,25,19,18,25,31,18,0,0,86,77,Valencia (cyber),163,9,0,Player Cyber,28
+CB-783126182,2026-12-28 15:35,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),14,21,13,16,17,20,21,5,0,0,65,62,Hapoel Tel Aviv (cyber),127,3,0,Player Cyber,37
+CB-783131437,2026-12-28 16:05,Dubai (cyber),Zalgiris (cyber),18,9,18,16,23,21,23,19,0,0,82,65,Dubai (cyber),147,17,0,Player Cyber,27
+CB-783136785,2026-12-28 16:35,KK Partizan (cyber),Fenerbahce (cyber),15,26,11,13,23,14,20,23,0,0,69,76,Fenerbahce (cyber),145,-7,0,Player Cyber,38
+CB-783141594,2026-12-28 17:05,Valencia (cyber),Hapoel Tel Aviv (cyber),19,22,22,11,27,16,21,20,0,0,89,69,Valencia (cyber),158,20,0,Player Cyber,29
+CB-783151266,2026-12-28 18:05,Olympiacos SFP Pireus (cyber),Baskonia (cyber),30,10,26,18,16,14,15,25,0,0,87,67,Olympiacos SFP Pireus (cyber),154,20,0,Player Cyber,25
+CB-783158966,2026-12-28 18:35,Barcelona (cyber),Paris (cyber),28,21,20,20,16,23,16,28,0,0,80,92,Paris (cyber),172,-12,0,Player Cyber,26
+CB-783164409,2026-12-28 19:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),14,20,15,24,12,16,14,23,0,0,55,83,Anadolu Efes (cyber),138,-28,0,Player Cyber,38
+CB-783170204,2026-12-28 19:35,Hapoel Tel Aviv (cyber),Valencia (cyber),11,16,27,14,16,28,18,14,7,2,79,74,Hapoel Tel Aviv (cyber),153,5,1,Player Cyber,22
+CB-783176030,2026-12-28 20:05,Crvena Zvezda (cyber),Baskonia (cyber),16,23,14,18,10,21,12,16,0,0,52,78,Baskonia (cyber),130,-26,0,Player Cyber,18
+CB-783181961,2026-12-28 20:35,Maccabi Tel Aviv (cyber),Olimpia Milano (cyber),15,17,20,17,20,19,19,28,0,0,74,81,Olimpia Milano (cyber),155,-7,0,Player Cyber,19
+CB-783187226,2026-12-28 21:05,Barcelona (cyber),Bayern Munich (cyber),20,19,17,12,29,17,15,28,0,0,81,76,Barcelona (cyber),157,5,0,Player Cyber,34
+CB-783193426,2026-12-28 21:35,KK Partizan (cyber),Fenerbahce (cyber),13,20,23,15,22,18,18,18,0,0,76,71,KK Partizan (cyber),147,5,0,Player Cyber,33
+CB-783199734,2026-12-28 22:05,Paris (cyber),Anadolu Efes (cyber),13,13,11,16,34,15,24,18,0,0,82,62,Paris (cyber),144,20,0,Player Cyber,19
+CB-783206134,2026-12-28 22:35,Valencia (cyber),Hapoel Tel Aviv (cyber),24,10,21,18,25,22,8,15,0,0,78,65,Valencia (cyber),143,13,0,Player Cyber,30
+CB-783211651,2026-12-28 23:05,KK Partizan (cyber),Maccabi Tel Aviv (cyber),14,16,24,10,16,10,20,10,0,0,74,46,KK Partizan (cyber),120,28,0,Player Cyber,23
+CB-783217567,2026-12-28 23:35,Virtus Bologna (cyber),Bayern Munich (cyber),25,15,16,10,23,24,19,28,0,0,83,77,Virtus Bologna (cyber),160,6,0,Player Cyber,21
+CB-783222513,2026-12-29 00:05,Valencia (cyber),Baskonia (cyber),24,18,18,25,13,22,8,18,0,0,63,83,Baskonia (cyber),146,-20,0,Player Cyber,37
+CB-783227995,2026-12-29 00:35,Hapoel Tel Aviv (cyber),Crvena Zvezda (cyber),20,20,20,23,17,16,21,23,0,0,78,82,Crvena Zvezda (cyber),160,-4,0,Player Cyber,36
+CB-783232221,2026-12-29 01:05,Virtus Bologna (cyber),Barcelona (cyber),18,17,22,14,19,25,13,22,0,0,72,78,Barcelona (cyber),150,-6,0,Player Cyber,23
+CB-783236846,2026-12-29 01:35,Baskonia (cyber),KK Partizan (cyber),21,21,14,26,19,30,23,18,0,0,77,95,KK Partizan (cyber),172,-18,0,Player Cyber,37
+CB-783240830,2026-12-29 02:05,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),25,7,12,10,16,6,15,13,0,0,68,36,Paris (cyber),104,32,0,Player Cyber,31
+CB-783244932,2026-12-29 02:35,Dubai (cyber),Virtus Bologna (cyber),15,15,24,19,24,12,16,14,0,0,79,60,Dubai (cyber),139,19,0,Player Cyber,24
+CB-783249014,2026-12-29 03:05,Olimpia Milano (cyber),Baskonia (cyber),17,21,24,12,21,21,21,21,0,0,83,75,Olimpia Milano (cyber),158,8,0,Player Cyber,29
+CB-783254066,2026-12-29 03:35,ASVEL Lyon-Villeurbanne (cyber),Panathinaikos (cyber),5,27,19,20,16,16,11,15,0,0,51,78,Panathinaikos (cyber),129,-27,0,Player Cyber,22
+CB-783257930,2026-12-29 04:05,Paris (cyber),Hapoel Tel Aviv (cyber),22,16,17,18,29,9,15,13,0,0,83,56,Paris (cyber),139,27,0,Player Cyber,28
+CB-783261749,2026-12-29 04:35,Dubai (cyber),Olimpia Milano (cyber),15,10,22,19,23,18,7,10,0,0,67,57,Dubai (cyber),124,10,0,Player Cyber,27
+CB-783265465,2026-12-29 05:05,Baskonia (cyber),Maccabi Tel Aviv (cyber),11,17,22,21,20,25,23,15,0,0,76,78,Maccabi Tel Aviv (cyber),154,-2,0,Player Cyber,27
+CB-783269306,2026-12-29 05:35,Barcelona (cyber),Hapoel Tel Aviv (cyber),15,28,15,21,18,20,26,24,0,0,74,93,Hapoel Tel Aviv (cyber),167,-19,0,Player Cyber,20
+CB-783272946,2026-12-29 06:05,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),22,34,14,21,26,16,16,21,0,0,78,92,Real Madrid Baloncesto (cyber),170,-14,0,Player Cyber,20
+CB-783276655,2026-12-29 06:35,Maccabi Tel Aviv (cyber),Olimpia Milano (cyber),14,23,12,14,19,25,11,19,0,0,56,81,Olimpia Milano (cyber),137,-25,0,Player Cyber,22
+CB-783287701,2026-12-29 08:05,Virtus Bologna (cyber),Fenerbahce (cyber),17,19,17,22,17,14,13,17,0,0,64,72,Fenerbahce (cyber),136,-8,0,Player Cyber,24
+CB-783291705,2026-12-29 08:35,Olimpia Milano (cyber),Paris (cyber),20,21,17,21,28,12,15,10,0,0,80,64,Olimpia Milano (cyber),144,16,0,Player Cyber,38
+CB-783295559,2026-12-29 09:05,Hapoel Tel Aviv (cyber),Barcelona (cyber),12,28,25,17,21,33,24,23,0,0,82,101,Barcelona (cyber),183,-19,0,Player Cyber,26
+CB-783299862,2026-12-29 09:35,Virtus Bologna (cyber),Valencia (cyber),20,19,23,13,31,16,12,32,0,0,86,80,Virtus Bologna (cyber),166,6,0,Player Cyber,34
+CB-783304089,2026-12-29 10:05,Real Madrid Baloncesto (cyber),Baskonia (cyber),23,6,22,11,20,25,23,25,0,0,88,67,Real Madrid Baloncesto (cyber),155,21,0,Player Cyber,30
+CB-783308569,2026-12-29 10:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),16,12,16,19,20,20,8,21,0,0,60,72,Maccabi Tel Aviv (cyber),132,-12,0,Player Cyber,33
+CB-783313784,2026-12-29 11:05,Valencia (cyber),Olympiacos SFP Pireus (cyber),16,16,8,22,17,23,28,18,0,0,69,79,Olympiacos SFP Pireus (cyber),148,-10,0,Player Cyber,36
+CB-783319173,2026-12-29 11:35,Dubai (cyber),ASVEL Lyon-Villeurbanne (cyber),17,13,11,20,26,6,17,8,0,0,71,47,Dubai (cyber),118,24,0,Player Cyber,21
+CB-783323937,2026-12-29 12:05,KK Partizan (cyber),Baskonia (cyber),19,28,17,17,23,18,16,14,0,0,75,77,Baskonia (cyber),152,-2,0,Player Cyber,24
+CB-783329137,2026-12-29 12:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),18,17,12,11,13,13,12,15,0,0,55,56,Maccabi Tel Aviv (cyber),111,-1,0,Player Cyber,21
+CB-783334455,2026-12-29 13:05,Virtus Bologna (cyber),Zalgiris (cyber),10,9,13,17,12,19,24,14,9,10,68,69,Zalgiris (cyber),137,-1,1,Player Cyber,27
+CB-783339188,2026-12-29 13:35,Valencia (cyber),KK Partizan (cyber),21,13,11,19,18,13,24,22,0,0,74,67,Valencia (cyber),141,7,0,Player Cyber,31
+CB-783344322,2026-12-29 14:05,Baskonia (cyber),Fenerbahce (cyber),31,16,21,15,17,13,18,10,0,0,87,54,Baskonia (cyber),141,33,0,Player Cyber,33
+CB-783349741,2026-12-29 14:35,Dubai (cyber),Zalgiris (cyber),12,20,15,14,20,16,23,25,0,0,70,75,Zalgiris (cyber),145,-5,0,Player Cyber,32
+CB-783355271,2026-12-29 15:05,Barcelona (cyber),Paris (cyber),19,18,9,26,29,23,27,13,0,0,84,80,Barcelona (cyber),164,4,0,Player Cyber,28
+CB-783360325,2026-12-29 15:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),20,21,11,19,14,12,19,17,0,0,64,69,Maccabi Tel Aviv (cyber),133,-5,0,Player Cyber,36
+CB-783365711,2026-12-29 16:05,KK Partizan (cyber),Baskonia (cyber),30,17,18,24,14,16,24,31,0,0,86,88,Baskonia (cyber),174,-2,0,Player Cyber,29
+CB-783371311,2026-12-29 16:35,Olimpia Milano (cyber),Paris (cyber),17,15,18,14,22,18,24,18,0,0,81,65,Olimpia Milano (cyber),146,16,0,Player Cyber,32
+CB-783376220,2026-12-29 17:05,Dubai (cyber),Real Madrid Baloncesto (cyber),22,22,14,23,17,28,13,25,0,0,66,98,Real Madrid Baloncesto (cyber),164,-32,0,Player Cyber,38
+CB-783381335,2026-12-29 17:35,Virtus Bologna (cyber),Crvena Zvezda (cyber),20,20,13,15,15,26,20,22,0,0,68,83,Crvena Zvezda (cyber),151,-15,0,Player Cyber,33
+CB-783386125,2026-12-29 18:05,Valencia (cyber),KK Partizan (cyber),23,20,24,20,16,10,15,24,0,0,78,74,Valencia (cyber),152,4,0,Player Cyber,22
+CB-783391896,2026-12-29 18:35,Dubai (cyber),Barcelona (cyber),12,32,25,13,28,12,11,22,0,0,76,79,Barcelona (cyber),155,-3,0,Player Cyber,19
+CB-783397149,2026-12-29 19:05,Olimpia Milano (cyber),Paris (cyber),22,16,12,19,27,27,12,17,0,0,73,79,Paris (cyber),152,-6,0,Player Cyber,21
+CB-783403334,2026-12-29 19:35,KK Partizan (cyber),Fenerbahce (cyber),15,22,22,13,20,10,21,13,0,0,78,58,KK Partizan (cyber),136,20,0,Player Cyber,24
+CB-783409756,2026-12-29 20:05,Bayern Munich (cyber),Baskonia (cyber),12,18,10,21,22,8,25,7,0,0,69,54,Bayern Munich (cyber),123,15,0,Player Cyber,32
+CB-783415903,2026-12-29 20:35,Barcelona (cyber),Hapoel Tel Aviv (cyber),20,16,13,21,27,22,19,13,0,0,79,72,Barcelona (cyber),151,7,0,Player Cyber,37
+CB-783422115,2026-12-29 21:05,Maccabi Tel Aviv (cyber),Olimpia Milano (cyber),13,13,17,8,20,19,13,9,0,0,63,49,Maccabi Tel Aviv (cyber),112,14,0,Player Cyber,34
+CB-783429149,2026-12-29 21:35,Virtus Bologna (cyber),Anadolu Efes (cyber),20,21,17,20,9,21,15,21,0,0,61,83,Anadolu Efes (cyber),144,-22,0,Player Cyber,26
+CB-783435640,2026-12-29 22:05,Baskonia (cyber),Barcelona (cyber),9,17,23,26,22,26,19,12,0,0,73,81,Barcelona (cyber),154,-8,0,Player Cyber,25
+CB-783442845,2026-12-29 22:35,Olimpia Milano (cyber),Olympiacos SFP Pireus (cyber),20,19,9,21,14,29,20,16,0,0,63,85,Olympiacos SFP Pireus (cyber),148,-22,0,Player Cyber,29
+CB-783451553,2026-12-29 23:05,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),17,27,4,13,18,27,15,19,0,0,54,86,Real Madrid Baloncesto (cyber),140,-32,0,Player Cyber,23
+CB-783457574,2026-12-29 23:35,Dubai (cyber),ASVEL Lyon-Villeurbanne (cyber),15,11,20,13,21,10,20,14,0,0,76,48,Dubai (cyber),124,28,0,Player Cyber,19
+CB-783462794,2026-12-30 00:05,Hapoel Tel Aviv (cyber),Barcelona (cyber),9,26,17,17,17,22,10,21,0,0,53,86,Barcelona (cyber),139,-33,0,Player Cyber,26
+CB-783467525,2026-12-30 00:35,Virtus Bologna (cyber),Anadolu Efes (cyber),9,15,24,24,13,23,23,27,0,0,69,89,Anadolu Efes (cyber),158,-20,0,Player Cyber,26
+CB-783471771,2026-12-30 01:05,Dubai (cyber),Maccabi Tel Aviv (cyber),20,19,17,19,18,18,13,16,0,0,68,72,Maccabi Tel Aviv (cyber),140,-4,0,Player Cyber,37
+CB-783475762,2026-12-30 01:35,ASVEL Lyon-Villeurbanne (cyber),Panathinaikos (cyber),16,29,14,17,12,22,12,20,0,0,54,88,Panathinaikos (cyber),142,-34,0,Player Cyber,29
+CB-783479963,2026-12-30 02:05,Valencia (cyber),Olympiacos SFP Pireus (cyber),24,9,21,21,11,17,12,30,0,0,68,77,Olympiacos SFP Pireus (cyber),145,-9,0,Player Cyber,37
+CB-783484258,2026-12-30 02:35,Hapoel Tel Aviv (cyber),Maccabi Tel Aviv (cyber),19,13,18,11,17,16,17,12,0,0,71,52,Hapoel Tel Aviv (cyber),123,19,0,Player Cyber,18
+CB-783488701,2026-12-30 03:05,Paris (cyber),Virtus Bologna (cyber),22,17,27,20,14,24,18,9,0,0,81,70,Paris (cyber),151,11,0,Player Cyber,22
+CB-783494408,2026-12-30 03:35,Baskonia (cyber),KK Partizan (cyber),8,24,20,30,12,33,12,19,0,0,52,106,KK Partizan (cyber),158,-54,0,Player Cyber,22
+CB-783498556,2026-12-30 04:05,Dubai (cyber),Maccabi Tel Aviv (cyber),28,12,11,10,19,19,11,19,0,0,69,60,Dubai (cyber),129,9,0,Player Cyber,27
+CB-783502710,2026-12-30 04:35,Olimpia Milano (cyber),Bayern Munich (cyber),20,20,19,20,20,8,11,27,0,0,70,75,Bayern Munich (cyber),145,-5,0,Player Cyber,23
+CB-783506643,2026-12-30 05:05,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),23,6,14,12,30,12,14,12,0,0,81,42,Hapoel Tel Aviv (cyber),123,39,0,Player Cyber,30
+CB-783510485,2026-12-30 05:35,Paris (cyber),Real Madrid Baloncesto (cyber),19,21,20,23,14,23,14,20,0,0,67,87,Real Madrid Baloncesto (cyber),154,-20,0,Player Cyber,32
+CB-783514302,2026-12-30 06:05,KK Partizan (cyber),Baskonia (cyber),10,16,24,13,24,26,16,26,0,0,74,81,Baskonia (cyber),155,-7,0,Player Cyber,27
+CB-783518765,2026-12-30 06:35,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),12,12,20,26,15,11,14,12,9,2,70,63,ASVEL Lyon-Villeurbanne (cyber),133,7,1,Player Cyber,29
+CB-783522636,2026-12-30 07:05,Dubai (cyber),Zalgiris (cyber),22,22,22,12,20,23,23,22,0,0,87,79,Dubai (cyber),166,8,0,Player Cyber,38
+CB-783526368,2026-12-30 07:35,Baskonia (cyber),Crvena Zvezda (cyber),19,11,14,19,13,30,31,15,0,0,77,75,Baskonia (cyber),152,2,0,Player Cyber,29
+CB-783530036,2026-12-30 08:05,Olimpia Milano (cyber),Valencia (cyber),17,17,10,15,21,17,14,27,0,0,62,76,Valencia (cyber),138,-14,0,Player Cyber,34
+CB-783534532,2026-12-30 08:35,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),21,8,23,15,22,18,17,14,0,0,83,55,Hapoel Tel Aviv (cyber),138,28,0,Player Cyber,33
+CB-783538548,2026-12-30 09:05,Baskonia (cyber),Panathinaikos (cyber),12,28,21,19,29,12,19,22,12,12,102,103,Panathinaikos (cyber),205,-1,1,Player Cyber,19
+CB-783542885,2026-12-30 09:35,Dubai (cyber),Bayern Munich (cyber),18,22,26,11,19,10,14,18,0,0,77,61,Dubai (cyber),138,16,0,Player Cyber,37
+CB-783547216,2026-12-30 10:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),5,24,17,18,18,22,23,15,0,0,63,79,Anadolu Efes (cyber),142,-16,0,Player Cyber,22
+CB-783551922,2026-12-30 10:35,Barcelona (cyber),Paris (cyber),20,18,25,15,29,23,21,18,0,0,95,74,Barcelona (cyber),169,21,0,Player Cyber,31
+CB-783556967,2026-12-30 11:05,Virtus Bologna (cyber),Dubai (cyber),22,22,11,24,15,10,22,10,0,0,70,66,Virtus Bologna (cyber),136,4,0,Player Cyber,35
+CB-783562095,2026-12-30 11:35,Olympiacos SFP Pireus (cyber),Baskonia (cyber),18,8,24,29,26,23,23,21,0,0,91,81,Olympiacos SFP Pireus (cyber),172,10,0,Player Cyber,37
+CB-783567288,2026-12-30 12:05,KK Partizan (cyber),Panathinaikos (cyber),23,25,33,21,10,18,9,30,0,0,75,94,Panathinaikos (cyber),169,-19,0,Player Cyber,34
+CB-783572178,2026-12-30 12:35,Paris (cyber),Dubai (cyber),15,13,20,25,14,19,24,24,0,0,73,81,Dubai (cyber),154,-8,0,Player Cyber,37
+CB-783577696,2026-12-30 13:05,Baskonia (cyber),Barcelona (cyber),8,22,21,15,11,24,14,21,0,0,54,82,Barcelona (cyber),136,-28,0,Player Cyber,38
+CB-783582958,2026-12-30 13:35,Virtus Bologna (cyber),Olimpia Milano (cyber),19,11,16,12,19,16,18,21,0,0,72,60,Virtus Bologna (cyber),132,12,0,Player Cyber,25
+CB-783587883,2026-12-30 14:05,Fenerbahce (cyber),Monaco (cyber),11,23,7,15,18,15,15,14,0,0,51,67,Monaco (cyber),118,-16,0,Player Cyber,23
+CB-783593333,2026-12-30 14:35,Hapoel Tel Aviv (cyber),Anadolu Efes (cyber),17,23,3,18,22,16,10,11,0,0,52,68,Anadolu Efes (cyber),120,-16,0,Player Cyber,31
+CB-783599968,2026-12-30 15:05,Virtus Bologna (cyber),Barcelona (cyber),22,24,20,12,14,15,11,23,0,0,67,74,Barcelona (cyber),141,-7,0,Player Cyber,36
+CB-783605311,2026-12-30 15:35,Real Madrid Baloncesto (cyber),Maccabi Tel Aviv (cyber),11,19,19,14,24,16,18,9,0,0,72,58,Real Madrid Baloncesto (cyber),130,14,0,Player Cyber,32
+CB-783610856,2026-12-30 16:05,Baskonia (cyber),Zalgiris (cyber),13,17,23,13,16,26,28,23,0,0,80,79,Baskonia (cyber),159,1,0,Player Cyber,33
+CB-783616528,2026-12-30 16:35,Paris (cyber),Anadolu Efes (cyber),20,26,23,16,12,22,13,22,0,0,68,86,Anadolu Efes (cyber),154,-18,0,Player Cyber,27
+CB-783621488,2026-12-30 17:05,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),20,17,22,22,16,28,10,21,0,0,68,88,Panathinaikos (cyber),156,-20,0,Player Cyber,19
+CB-783626193,2026-12-30 17:35,Dubai (cyber),Baskonia (cyber),18,22,19,19,21,12,22,22,0,0,80,75,Dubai (cyber),155,5,0,Player Cyber,23
+CB-783630695,2026-12-30 18:05,Valencia (cyber),Olympiacos SFP Pireus (cyber),17,9,19,25,15,15,17,26,0,0,68,75,Olympiacos SFP Pireus (cyber),143,-7,0,Player Cyber,35
+CB-783635729,2026-12-30 18:35,Virtus Bologna (cyber),Panathinaikos (cyber),9,25,14,22,16,21,17,14,0,0,56,82,Panathinaikos (cyber),138,-26,0,Player Cyber,24
+CB-783640315,2026-12-30 19:05,Paris (cyber),Dubai (cyber),13,20,23,11,19,20,14,27,0,0,69,78,Dubai (cyber),147,-9,0,Player Cyber,21
+CB-783645966,2026-12-30 19:35,Baskonia (cyber),Olimpia Milano (cyber),17,21,18,16,20,25,13,20,0,0,68,82,Olimpia Milano (cyber),150,-14,0,Player Cyber,33
+CB-783653046,2026-12-30 20:05,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),20,25,13,19,21,25,23,22,0,0,77,91,Real Madrid Baloncesto (cyber),168,-14,0,Player Cyber,32
+CB-783659258,2026-12-30 20:35,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),16,17,13,15,13,17,7,15,0,0,49,64,Maccabi Tel Aviv (cyber),113,-15,0,Player Cyber,23
+CB-783665041,2026-12-30 21:05,Zalgiris (cyber),Baskonia (cyber),18,17,19,25,27,17,10,23,0,0,74,82,Baskonia (cyber),156,-8,0,Player Cyber,23
+CB-783672762,2026-12-30 21:35,Panathinaikos (cyber),Bayern Munich (cyber),20,22,22,15,27,19,28,13,0,0,97,69,Panathinaikos (cyber),166,28,0,Player Cyber,36
+CB-783678549,2026-12-30 22:05,Virtus Bologna (cyber),Real Madrid Baloncesto (cyber),12,25,15,25,21,33,9,23,0,0,57,106,Real Madrid Baloncesto (cyber),163,-49,0,Player Cyber,18
+CB-783686777,2026-12-30 22:35,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),13,14,22,10,28,16,15,10,0,0,78,50,Valencia (cyber),128,28,0,Player Cyber,32
+CB-783695236,2026-12-30 23:05,Olympiacos SFP Pireus (cyber),Baskonia (cyber),21,24,28,21,20,29,19,11,0,0,88,85,Olympiacos SFP Pireus (cyber),173,3,0,Player Cyber,22
+CB-783701283,2026-12-30 23:35,Dubai (cyber),Bayern Munich (cyber),31,18,12,7,22,15,21,11,0,0,86,51,Dubai (cyber),137,35,0,Player Cyber,29
+CB-783706599,2026-12-31 00:05,Virtus Bologna (cyber),Olimpia Milano (cyber),11,21,27,18,15,19,14,16,0,0,67,74,Olimpia Milano (cyber),141,-7,0,Player Cyber,20
+CB-783712016,2026-12-31 00:35,Barcelona (cyber),Paris (cyber),31,21,18,24,19,18,19,12,0,0,87,75,Barcelona (cyber),162,12,0,Player Cyber,37
+CB-783716869,2026-12-31 01:05,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),13,15,19,19,15,13,9,14,0,0,56,61,Maccabi Tel Aviv (cyber),117,-5,0,Player Cyber,32
+CB-783721336,2026-12-31 01:35,Baskonia (cyber),Real Madrid Baloncesto (cyber),18,28,24,28,18,17,18,18,0,0,78,91,Real Madrid Baloncesto (cyber),169,-13,0,Player Cyber,33
+CB-783725709,2026-12-31 02:05,Olimpia Milano (cyber),Olympiacos SFP Pireus (cyber),8,17,12,23,25,24,13,20,0,0,58,84,Olympiacos SFP Pireus (cyber),142,-26,0,Player Cyber,36
+CB-783730060,2026-12-31 02:35,Dubai (cyber),KK Partizan (cyber),22,16,15,14,21,13,12,15,0,0,70,58,Dubai (cyber),128,12,0,Player Cyber,32
+CB-783734061,2026-12-31 03:05,Virtus Bologna (cyber),Crvena Zvezda (cyber),15,14,28,15,24,27,16,18,0,0,83,74,Virtus Bologna (cyber),157,9,0,Player Cyber,31
+CB-783739652,2026-12-31 03:35,Baskonia (cyber),Olympiacos SFP Pireus (cyber),12,27,13,17,12,20,16,17,0,0,53,81,Olympiacos SFP Pireus (cyber),134,-28,0,Player Cyber,35
+CB-783743862,2026-12-31 04:05,Valencia (cyber),KK Partizan (cyber),19,19,16,26,19,17,23,17,0,0,77,79,KK Partizan (cyber),156,-2,0,Player Cyber,30
+CB-783747967,2026-12-31 04:35,Dubai (cyber),Maccabi Tel Aviv (cyber),19,11,19,11,19,20,9,30,0,0,66,72,Maccabi Tel Aviv (cyber),138,-6,0,Player Cyber,31
+CB-783751728,2026-12-31 05:05,Crvena Zvezda (cyber),Baskonia (cyber),18,22,22,19,20,22,11,19,0,0,71,82,Baskonia (cyber),153,-11,0,Player Cyber,31
+CB-783755545,2026-12-31 05:35,Virtus Bologna (cyber),Hapoel Tel Aviv (cyber),14,16,10,23,18,15,20,18,0,0,62,72,Hapoel Tel Aviv (cyber),134,-10,0,Player Cyber,19
+CB-783759276,2026-12-31 06:05,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),19,4,20,18,22,16,30,12,0,0,91,50,Valencia (cyber),141,41,0,Player Cyber,34
+CB-783763009,2026-12-31 06:35,Olimpia Milano (cyber),Bayern Munich (cyber),31,16,19,15,20,11,18,18,0,0,88,60,Olimpia Milano (cyber),148,28,0,Player Cyber,36
+CB-783766661,2026-12-31 07:05,Baskonia (cyber),Fenerbahce (cyber),16,18,27,22,20,14,22,14,0,0,85,68,Baskonia (cyber),153,17,0,Player Cyber,28
+CB-783770499,2026-12-31 07:35,Paris (cyber),Real Madrid Baloncesto (cyber),18,18,22,21,14,35,17,21,0,0,71,95,Real Madrid Baloncesto (cyber),166,-24,0,Player Cyber,31
+CB-783774274,2026-12-31 08:05,Dubai (cyber),Maccabi Tel Aviv (cyber),11,19,27,19,16,18,18,11,0,0,72,67,Dubai (cyber),139,5,0,Player Cyber,21
+CB-783778147,2026-12-31 08:35,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),20,15,8,30,24,18,19,15,0,0,71,78,Virtus Bologna (cyber),149,-7,0,Player Cyber,31
+CB-783781986,2026-12-31 09:05,Olimpia Milano (cyber),Baskonia (cyber),23,18,7,19,19,12,28,26,0,0,77,75,Olimpia Milano (cyber),152,2,0,Player Cyber,26
+CB-783786361,2026-12-31 09:35,Valencia (cyber),Panathinaikos (cyber),22,26,15,25,13,13,29,12,0,0,79,76,Valencia (cyber),155,3,0,Player Cyber,24
+CB-783790670,2026-12-31 10:05,Hapoel Tel Aviv (cyber),Anadolu Efes (cyber),12,22,5,15,26,24,21,16,0,0,64,77,Anadolu Efes (cyber),141,-13,0,Player Cyber,18
+CB-783795042,2026-12-31 10:35,Olimpia Milano (cyber),Virtus Bologna (cyber),26,17,18,20,13,10,23,18,0,0,80,65,Olimpia Milano (cyber),145,15,0,Player Cyber,31
+CB-783799608,2026-12-31 11:05,Real Madrid Baloncesto (cyber),Baskonia (cyber),29,10,13,15,29,17,13,24,0,0,84,66,Real Madrid Baloncesto (cyber),150,18,0,Player Cyber,23
+CB-783804237,2026-12-31 11:35,Valencia (cyber),Maccabi Tel Aviv (cyber),12,13,22,6,24,15,19,22,0,0,77,56,Valencia (cyber),133,21,0,Player Cyber,29
+CB-783809018,2026-12-31 12:05,Hapoel Tel Aviv (cyber),Virtus Bologna (cyber),15,26,19,17,23,16,27,25,3,15,87,99,Virtus Bologna (cyber),186,-12,1,Player Cyber,21
+CB-783813730,2026-12-31 12:35,Barcelona (cyber),Baskonia (cyber),27,15,22,20,18,18,22,16,0,0,89,69,Barcelona (cyber),158,20,0,Player Cyber,21
+CB-783818225,2026-12-31 13:05,Dubai (cyber),Olympiacos SFP Pireus (cyber),17,13,9,15,20,25,20,21,0,0,66,74,Olympiacos SFP Pireus (cyber),140,-8,0,Player Cyber,38
+CB-783822833,2026-12-31 13:35,Valencia (cyber),ASVEL Lyon-Villeurbanne (cyber),18,17,12,18,13,13,26,16,0,0,69,64,Valencia (cyber),133,5,0,Player Cyber,30
+CB-783827330,2026-12-31 14:05,Baskonia (cyber),Olimpia Milano (cyber),14,17,25,13,25,22,17,11,0,0,81,63,Baskonia (cyber),144,18,0,Player Cyber,18
+CB-783832192,2026-12-31 14:35,Dubai (cyber),Virtus Bologna (cyber),23,13,15,16,21,14,26,16,0,0,85,59,Dubai (cyber),144,26,0,Player Cyber,25
+CB-783837143,2026-12-31 15:05,Hapoel Tel Aviv (cyber),ASVEL Lyon-Villeurbanne (cyber),14,19,17,11,20,10,19,7,0,0,70,47,Hapoel Tel Aviv (cyber),117,23,0,Player Cyber,25
+CB-783842084,2026-12-31 15:35,Baskonia (cyber),Olympiacos SFP Pireus (cyber),14,20,13,32,9,26,23,13,0,0,59,91,Olympiacos SFP Pireus (cyber),150,-32,0,Player Cyber,37
+CB-783847101,2026-12-31 16:05,Dubai (cyber),Valencia (cyber),17,17,8,19,15,21,18,17,0,0,58,74,Valencia (cyber),132,-16,0,Player Cyber,37
+CB-783852436,2026-12-31 16:35,Hapoel Tel Aviv (cyber),Anadolu Efes (cyber),17,18,19,16,24,17,17,12,0,0,77,63,Hapoel Tel Aviv (cyber),140,14,0,Player Cyber,22
+CB-783856907,2026-12-31 17:05,Panathinaikos (cyber),Baskonia (cyber),33,19,21,34,13,21,20,24,0,0,87,98,Baskonia (cyber),185,-11,0,Player Cyber,24
+CB-783861353,2026-12-31 17:35,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),13,12,19,18,16,15,19,8,0,0,67,53,Paris (cyber),120,14,0,Player Cyber,27
+CB-783865709,2026-12-31 18:05,Virtus Bologna (cyber),Crvena Zvezda (cyber),10,15,11,23,17,13,20,14,0,0,58,65,Crvena Zvezda (cyber),123,-7,0,Player Cyber,31
+CB-783871073,2026-12-31 18:35,Anadolu Efes (cyber),Baskonia (cyber),17,8,20,20,19,26,21,32,0,0,77,86,Baskonia (cyber),163,-9,0,Player Cyber,19
+CB-783875432,2026-12-31 19:05,Maccabi Tel Aviv (cyber),Dubai (cyber),23,20,20,23,18,20,22,11,0,0,83,74,Maccabi Tel Aviv (cyber),157,9,0,Player Cyber,26
+CB-783880015,2026-12-31 19:35,Barcelona (cyber),Paris (cyber),17,21,19,10,14,14,19,9,0,0,69,54,Barcelona (cyber),123,15,0,Player Cyber,25
+CB-783884041,2026-12-31 20:05,Anadolu Efes (cyber),Baskonia (cyber),14,22,19,18,23,19,16,22,0,0,72,81,Baskonia (cyber),153,-9,0,Player Cyber,23
+CB-783888533,2026-12-31 20:35,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),16,12,16,21,23,16,18,10,0,0,73,59,ASVEL Lyon-Villeurbanne (cyber),132,14,0,Player Cyber,29
+CB-783892858,2026-12-31 21:05,Dubai (cyber),Barcelona (cyber),20,16,16,19,19,24,18,21,0,0,73,80,Barcelona (cyber),153,-7,0,Player Cyber,18
+CB-783897751,2026-12-31 21:35,Baskonia (cyber),Fenerbahce (cyber),16,15,12,19,19,14,15,24,0,0,62,72,Fenerbahce (cyber),134,-10,0,Player Cyber,34
+CB-783902187,2026-12-31 22:05,Paris (cyber),ASVEL Lyon-Villeurbanne (cyber),22,18,17,15,18,10,20,12,0,0,77,55,Paris (cyber),132,22,0,Player Cyber,27
+CB-783906965,2026-12-31 22:35,Virtus Bologna (cyber),Anadolu Efes (cyber),26,12,14,16,18,13,10,13,0,0,68,54,Virtus Bologna (cyber),122,14,0,Player Cyber,21
+CB-783911209,2026-12-31 23:05,Valencia (cyber),Panathinaikos (cyber),23,24,21,21,13,35,18,11,0,0,75,91,Panathinaikos (cyber),166,-16,0,Player Cyber,33
+CB-783916701,2026-12-31 23:35,Hapoel Tel Aviv (cyber),ASVEL Lyon-Villeurbanne (cyber),16,16,16,12,18,4,8,19,0,0,58,51,Hapoel Tel Aviv (cyber),109,7,0,Player Cyber,23
+CB-783920541,2027-01-01 00:05,Dubai (cyber),KK Partizan (cyber),22,15,15,19,18,6,15,14,0,0,70,54,Dubai (cyber),124,16,0,Player Cyber,34
+CB-783924583,2027-01-01 00:35,Virtus Bologna (cyber),Crvena Zvezda (cyber),16,16,19,23,17,21,17,18,0,0,69,78,Crvena Zvezda (cyber),147,-9,0,Player Cyber,31
+CB-783928322,2027-01-01 01:05,Bayern Munich (cyber),Baskonia (cyber),13,33,27,22,23,16,11,24,0,0,74,95,Baskonia (cyber),169,-21,0,Player Cyber,36
+CB-783931959,2027-01-01 01:35,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),10,14,11,20,15,9,10,14,0,0,46,57,Panathinaikos (cyber),103,-11,0,Player Cyber,35
+CB-783935437,2027-01-01 02:05,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),9,18,13,13,13,20,19,14,0,0,54,65,Dubai (cyber),119,-11,0,Player Cyber,31
+CB-783938935,2027-01-01 02:35,Virtus Bologna (cyber),Olimpia Milano (cyber),23,17,21,17,15,29,23,21,0,0,82,84,Olimpia Milano (cyber),166,-2,0,Player Cyber,21
+CB-783942358,2027-01-01 03:05,Baskonia (cyber),Zalgiris (cyber),23,10,24,24,22,25,23,13,0,0,92,72,Baskonia (cyber),164,20,0,Player Cyber,18
+CB-783946167,2027-01-01 03:35,Paris (cyber),Maccabi Tel Aviv (cyber),28,15,15,20,13,11,17,20,0,0,73,66,Paris (cyber),139,7,0,Player Cyber,23
+CB-783949732,2027-01-01 04:05,Virtus Bologna (cyber),Olimpia Milano (cyber),14,17,8,19,13,21,11,17,0,0,46,74,Olimpia Milano (cyber),120,-28,0,Player Cyber,18
+CB-783953352,2027-01-01 04:35,Valencia (cyber),KK Partizan (cyber),26,14,11,24,17,19,17,21,0,0,71,78,KK Partizan (cyber),149,-7,0,Player Cyber,36
+CB-783957062,2027-01-01 05:05,Zalgiris (cyber),Baskonia (cyber),14,27,27,17,23,14,17,29,0,0,81,87,Baskonia (cyber),168,-6,0,Player Cyber,21
+CB-783960555,2027-01-01 05:35,Virtus Bologna (cyber),Crvena Zvezda (cyber),15,27,13,22,20,13,12,15,0,0,60,77,Crvena Zvezda (cyber),137,-17,0,Player Cyber,30
+CB-783964058,2027-01-01 06:05,Paris (cyber),Fenerbahce (cyber),22,12,18,18,16,20,13,26,0,0,69,76,Fenerbahce (cyber),145,-7,0,Player Cyber,24
+CB-783967488,2027-01-01 06:35,Maccabi Tel Aviv (cyber),Hapoel Tel Aviv (cyber),19,12,15,10,21,16,22,11,0,0,77,49,Maccabi Tel Aviv (cyber),126,28,0,Player Cyber,21
+CB-783970816,2027-01-01 07:05,Valencia (cyber),Baskonia (cyber),20,16,22,19,13,7,27,22,0,0,82,64,Valencia (cyber),146,18,0,Player Cyber,18
+CB-783974629,2027-01-01 07:35,Dubai (cyber),Bayern Munich (cyber),21,17,22,18,16,15,14,16,0,0,73,66,Dubai (cyber),139,7,0,Player Cyber,31
+CB-783978061,2027-01-01 08:05,Paris (cyber),Maccabi Tel Aviv (cyber),25,20,23,16,27,17,7,21,0,0,82,74,Paris (cyber),156,8,0,Player Cyber,19
+CB-783981813,2027-01-01 08:35,Baskonia (cyber),Barcelona (cyber),16,13,12,20,26,19,23,26,0,0,77,78,Barcelona (cyber),155,-1,0,Player Cyber,22
+CB-783985341,2027-01-01 09:05,Valencia (cyber),Panathinaikos (cyber),20,14,30,14,19,12,20,28,0,0,89,68,Valencia (cyber),157,21,0,Player Cyber,22
+CB-783989200,2027-01-01 09:35,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),17,13,16,17,18,29,20,20,0,0,71,79,Anadolu Efes (cyber),150,-8,0,Player Cyber,18
+CB-783992787,2027-01-01 10:05,Dubai (cyber),Hapoel Tel Aviv (cyber),18,27,13,11,23,18,18,22,0,0,72,78,Hapoel Tel Aviv (cyber),150,-6,0,Player Cyber,30
+CB-783996601,2027-01-01 10:35,Virtus Bologna (cyber),Bayern Munich (cyber),18,15,26,18,21,15,19,18,0,0,84,66,Virtus Bologna (cyber),150,18,0,Player Cyber,23
+CB-784000404,2027-01-01 11:05,Valencia (cyber),Maccabi Tel Aviv (cyber),11,12,16,12,18,27,15,26,0,0,60,77,Maccabi Tel Aviv (cyber),137,-17,0,Player Cyber,37
+CB-784005195,2027-01-01 11:35,Baskonia (cyber),Real Madrid Baloncesto (cyber),25,31,19,35,14,22,28,16,0,0,86,104,Real Madrid Baloncesto (cyber),190,-18,0,Player Cyber,21
+CB-784009446,2027-01-01 12:05,ASVEL Lyon-Villeurbanne (cyber),Anadolu Efes (cyber),8,15,20,15,14,14,11,20,0,0,53,64,Anadolu Efes (cyber),117,-11,0,Player Cyber,31
+CB-784013896,2027-01-01 12:35,Virtus Bologna (cyber),Barcelona (cyber),21,18,10,16,22,17,10,24,0,0,63,75,Barcelona (cyber),138,-12,0,Player Cyber,33
+CB-784017594,2027-01-01 13:05,Maccabi Tel Aviv (cyber),Paris (cyber),18,16,17,15,18,30,33,28,0,0,86,89,Paris (cyber),175,-3,0,Player Cyber,19
+CB-784021711,2027-01-01 13:35,Panathinaikos (cyber),Bayern Munich (cyber),21,13,11,20,17,19,28,18,0,0,77,70,Panathinaikos (cyber),147,7,0,Player Cyber,26
+CB-784025888,2027-01-01 14:05,Anadolu Efes (cyber),Baskonia (cyber),6,23,23,27,12,21,12,35,0,0,53,106,Baskonia (cyber),159,-53,0,Player Cyber,38
+CB-784030090,2027-01-01 14:35,Maccabi Tel Aviv (cyber),Hapoel Tel Aviv (cyber),15,16,21,13,16,16,20,13,0,0,72,58,Maccabi Tel Aviv (cyber),130,14,0,Player Cyber,18
+CB-784035654,2027-01-01 15:05,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),27,18,16,13,26,15,19,11,0,0,88,57,Real Madrid Baloncesto (cyber),145,31,0,Player Cyber,36
+CB-784040190,2027-01-01 15:35,Paris (cyber),Baskonia (cyber),18,21,24,12,13,18,13,24,0,0,68,75,Baskonia (cyber),143,-7,0,Player Cyber,36
+CB-784044679,2027-01-01 16:05,Valencia (cyber),Hapoel Tel Aviv (cyber),26,16,23,27,20,20,17,23,9,9,110,102,Valencia (cyber),212,8,1,Player Cyber,21
+CB-784048922,2027-01-01 16:35,Dubai (cyber),Virtus Bologna (cyber),31,13,19,14,21,9,13,20,0,0,84,56,Dubai (cyber),140,28,0,Player Cyber,29
+CB-784053169,2027-01-01 17:05,Crvena Zvezda (cyber),Baskonia (cyber),20,24,24,26,22,21,18,22,0,0,84,93,Baskonia (cyber),177,-9,0,Player Cyber,20
+CB-784057288,2027-01-01 17:35,ASVEL Lyon-Villeurbanne (cyber),Barcelona (cyber),21,18,11,19,17,30,13,18,0,0,62,85,Barcelona (cyber),147,-23,0,Player Cyber,38
+CB-784062075,2027-01-01 18:05,Valencia (cyber),Hapoel Tel Aviv (cyber),13,22,25,19,21,23,22,26,0,0,81,90,Hapoel Tel Aviv (cyber),171,-9,0,Player Cyber,26
+CB-784068258,2027-01-01 18:35,Baskonia (cyber),Olympiacos SFP Pireus (cyber),14,20,21,21,14,31,20,22,0,0,69,94,Olympiacos SFP Pireus (cyber),163,-25,0,Player Cyber,29
+CB-784072571,2027-01-01 19:05,Virtus Bologna (cyber),Barcelona (cyber),16,24,28,20,18,9,20,20,0,0,82,73,Virtus Bologna (cyber),155,9,0,Player Cyber,18
+CB-784076884,2027-01-01 19:35,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),11,18,11,12,15,34,9,14,0,0,46,78,Dubai (cyber),124,-32,0,Player Cyber,38
+CB-784081797,2027-01-01 20:05,Valencia (cyber),Maccabi Tel Aviv (cyber),17,12,16,14,16,20,13,25,0,0,62,71,Maccabi Tel Aviv (cyber),133,-9,0,Player Cyber,19
+CB-784086691,2027-01-01 20:35,Monaco (cyber),Baskonia (cyber),24,25,24,12,14,19,22,15,0,0,84,71,Monaco (cyber),155,13,0,Player Cyber,19
+CB-784090742,2027-01-01 21:05,Virtus Bologna (cyber),Bayern Munich (cyber),20,29,15,16,20,11,28,19,0,0,83,75,Virtus Bologna (cyber),158,8,0,Player Cyber,21
+CB-784094911,2027-01-01 21:35,Dubai (cyber),ASVEL Lyon-Villeurbanne (cyber),17,10,12,7,19,6,18,14,0,0,66,37,Dubai (cyber),103,29,0,Player Cyber,26
+CB-784098967,2027-01-01 22:05,Olimpia Milano (cyber),Baskonia (cyber),18,13,14,19,33,11,22,18,0,0,87,61,Olimpia Milano (cyber),148,26,0,Player Cyber,18
+CB-784102905,2027-01-01 22:35,Virtus Bologna (cyber),Anadolu Efes (cyber),20,21,17,16,25,21,26,25,0,0,88,83,Virtus Bologna (cyber),171,5,0,Player Cyber,21
+CB-784107171,2027-01-01 23:05,Maccabi Tel Aviv (cyber),Dubai (cyber),15,20,22,10,12,27,15,19,0,0,64,76,Dubai (cyber),140,-12,0,Player Cyber,38
+CB-784110798,2027-01-01 23:35,Crvena Zvezda (cyber),Baskonia (cyber),17,9,21,23,18,18,29,12,0,0,85,62,Crvena Zvezda (cyber),147,23,0,Player Cyber,18
+CB-784115011,2027-01-02 00:05,Valencia (cyber),Panathinaikos (cyber),18,30,21,12,20,22,31,21,0,0,90,85,Valencia (cyber),175,5,0,Player Cyber,19
+CB-784118930,2027-01-02 00:35,Paris (cyber),Hapoel Tel Aviv (cyber),22,30,6,9,34,23,4,18,0,0,66,80,Hapoel Tel Aviv (cyber),146,-14,0,Player Cyber,27
+CB-784122543,2027-01-02 01:05,ASVEL Lyon-Villeurbanne (cyber),Dubai (cyber),9,20,17,24,9,21,19,15,0,0,54,80,Dubai (cyber),134,-26,0,Player Cyber,31
+CB-784126571,2027-01-02 01:35,Anadolu Efes (cyber),Baskonia (cyber),17,13,14,25,15,15,12,25,0,0,58,78,Baskonia (cyber),136,-20,0,Player Cyber,28
+CB-784130041,2027-01-02 02:05,Valencia (cyber),Maccabi Tel Aviv (cyber),21,25,18,25,11,23,20,13,0,0,70,86,Maccabi Tel Aviv (cyber),156,-16,0,Player Cyber,33
+CB-784133739,2027-01-02 02:35,Virtus Bologna (cyber),Dubai (cyber),10,16,22,20,19,28,13,19,0,0,64,83,Dubai (cyber),147,-19,0,Player Cyber,26
+CB-784137569,2027-01-02 03:05,Baskonia (cyber),Barcelona (cyber),8,23,8,21,15,20,17,21,0,0,48,85,Barcelona (cyber),133,-37,0,Player Cyber,21
+CB-784141803,2027-01-02 03:35,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),19,21,19,16,15,33,11,17,0,0,64,87,Panathinaikos (cyber),151,-23,0,Player Cyber,31
+CB-784145286,2027-01-02 04:05,Valencia (cyber),KK Partizan (cyber),25,18,17,12,16,22,18,34,0,0,76,86,KK Partizan (cyber),162,-10,0,Player Cyber,23
+CB-784149168,2027-01-02 04:35,Zalgiris (cyber),Baskonia (cyber),11,33,20,38,17,30,19,28,0,0,67,129,Baskonia (cyber),196,-62,0,Player Cyber,26
+CB-784152710,2027-01-02 05:05,Virtus Bologna (cyber),Panathinaikos (cyber),18,18,7,14,15,27,22,16,0,0,62,75,Panathinaikos (cyber),137,-13,0,Player Cyber,27
+CB-784156486,2027-01-02 05:35,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),26,15,34,11,30,13,23,27,0,0,113,66,Real Madrid Baloncesto (cyber),179,47,0,Player Cyber,31
+CB-784160040,2027-01-02 06:05,Baskonia (cyber),Bayern Munich (cyber),22,15,24,13,22,26,20,18,0,0,88,72,Baskonia (cyber),160,16,0,Player Cyber,19
+CB-784163804,2027-01-02 06:35,Virtus Bologna (cyber),Panathinaikos (cyber),19,21,15,24,17,29,17,18,0,0,68,92,Panathinaikos (cyber),160,-24,0,Player Cyber,35
+CB-784167157,2027-01-02 07:05,Dubai (cyber),Anadolu Efes (cyber),30,4,12,17,17,15,19,11,0,0,78,47,Dubai (cyber),125,31,0,Player Cyber,35
+CB-784170967,2027-01-02 07:35,Baskonia (cyber),Crvena Zvezda (cyber),11,16,11,25,13,16,6,8,0,0,41,65,Crvena Zvezda (cyber),106,-24,0,Player Cyber,18
+CB-784174753,2027-01-02 08:05,Maccabi Tel Aviv (cyber),Panathinaikos (cyber),21,13,17,15,20,27,14,24,0,0,72,79,Panathinaikos (cyber),151,-7,0,Player Cyber,23
+CB-784179783,2027-01-02 08:35,Paris (cyber),Hapoel Tel Aviv (cyber),22,18,19,16,14,14,22,25,0,0,77,73,Paris (cyber),150,4,0,Player Cyber,26
+CB-784183980,2027-01-02 09:05,Dubai (cyber),Anadolu Efes (cyber),15,22,25,22,13,13,33,24,0,0,86,81,Dubai (cyber),167,5,0,Player Cyber,30
+CB-784188234,2027-01-02 09:35,Valencia (cyber),Panathinaikos (cyber),18,33,14,25,11,23,14,15,0,0,57,96,Panathinaikos (cyber),153,-39,0,Player Cyber,36
+CB-784192374,2027-01-02 10:05,Olimpia Milano (cyber),Baskonia (cyber),21,14,13,19,18,20,11,19,0,0,63,72,Baskonia (cyber),135,-9,0,Player Cyber,25
+CB-784196735,2027-01-02 10:35,ASVEL Lyon-Villeurbanne (cyber),Maccabi Tel Aviv (cyber),21,19,15,19,12,19,14,22,0,0,62,79,Maccabi Tel Aviv (cyber),141,-17,0,Player Cyber,33
+CB-784201321,2027-01-02 11:05,Paris (cyber),Virtus Bologna (cyber),23,14,21,8,11,16,10,16,0,0,65,54,Paris (cyber),119,11,0,Player Cyber,29
+CB-784205921,2027-01-02 11:35,Valencia (cyber),KK Partizan (cyber),18,15,15,15,18,15,17,18,0,0,68,63,Valencia (cyber),131,5,0,Player Cyber,34
+CB-784210833,2027-01-02 12:05,Hapoel Tel Aviv (cyber),ASVEL Lyon-Villeurbanne (cyber),24,10,14,9,14,19,8,11,0,0,60,49,Hapoel Tel Aviv (cyber),109,11,0,Player Cyber,19
+CB-784215388,2027-01-02 12:35,Baskonia (cyber),Olympiacos SFP Pireus (cyber),14,27,10,21,19,17,21,31,0,0,64,96,Olympiacos SFP Pireus (cyber),160,-32,0,Player Cyber,34
+CB-784219650,2027-01-02 13:05,Real Madrid Baloncesto (cyber),Maccabi Tel Aviv (cyber),19,17,18,11,27,18,14,22,0,0,78,68,Real Madrid Baloncesto (cyber),146,10,0,Player Cyber,35
+CB-784224459,2027-01-02 13:35,Olimpia Milano (cyber),Paris (cyber),17,21,14,17,15,19,12,16,0,0,58,73,Paris (cyber),131,-15,0,Player Cyber,29
+CB-784228705,2027-01-02 14:05,Virtus Bologna (cyber),Hapoel Tel Aviv (cyber),30,21,15,25,21,20,14,24,0,0,80,90,Hapoel Tel Aviv (cyber),170,-10,0,Player Cyber,36
+CB-784233627,2027-01-02 14:35,Real Madrid Baloncesto (cyber),ASVEL Lyon-Villeurbanne (cyber),14,6,13,28,21,15,21,13,0,0,69,62,Real Madrid Baloncesto (cyber),131,7,0,Player Cyber,29
+CB-784239134,2027-01-02 15:05,Dubai (cyber),Olimpia Milano (cyber),19,12,10,16,16,9,17,19,0,0,62,56,Dubai (cyber),118,6,0,Player Cyber,31
+CB-784244378,2027-01-02 15:35,Virtus Bologna (cyber),Baskonia (cyber),20,17,24,21,17,21,17,16,0,0,78,75,Virtus Bologna (cyber),153,3,0,Player Cyber,30
+CB-784250040,2027-01-02 16:05,Real Madrid Baloncesto (cyber),Baskonia (cyber),19,17,18,19,26,22,24,22,0,0,87,80,Real Madrid Baloncesto (cyber),167,7,0,Player Cyber,37
+CB-784256138,2027-01-02 16:35,Dubai (cyber),Anadolu Efes (cyber),19,20,18,27,18,26,18,12,0,0,73,85,Anadolu Efes (cyber),158,-12,0,Player Cyber,33
+CB-784261537,2027-01-02 17:05,Virtus Bologna (cyber),Hapoel Tel Aviv (cyber),15,22,26,17,22,17,20,12,0,0,83,68,Virtus Bologna (cyber),151,15,0,Player Cyber,27
+CB-784267907,2027-01-02 17:35,Bayern Munich (cyber),Baskonia (cyber),23,14,13,18,21,22,18,17,0,0,75,71,Bayern Munich (cyber),146,4,0,Player Cyber,23
+CB-784273137,2027-01-02 18:05,Paris (cyber),Virtus Bologna (cyber),22,17,16,18,24,20,23,33,0,0,85,88,Virtus Bologna (cyber),173,-3,0,Player Cyber,18
+CB-784283141,2027-01-02 18:35,Dubai (cyber),ASVEL Lyon-Villeurbanne (cyber),19,11,21,14,26,13,23,17,0,0,89,55,Dubai (cyber),144,34,0,Player Cyber,31
+CB-784289169,2027-01-02 19:05,Maccabi Tel Aviv (cyber),Baskonia (cyber),19,20,20,17,25,14,16,14,0,0,80,65,Maccabi Tel Aviv (cyber),145,15,0,Player Cyber,37
+CB-784294904,2027-01-02 19:35,Virtus Bologna (cyber),Bayern Munich (cyber),14,15,11,19,15,22,14,22,0,0,54,78,Bayern Munich (cyber),132,-24,0,Player Cyber,34
